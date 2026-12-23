@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 47 published Cases across 25 creators.
+This workflow is derived from 48 published Cases across 26 creators.
 
 ## Operating rule
 
@@ -219,6 +219,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 消散的绳索吊桥峡谷 | @zyvaoz | [GoodCase](https://goodcase.ai/cases/case-f46706b10233) | [Media](https://media.goodcase.ai/media/video/case-f46706b10233.mp4) | [Original](https://x.com/zyvaoz/status/2081398750996746385) | E7 |
 | 雨夜霓虹中的白脸角色与悬疑抉择 | @fuckscales | [GoodCase](https://goodcase.ai/cases/claude-code-these-what-would-you-do-animated-stories-might-be-the-next-big-thing-on-ig-rn-710f43bb6af7) | [Media](https://media.goodcase.ai/cases/6b6262d48d08.mp4) | [Original](https://x.com/fuckscales/status/2119499299163922738) | E8 |
 | 列车车厢丧尸感染爆发 | @doctorwasif | [GoodCase](https://goodcase.ai/cases/doctorwasif-seedance-ai-117496b404a6) | [Media](https://media.goodcase.ai/cases/6af197589643.mp4) | [Original](https://x.com/doctorwasif/status/2093550743945105687) | E— |
+| 圣诞假面舞会午夜露出非人之眼 | @miiarosee7 | [GoodCase](https://goodcase.ai/cases/miiarosee7-seedance-2-5-ai-d5a22380b193) | [Media](https://media.goodcase.ai/cases/3ed53576661b.mp4) | [Original](https://x.com/miiarosee7/status/2133506354749063636) | E— |
 | 午夜电梯里的镜像追猎 | @saniaspeaks_ | [GoodCase](https://goodcase.ai/cases/saniaspeaks-seedance-ai-575658372136) | [Media](https://media.goodcase.ai/media/video/saniaspeaks-seedance-ai-575658372136.mp4) | [Original](https://x.com/saniaspeaks_/status/2091483449815126134) | E— |
 | 夜班列车感染爆发实录 | @doctorwasif | [GoodCase](https://goodcase.ai/cases/seedance-0-4s-character-a-matching-the-reference-image-livestreams-herself-on-a-dark-672f3482fa3b) | [Media](https://media.goodcase.ai/cases/8ee95ce14625.mp4) | [Original](https://x.com/doctorwasif/status/2098639106712784933) | E— |
 | 雨夜门廊上的诡异南瓜灯与惊恐男子 | @nawalsehar | [GoodCase](https://goodcase.ai/cases/seedance-2-5-a-terrifying-halloween-night-unfolds-on-a-rain-soaked-wooden-porch-where-a-rea-1d5d12feaa79) | [Media](https://media.goodcase.ai/cases/73c176774b2b.mp4) | [Original](https://x.com/nawalsehar/status/2115022630004851185) | E— |
@@ -229,7 +230,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 商场女子变身雷电战士迎战丧尸 | @aiwithaayat | [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-ultra-realistic-cinematic-zombie-apocalypse-action-video-in-de6fcb9d50bc) | [Media](https://media.goodcase.ai/cases/d38e9520bc1f.mp4) | [Original](https://x.com/aiwithaayat/status/2117468811712700511) | E— |
 | 大学实验室感染失控，学生变成丧尸 | @AIwithSynthia | [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-photorealistic-live-action-zombie-horror-sequence-inside-a-modern-univ-8c8bb77e9ccd) | [Media](https://media.goodcase.ai/cases/dbdca4f6279f.mp4) | [Original](https://x.com/AIwithSynthia/status/2106955772395659431) | E— |
 | 女囚午夜监狱突然尸变爬行 | @AIwithSynthia | [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-ultra-photorealistic-korean-zombie-horror-sequence-set-inside-a-high-s-cfff73f4b731) | [Media](https://media.goodcase.ai/cases/374565a2e2d9.mp4) | [Original](https://x.com/AIwithSynthia/status/2119275943357546798) | E— |
-| 落日鬼镇枪手快枪解救人质 | @Xaroon_x | [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-an-exactly-30-second-16-9-photorealistic-hollywood-western-action-sequ-67adba89a852) | [Media](https://media.goodcase.ai/cases/e2c2349d41f8.mp4) | [Original](https://x.com/Xaroon_x/status/2118289645855269290) | E— |
 
 ## Derivation boundary
 

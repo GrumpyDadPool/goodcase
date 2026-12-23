@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 188 published Cases across 44 creators.
+This workflow is derived from 194 published Cases across 49 creators.
 
 ## Operating rule
 
@@ -406,9 +406,9 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | AntiGravity + Gemini 3.1 落地页 | @viktoroddy | [GoodCase](https://goodcase.ai/cases/antigravity-gemini-3-1-5e49aad75b25) | [Media](https://media.goodcase.ai/media/video/antigravity-gemini-3-1-5e49aad75b25.mp4) | [Original](https://x.com/viktoroddy/status/2024832167164133766) | E— |
 | Apple Cards Carousel | Aceternity UI | [GoodCase](https://goodcase.ai/cases/apple-cards-carousel) | [Media](https://media.goodcase.ai/cases/1a0c96a64741.webp) | [Original](https://ui.aceternity.com/components/apple-cards-carousel) | E— |
 | ASCII Art | Aceternity UI | [GoodCase](https://goodcase.ai/cases/ascii-art) | [Media](https://media.goodcase.ai/cases/cc7e5f4e02f0.webp) | [Original](https://ui.aceternity.com/components/ascii-art) | E— |
+| Astra 6.3：This costed be ₹415.44 on Astra 6.3 | @AnshMehraaa | [GoodCase](https://goodcase.ai/cases/astra-6-3-this-costed-be-415-44-on-astra-6-3-1cab9aa022c7) | [Media](https://media.goodcase.ai/cases/07a0922191d7.mp4) | [Original](https://x.com/AnshMehraaa/status/2134361337862254860) | E— |
 | Aurora Background | Aceternity UI | [GoodCase](https://goodcase.ai/cases/aurora-background) | [Media](https://media.goodcase.ai/cases/f5af773675b0.webp) | [Original](https://ui.aceternity.com/components/aurora-background) | E— |
 | Aurora Onboard | MotionSites | [GoodCase](https://goodcase.ai/cases/aurora-onboard) | [Media](https://media.goodcase.ai/cases/2f00c494a458.png) | [Original](https://motionsites.ai/?prompt=aurora-onboard) | E— |
-| Background Beams | Aceternity UI | [GoodCase](https://goodcase.ai/cases/background-beams) | [Media](https://media.goodcase.ai/cases/6282a2b80eb8.mov) | [Original](https://ui.aceternity.com/components/background-beams) | E— |
 
 ## Derivation boundary
 
