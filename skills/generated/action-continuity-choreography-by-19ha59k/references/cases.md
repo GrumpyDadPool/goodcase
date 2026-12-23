@@ -1,6 +1,6 @@
 # Case evidence
 
-This is an unofficial synthesis of a recurring method found in 3 published Cases attributed to aimikoda. It is not an official Skill from that creator.
+This is an unofficial synthesis of a recurring method found in 4 published Cases attributed to aimikoda. It is not an official Skill from that creator.
 
 ## Operating rule
 
@@ -77,6 +77,25 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > The character simply renders in front of them. Her movement temporarily hides portions of their black surface. The underlying bars never move or deform. Vis…
 
+### E4 · 尖耳女剑士高速环绕动态展示
+
+- Creator: @aimikoda
+- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-use-character-ref-as-the-exact-and-only-appearance-reference-for-the-charact-0551ee3a3dd7) · [finished media](https://media.goodcase.ai/cases/4d527f442c3b.mp4) · [poster](https://media.goodcase.ai/cases/5f2bc598e531.jpg) · [original source](https://x.com/aimikoda/status/2132052401653711352)
+- Summary: HappyWan / Seedance 2.5 Prompt: Use @[character ref] as the exact and only appearance reference for the character. Preserve the face, hairstyle, body proportion…
+- Prompt excerpt:
+
+> Use @[character ref] as the exact and only appearance reference for the character. Preserve the face, hairstyle, body proportions, outfit, accessories, materials, colors and overall visual style exactly.
+>
+> Create an extremely kinetic and cinematic character showcase in a seamless, minimal three-dimensional space. The character is fully formed from the beginning.
+>
+> The character performs a continuous, evolving choreography of distinctive and visually striking poses. Sharp body turns, fluid weight shifts, expressive arm movements, deliberate hand gestures, dynamic footwork, shoulder rotations, head tilts and changes in gaze. Every pose flows naturally into the next. Adapt the choreography to the character's personality, appearance and existing accessories. Hair and clothing react dynamically to physical momentum.
+>
+> Begin immediately with a high-speed ground-level camera sweep past the character's feet, spiraling upward around the body into a dramatic full-body composition. As the character shifts weight and changes pose, the camera abruptly redirects into an extreme Dutch-angle counter-orbit, rapidly closing the distance toward the face before sweeping past the shoulder.
+>
+> Continuously alternate between explosive acceleration, precise reframing, momentary compositional emphasis and immediate redirection. Combine high-speed orbital sweeps, worm's-eye rises, overhead dives, tight corkscrew trajectories, aggressive push-ins, rapid pullbacks, lateral fly-bys and dramatic perspective shifts.
+>
+> Synchronize camera trajectories with the character's movements. Counter-orbit against body ro…
+
 ## Evidence index
 
 | Case | Creator | GoodCase evidence | Finished media | Original source | Card |
@@ -84,6 +103,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 空境中颜料自足向上塑成符札剑客 | @aimikoda | [GoodCase](https://goodcase.ai/cases/aimikoda-ai-6591769c6107) | [Media](https://media.goodcase.ai/cases/dabe1663a8d4.mp4) | [Original](https://x.com/aimikoda/status/2130954403641197003) | E1 |
 | 梅林元素功夫表演 | @aimikoda | [GoodCase](https://goodcase.ai/cases/real-case-06-aimikoda) | [Media](https://media.goodcase.ai/media/goodcase/aimikoda-2054460932068200517-01.mp4) | [Original](https://x.com/aimikoda/status/2054460932068200517) | E2 |
 | 蓝夹克双辫女剑士破框而出 | @aimikoda | [GoodCase](https://goodcase.ai/cases/seedance-2-5-seedance-2-5-prompt-drop-7b233ffed1d4) | [Media](https://media.goodcase.ai/cases/ed34358af895.mp4) | [Original](https://x.com/aimikoda/status/2106044483863191748) | E3 |
+| 尖耳女剑士高速环绕动态展示 | @aimikoda | [GoodCase](https://goodcase.ai/cases/seedance-2-5-use-character-ref-as-the-exact-and-only-appearance-reference-for-the-charact-0551ee3a3dd7) | [Media](https://media.goodcase.ai/cases/4d527f442c3b.mp4) | [Original](https://x.com/aimikoda/status/2132052401653711352) | E4 |
 
 ## Derivation boundary
 
