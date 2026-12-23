@@ -1,6 +1,6 @@
 # Case evidence
 
-This is an unofficial synthesis of a recurring method found in 5 published Cases attributed to Just_sharon7. It is not an official Skill from that creator.
+This is an unofficial synthesis of a recurring method found in 6 published Cases attributed to Just_sharon7. It is not an official Skill from that creator.
 
 ## Operating rule
 
@@ -15,7 +15,24 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 
 > Camera: First-person perspective at eye level with authentic handheld player movement, as if recorded directly from a modern AAA military shooter. The player carries a highly detailed assault rifle with realistic animations, visible hands, tactical gloves, dynamic reload mechanics, and weapon sway.  **Opening Action:** The video immediately begins with the player already aiming down a roadway inside a modern military base. Multiple enemy soldiers are visible in the distance near sandbags, barricades, and military vehicles. The player carefully tracks one target, making small aim corrections while maintaining ADS (aim down sights). Fire several controlled bursts immediately at the visible enemies, producing realistic muzzle flashes, shell casings ejecting, smoke, recoil, hit reactions, and dust impacts around the targets. Continue firing in multiple short bursts while adjusting aim between enemies, simulating authentic FPS gameplay rather than scripted animation.  **Movement:** After the opening firefight, lower slightly from ADS and begin advancing cautiously along the road beside concrete barriers, Hesco walls, and parked military vehicles. Frequently check left and right corners, briefly stop to reacquire targets, then raise the weapon and fire additional controlled bursts whenever enemies appear ahead. Continue pushing forward with deliberate player-controlled movement, using cover naturally and maintaining believable tactical pacing.  **Environment:** Large modern military base with guard towers, armored vehicles, shipping containers, blast barriers, damaged buildings,…
 
-### E2 · Seedance 2.5 同人对打：Sharon 大战 Sharon
+### E2 · 妻子索要汽车，离婚变成一场追逐
+
+- Creator: @Just_sharon7
+- Evidence: [GoodCase](https://goodcase.ai/cases/just-sharon7-ai-4434ddad814d) · [finished media](https://media.goodcase.ai/cases/b8103931769f.mp4) · [poster](https://media.goodcase.ai/cases/3b37d4a7e070.jpg) · [original source](https://x.com/Just_sharon7/status/2133514389772771777)
+- Summary: He gave her the house, the farmhouse and his entire bank balance. But the moment she asked for the car, the divorce turned into a Bollywood chase scene. Apparen…
+- Prompt excerpt:
+
+> He gave her the house, the farmhouse and his entire bank balance.
+>
+> But the moment she asked for the car, the divorce turned into a Bollywood chase scene.
+>
+> Apparently, some things are harder to let go of than a marriage.
+>
+> Presenting “The Divorce Chase”, my 60-second AI-generated CARS24 spec ad for the Chroma Awards.
+>
+> #Cars24 #ChromaAwards
+
+### E3 · Seedance 2.5 同人对打：Sharon 大战 Sharon
 
 - Creator: @Just_sharon7
 - Evidence: [GoodCase](https://goodcase.ai/cases/just-sharon7-seedance-ai-8085c03efbb0) · [finished media](https://media.goodcase.ai/cases/c6c009bc0dd4.mp4) · [poster](https://media.goodcase.ai/cases/8ca3ebd21bfe.jpg) · [original source](https://x.com/Just_sharon7/status/2088878042034868640)
@@ -51,7 +68,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > she attacks again. Image1 narrowly sidesteps, pivots outside the attack angle, and @Image2 turns toward him, briefly exposing th…
 
-### E3 · 雪崖上黑衣与银甲女武士对决
+### E4 · 雪崖上黑衣与银甲女武士对决
 
 - Creator: @Just_sharon7
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-slow-fighting-weak-impacts-graceful-dancing-random-sword-waving-passive-opp-46139dba087e) · [finished media](https://media.goodcase.ai/cases/c80b0ad36abb.mp4) · [poster](https://media.goodcase.ai/cases/07ff00a153ba.jpg) · [original source](https://x.com/Just_sharon7/status/2117569022690762832)
@@ -61,7 +78,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 > Slow fighting, weak impacts, graceful dancing, random sword waving, passive opponents, long pauses, excessive posing, artificial movements, robotic combat, unrealistic anatomy, floating bodies, weightless swords, missing blades, duplicated limbs, changing faces, excessive camera shake, excessive slow motion, cartoon physics, artificial snow, low-detail environments, subtitles, text, logos, watermarks.
 > FINAL CREATIVE GOAL: Make viewers feel that they have witnessed 30 seconds of the most terrifyingly fast, technically brilliant, and visually spectacular female samurai sword combat imaginable. Every impact must feel dangerous. Every dodge must feel like a near-death escape. Every second must escalate the tension. The final sword collision and bridge collapse must deliver a powerful cinematic adrenaline rush.
 
-### E4 · 隧道追逐与海边旧梦：她拥抱怪物恋人
+### E5 · 隧道追逐与海边旧梦：她拥抱怪物恋人
 
 - Creator: @Just_sharon7
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-the-monster-was-once-the-love-of-her-life-1bb15d3221de) · [finished media](https://media.goodcase.ai/cases/a47fe6ff4c86.mp4) · [poster](https://media.goodcase.ai/cases/4f9237295f95.jpg) · [original source](https://x.com/Just_sharon7/status/2106808592523571360)
@@ -94,7 +111,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > Her…
 
-### E5 · 烟歇遇袭的庭院女侠
+### E6 · 烟歇遇袭的庭院女侠
 
 - Creator: @Just_sharon7
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-this-is-what-happens-when-you-interrupt-her-smoke-break-ee04b3355712) · [finished media](https://media.goodcase.ai/cases/41811c276a36.mp4) · [poster](https://media.goodcase.ai/cases/4ef9719a2fa7.jpg) · [original source](https://x.com/Just_sharon7/status/2105196278217150537)
@@ -120,10 +137,11 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | Case | Creator | GoodCase evidence | Finished media | Original source | Card |
 | --- | --- | --- | --- | --- | --- |
 | 现代战争 FPS 实机画面 | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/fps-287977d45ea5) | [Media](https://media.goodcase.ai/cases/411b189c5435.webm) | [Original](https://x.com/Just_sharon7/status/2083064417798025721) | E1 |
-| Seedance 2.5 同人对打：Sharon 大战 Sharon | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/just-sharon7-seedance-ai-8085c03efbb0) | [Media](https://media.goodcase.ai/cases/c6c009bc0dd4.mp4) | [Original](https://x.com/Just_sharon7/status/2088878042034868640) | E2 |
-| 雪崖上黑衣与银甲女武士对决 | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/seedance-2-5-slow-fighting-weak-impacts-graceful-dancing-random-sword-waving-passive-opp-46139dba087e) | [Media](https://media.goodcase.ai/cases/c80b0ad36abb.mp4) | [Original](https://x.com/Just_sharon7/status/2117569022690762832) | E3 |
-| 隧道追逐与海边旧梦：她拥抱怪物恋人 | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/seedance-2-5-the-monster-was-once-the-love-of-her-life-1bb15d3221de) | [Media](https://media.goodcase.ai/cases/a47fe6ff4c86.mp4) | [Original](https://x.com/Just_sharon7/status/2106808592523571360) | E4 |
-| 烟歇遇袭的庭院女侠 | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/seedance-this-is-what-happens-when-you-interrupt-her-smoke-break-ee04b3355712) | [Media](https://media.goodcase.ai/cases/41811c276a36.mp4) | [Original](https://x.com/Just_sharon7/status/2105196278217150537) | E5 |
+| 妻子索要汽车，离婚变成一场追逐 | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/just-sharon7-ai-4434ddad814d) | [Media](https://media.goodcase.ai/cases/b8103931769f.mp4) | [Original](https://x.com/Just_sharon7/status/2133514389772771777) | E2 |
+| Seedance 2.5 同人对打：Sharon 大战 Sharon | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/just-sharon7-seedance-ai-8085c03efbb0) | [Media](https://media.goodcase.ai/cases/c6c009bc0dd4.mp4) | [Original](https://x.com/Just_sharon7/status/2088878042034868640) | E3 |
+| 雪崖上黑衣与银甲女武士对决 | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/seedance-2-5-slow-fighting-weak-impacts-graceful-dancing-random-sword-waving-passive-opp-46139dba087e) | [Media](https://media.goodcase.ai/cases/c80b0ad36abb.mp4) | [Original](https://x.com/Just_sharon7/status/2117569022690762832) | E4 |
+| 隧道追逐与海边旧梦：她拥抱怪物恋人 | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/seedance-2-5-the-monster-was-once-the-love-of-her-life-1bb15d3221de) | [Media](https://media.goodcase.ai/cases/a47fe6ff4c86.mp4) | [Original](https://x.com/Just_sharon7/status/2106808592523571360) | E5 |
+| 烟歇遇袭的庭院女侠 | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/seedance-this-is-what-happens-when-you-interrupt-her-smoke-break-ee04b3355712) | [Media](https://media.goodcase.ai/cases/41811c276a36.mp4) | [Original](https://x.com/Just_sharon7/status/2105196278217150537) | E6 |
 
 ## Derivation boundary
 

@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 179 published Cases across 5 creators.
+This workflow is derived from 186 published Cases across 5 creators.
 
 ## Operating rule
 
@@ -351,14 +351,14 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | AI Trip Planner | MotionSites | [GoodCase](https://goodcase.ai/cases/ai-trip-planner) | [Media](https://media.goodcase.ai/cases/b6882c89602f.mp4) | [Original](https://motionsites.ai/?prompt=ai-trip-planner) | E— |
 | AI Workflow Agents | MotionSites | [GoodCase](https://goodcase.ai/cases/ai-workflow-agents) | [Media](https://media.goodcase.ai/cases/db13a05d0f0c.mp4) | [Original](https://motionsites.ai/?prompt=ai-workflow-agents) | E— |
 | AI Workflow Hero | MotionSites | [GoodCase](https://goodcase.ai/cases/ai-workflow-hero) | [Media](https://media.goodcase.ai/cases/9e51fe5b57ba.webp) | [Original](https://motionsites.ai/?prompt=ai-workflow) | E— |
+| Alpine Tower Ride | MotionSites | [GoodCase](https://goodcase.ai/cases/alpine-tower-ride) | [Media](https://media.goodcase.ai/cases/79a5bd980e59.mp4) | [Original](https://motionsites.ai/?prompt=alpine-tower-ride) | E— |
+| Ambrel | MotionSites | [GoodCase](https://goodcase.ai/cases/ambrel) | [Media](https://media.goodcase.ai/cases/edf458eb148c.mp4) | [Original](https://motionsites.ai/?prompt=energy-fibres) | E— |
 | Animated Cards | MotionSites | [GoodCase](https://goodcase.ai/cases/animated-cards) | [Media](https://media.goodcase.ai/cases/9cacdc3c42fa.webp) | [Original](https://motionsites.ai/?prompt=animated-cards) | E— |
 | Arceage Stats | MotionSites | [GoodCase](https://goodcase.ai/cases/arceage-stats) | [Media](https://media.goodcase.ai/cases/3f7fd8058c9a.webp) | [Original](https://motionsites.ai/?prompt=arceage-stats) | E— |
 | Asme | MotionSites | [GoodCase](https://goodcase.ai/cases/asme) | [Media](https://media.goodcase.ai/cases/76f305f02daa.webp) | [Original](https://motionsites.ai/?prompt=asme-hero) | E— |
 | Audio Showcase | MotionSites | [GoodCase](https://goodcase.ai/cases/audio-showcase) | [Media](https://media.goodcase.ai/cases/51c547cc6f38.webp) | [Original](https://motionsites.ai/?prompt=audio-showcase) | E— |
 | Aurex Finance | MotionSites | [GoodCase](https://goodcase.ai/cases/aurex-finance) | [Media](https://media.goodcase.ai/cases/527dc4bf1eb4.mp4) | [Original](https://motionsites.ai/?prompt=aurex-finance) | E— |
 | Aurora Onboard | MotionSites | [GoodCase](https://goodcase.ai/cases/aurora-onboard) | [Media](https://media.goodcase.ai/cases/2f00c494a458.png) | [Original](https://motionsites.ai/?prompt=aurora-onboard) | E— |
-| Autonomous Ops | MotionSites | [GoodCase](https://goodcase.ai/cases/autonomous-ops) | [Media](https://media.goodcase.ai/cases/d0dfc751dcc7.mp4) | [Original](https://motionsites.ai/?prompt=autonomous-ops) | E— |
-| Axion About | MotionSites | [GoodCase](https://goodcase.ai/cases/axion-about) | [Media](https://media.goodcase.ai/cases/6e04f1dc136a.webp) | [Original](https://motionsites.ai/?prompt=axion-about) | E— |
 
 ## Derivation boundary
 
