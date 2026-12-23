@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 54 published Cases across 41 creators.
+This workflow is derived from 57 published Cases across 42 creators.
 
 ## Operating rule
 
@@ -201,12 +201,12 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 奢华沙龙美妆变身 | @KrevixAi | [GoodCase](https://goodcase.ai/cases/case-d087761bf321) | [Media](https://media.goodcase.ai/media/video/case-d087761bf321.mp4) | [Original](https://x.com/KrevixAi/status/2080960631180570913) | E— |
 | 珠宝精品店武术动作大片 | @mimu_ai1 | [GoodCase](https://goodcase.ai/cases/case-d0f11d1ff17c) | [Media](https://media.goodcase.ai/cases/829eb48c60a3.mp4) | [Original](https://x.com/mimu_ai1/status/2091215411341930633) | E— |
 | 街拍女摄影师抓拍咖啡馆老人与小狗 | @aiwithaly | [GoodCase](https://goodcase.ai/cases/created-with-minimax-h3-11c349) | [Media](https://media.goodcase.ai/cases/c091a3bdd9be.webm) | [Original](https://x.com/aiwithaly/status/2087102541146522089) | E— |
+| 白西装女子隔雨窗贴掌凝视 | @ElkimXOC | [GoodCase](https://goodcase.ai/cases/elkimxoc-minimax-h3-ai-9f9a5fdbe934) | [Media](https://media.goodcase.ai/cases/2e0bac80f9ab.mp4) | [Original](https://x.com/ElkimXOC/status/2135005509983908142) | E— |
 | Seedance 2.5 十二秒连续换装的穿搭博主短片 | @johnAGI168 | [GoodCase](https://goodcase.ai/cases/johnagi168-seedance-ai-140908f952bd) | [Media](https://media.goodcase.ai/cases/97a90dcce20a.mp4) | [Original](https://x.com/johnAGI168/status/2089251003514102060) | E— |
 | 蚊子生存游戏：黄裙模特身上的任务关卡 | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/just-sharon7-seedance-2-5-ai-5507b1430fcf) | [Media](https://media.goodcase.ai/cases/4622d8b1f59a.mp4) | [Original](https://x.com/Just_sharon7/status/2128309430689382602) | E— |
+| 爸爸在服装店举起粉色背心逗宝宝 | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/just-sharon7-seedance-2-6-ai-bd573d624ac0) | [Media](https://media.goodcase.ai/cases/1c27e49b6f42.mp4) | [Original](https://x.com/Just_sharon7/status/2135423874628243635) | E— |
 | 像素穿梭中的连续换装 | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/just-sharon7-seedance-ai-0109d7f993a1) | [Media](https://media.goodcase.ai/cases/53e3364dede4.mp4) | [Original](https://x.com/Just_sharon7/status/2093171913698988151) | E— |
 | 闪光影棚中的十式时尚定格 | @ZaraIrahh | [GoodCase](https://goodcase.ai/cases/kling-create-a-15-second-high-fashion-editorial-film-starring-the-adult-character-in-22356345b7aa) | [Media](https://media.goodcase.ai/cases/b5161fc69abf.mp4) | [Original](https://x.com/ZaraIrahh/status/2097615157421867206) | E— |
-| 红衣女子餐厅泼面报复傲慢西装男 | @Elvorya | [GoodCase](https://goodcase.ai/cases/kling-create-an-ultra-realistic-30-second-live-action-korean-revenge-comedy-scene-ins-ab78e232e9bf) | [Media](https://media.goodcase.ai/cases/6a1ba2071193.mp4) | [Original](https://x.com/Elvorya/status/2125462047274193084) | E— |
-| 像素衣橱里的秋日森林系换装 | @MissDelulu9 | [GoodCase](https://goodcase.ai/cases/missdelulu9-seedance-ai-82f2bf793076) | [Media](https://media.goodcase.ai/media/video/missdelulu9-seedance-ai-82f2bf793076.mp4) | [Original](https://x.com/MissDelulu9/status/2094272120289415188) | E— |
 
 ## Derivation boundary
 

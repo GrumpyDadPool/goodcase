@@ -1,6 +1,6 @@
 # Case evidence
 
-This is an unofficial synthesis of a recurring method found in 4 published Cases attributed to aimikoda. It is not an official Skill from that creator.
+This is an unofficial synthesis of a recurring method found in 5 published Cases attributed to aimikoda. It is not an official Skill from that creator.
 
 ## Operating rule
 
@@ -25,7 +25,24 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > The character must not remain static during construction. As each new body region forms, it should already begin moving naturally. The feet plant and adjust, the legs shift weight, the hips rotate, the torso twists, the shoulders open, the arms f…
 
-### E2 · 梅林元素功夫表演
+### E2 · 红发少年夜巷持翼剑战黑虫
+
+- Creator: @aimikoda
+- Evidence: [GoodCase](https://goodcase.ai/cases/aimikoda-kling-ai-40996a34cdd1) · [finished media](https://media.goodcase.ai/cases/a8f5638789e0.mp4) · [poster](https://media.goodcase.ai/cases/6d1f18df9967.jpg) · [original source](https://x.com/aimikoda/status/2134814173767053678)
+- Summary: A Gift from the Heavens I think I've figured out how to prevent the reference collage from bleeding into the video when using it as the first frame in Kling 4.5…
+- Prompt excerpt:
+
+> A Gift from the Heavens
+>
+> I think I've figured out how to prevent the reference collage from bleeding into the video when using it as the first frame in Kling 4.5 preview. It worked in three out of four draft generations.
+>
+> Here's the method: place your intended first frame as the first panel of the collage, describe each panel individually in your prompt and explicitly instruct the model to show Panel 1 directly without zooming in.
+>
+> The model also follows the prompt quite well. With a few wording changes, this method might even work without including the intended first frame in the collage.
+>
+> I've included the collage I used and example of the panel descriptions  below.
+
+### E3 · 梅林元素功夫表演
 
 - Creator: @aimikoda
 - Evidence: [GoodCase](https://goodcase.ai/cases/real-case-06-aimikoda) · [finished media](https://media.goodcase.ai/media/goodcase/aimikoda-2054460932068200517-01.mp4) · [poster](https://media.goodcase.ai/media/goodcase/aimikoda-2054460932068200517-01.jpg) · [original source](https://x.com/aimikoda/status/2054460932068200517)
@@ -53,7 +70,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 > 6. top-down aerial turn with body, hair and fabric flaring outward
 > 7. hard floor stomp…
 
-### E3 · 蓝夹克双辫女剑士破框而出
+### E4 · 蓝夹克双辫女剑士破框而出
 
 - Creator: @aimikoda
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-seedance-2-5-prompt-drop-7b233ffed1d4) · [finished media](https://media.goodcase.ai/cases/ed34358af895.mp4) · [poster](https://media.goodcase.ai/cases/4e5f9347c75d.jpg) · [original source](https://x.com/aimikoda/status/2106044483863191748)
@@ -77,7 +94,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > The character simply renders in front of them. Her movement temporarily hides portions of their black surface. The underlying bars never move or deform. Vis…
 
-### E4 · 尖耳女剑士高速环绕动态展示
+### E5 · 尖耳女剑士高速环绕动态展示
 
 - Creator: @aimikoda
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-use-character-ref-as-the-exact-and-only-appearance-reference-for-the-charact-0551ee3a3dd7) · [finished media](https://media.goodcase.ai/cases/4d527f442c3b.mp4) · [poster](https://media.goodcase.ai/cases/5f2bc598e531.jpg) · [original source](https://x.com/aimikoda/status/2132052401653711352)
@@ -101,9 +118,10 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | Case | Creator | GoodCase evidence | Finished media | Original source | Card |
 | --- | --- | --- | --- | --- | --- |
 | 空境中颜料自足向上塑成符札剑客 | @aimikoda | [GoodCase](https://goodcase.ai/cases/aimikoda-ai-6591769c6107) | [Media](https://media.goodcase.ai/cases/dabe1663a8d4.mp4) | [Original](https://x.com/aimikoda/status/2130954403641197003) | E1 |
-| 梅林元素功夫表演 | @aimikoda | [GoodCase](https://goodcase.ai/cases/real-case-06-aimikoda) | [Media](https://media.goodcase.ai/media/goodcase/aimikoda-2054460932068200517-01.mp4) | [Original](https://x.com/aimikoda/status/2054460932068200517) | E2 |
-| 蓝夹克双辫女剑士破框而出 | @aimikoda | [GoodCase](https://goodcase.ai/cases/seedance-2-5-seedance-2-5-prompt-drop-7b233ffed1d4) | [Media](https://media.goodcase.ai/cases/ed34358af895.mp4) | [Original](https://x.com/aimikoda/status/2106044483863191748) | E3 |
-| 尖耳女剑士高速环绕动态展示 | @aimikoda | [GoodCase](https://goodcase.ai/cases/seedance-2-5-use-character-ref-as-the-exact-and-only-appearance-reference-for-the-charact-0551ee3a3dd7) | [Media](https://media.goodcase.ai/cases/4d527f442c3b.mp4) | [Original](https://x.com/aimikoda/status/2132052401653711352) | E4 |
+| 红发少年夜巷持翼剑战黑虫 | @aimikoda | [GoodCase](https://goodcase.ai/cases/aimikoda-kling-ai-40996a34cdd1) | [Media](https://media.goodcase.ai/cases/a8f5638789e0.mp4) | [Original](https://x.com/aimikoda/status/2134814173767053678) | E2 |
+| 梅林元素功夫表演 | @aimikoda | [GoodCase](https://goodcase.ai/cases/real-case-06-aimikoda) | [Media](https://media.goodcase.ai/media/goodcase/aimikoda-2054460932068200517-01.mp4) | [Original](https://x.com/aimikoda/status/2054460932068200517) | E3 |
+| 蓝夹克双辫女剑士破框而出 | @aimikoda | [GoodCase](https://goodcase.ai/cases/seedance-2-5-seedance-2-5-prompt-drop-7b233ffed1d4) | [Media](https://media.goodcase.ai/cases/ed34358af895.mp4) | [Original](https://x.com/aimikoda/status/2106044483863191748) | E4 |
+| 尖耳女剑士高速环绕动态展示 | @aimikoda | [GoodCase](https://goodcase.ai/cases/seedance-2-5-use-character-ref-as-the-exact-and-only-appearance-reference-for-the-charact-0551ee3a3dd7) | [Media](https://media.goodcase.ai/cases/4d527f442c3b.mp4) | [Original](https://x.com/aimikoda/status/2132052401653711352) | E5 |
 
 ## Derivation boundary
 

@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 39 published Cases across 27 creators.
+This workflow is derived from 40 published Cases across 28 creators.
 
 ## Operating rule
 
@@ -138,9 +138,9 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 夜逛便利店后骑摩托穿行霓虹街 | @AIoffical510 | [GoodCase](https://goodcase.ai/cases/minimax-h3-character-lock-lucia-caminos-from-gta-vi-8088e8117730) | [Media](https://media.goodcase.ai/cases/5c2e514826d4.mp4) | [Original](https://x.com/AIoffical510/status/2122320967221580019) | E— |
 | 红超跑化机甲公路激战紫眼异兽 | @laviniavelle | [GoodCase](https://goodcase.ai/cases/minimax-h3-cinematic-action-scene-on-a-multi-lane-city-highway-surrounded-by-skyscrapers-a-a27ebf755615) | [Media](https://media.goodcase.ai/cases/34d5272e2ff2.mp4) | [Original](https://x.com/laviniavelle/status/2120011460541632964) | E— |
 | 第一视角凌空组装黑色兰博基尼 | @MissDelulu9 | [GoodCase](https://goodcase.ai/cases/missdelulu9-seedance-ai-02009f1f7daf) | [Media](https://media.goodcase.ai/cases/bc11a3b576b6.mp4) | [Original](https://x.com/MissDelulu9/status/2091423578197737772) | E— |
+| Seedance 15 秒一镜摩托追逐 VFX | @umesh_ai | [GoodCase](https://goodcase.ai/cases/seedance-15-vfx-52278caece16) | [Media](https://media.goodcase.ai/cases/8e63ddccfaf8.mp4) | [Original](https://x.com/umesh_ai/status/2122944103554154787) | E— |
 | 地下车库中黑色液态金属化为宝马跑车 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/seedance-2-5-a-hyper-realistic-cinematic-shot-in-a-dimly-lit-underground-concrete-parking-g-36e73a5589c3) | [Media](https://media.goodcase.ai/cases/179db7bf7a35.mp4) | [Original](https://x.com/itsSaira_1/status/2109495654607446267) | E— |
 | 跑车、摩托、坦克与战机变身机甲 | @laviniavelle | [GoodCase](https://goodcase.ai/cases/seedance-2-5-a-silver-sports-car-driving-down-a-city-highway-smoothly-transforms-into-a-gian-4c149ba1934a) | [Media](https://media.goodcase.ai/cases/2d97c43f9b67.mp4) | [Original](https://x.com/laviniavelle/status/2108404878590857384) | E— |
-| 皮衣女子驾白玛莎拉蒂夜抵天际线 | @codewithhajra | [GoodCase](https://goodcase.ai/cases/seedance-2-5-a-white-maserati-emerges-slowly-from-a-luxurious-underground-parking-entrance-a-36a8f1f791fd) | [Media](https://media.goodcase.ai/cases/4a567303506f.mp4) | [Original](https://x.com/codewithhajra/status/2120033593682518407) | E— |
 
 ## Derivation boundary
 

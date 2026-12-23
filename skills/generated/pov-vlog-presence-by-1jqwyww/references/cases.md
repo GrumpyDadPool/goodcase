@@ -1,6 +1,6 @@
 # Case evidence
 
-This is an unofficial synthesis of a recurring method found in 5 published Cases attributed to doctorwasif. It is not an official Skill from that creator.
+This is an unofficial synthesis of a recurring method found in 6 published Cases attributed to doctorwasif. It is not an official Skill from that creator.
 
 ## Operating rule
 
@@ -89,7 +89,30 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > A gym in the early evening: dumbbell rack, mirror wall, a bench, cable machines two stations away, water bottl…
 
-### E5 · 训练后健身房 Vlog
+### E5 · 女孩卧室自拍试用润肤霜缓解干皮
+
+- Creator: @doctorwasif
+- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-6-create-a-highly-realistic-spontaneous-30-second-smartphone-video-using-the-upl-5f8fb10a65c5) · [finished media](https://media.goodcase.ai/cases/15b20770fa70.mp4) · [poster](https://media.goodcase.ai/cases/1c44f239a450.jpg) · [original source](https://x.com/doctorwasif/status/2135250246431101083)
+- Summary: Authentic UGC Product Review Create Natural, Relatable TikTok-Style Product Testimonials with AI. Seedance 2.6 available on @TapNow_AI Prompt: Create a highly r…
+- Prompt excerpt:
+
+> Create a highly realistic, spontaneous 30-second smartphone video using the uploaded reference image as the exact character identity. Preserve her facial features, skin tone, brown eyes, eyebrows, lips, and long dark wavy hair consistently throughout.
+>
+> **Camera & Setting:** A phone propped on a dresser at chest height, completely static with occasional tiny bumps. A modest, lived-in Indian middle-class bedroom in the afternoon, with warm natural window light, a spinning ceiling fan, faded floral curtains, clothes on a chair, and a steel water bottle. Authentic phone-camera quality with mild noise, compression, and flat HDR. No cinematic styling.
+>
+> **Character & Appearance:** Young woman in her early 20s wearing a faded rust-orange cotton kurti, sleeves rolled up, with her hair in a loose side braid. Minimal makeup, visible natural skin texture, and slightly dry, ashy patches on her forearms. Expressive, relaxed, and naturally playful.
+>
+> **Voice:** Native General American Gen Z accent, casual conversational delivery, natural vocal fry, spontaneous pauses, and expressive intonation. Accurate lip-sync throughout.
+>
+> **Scene & Dialogue:**
+>
+> - **0–6s:** Starts mid-action scratching her dry forearm, showing it to the camera with an annoyed expression: "Okay, so winter has decided to turn my arms into a map. Like, I can see countries." She laughs.
+>
+> - **6–12s:** Rubs her elbow and wrist while complaining: "I've tried the thick cream, the one that smells like a hospital, the coconut oil my mom keeps pushing... my skin just drinks it and goes, 'Is that all?'" Shrugs and rolls her eyes.
+>
+> -…
+
+### E6 · 训练后健身房 Vlog
 
 - Creator: @doctorwasif
 - Evidence: [GoodCase](https://goodcase.ai/cases/vlog-314227c7545c) · [finished media](https://media.goodcase.ai/cases/d10c5d55f742.webm) · [poster](https://media.goodcase.ai/cases/d214dd09f572.jpg) · [original source](https://x.com/doctorwasif/status/2083048782581858681)
@@ -117,7 +140,8 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 偶像女孩的高强度间歇训练日志 | @doctorwasif | [GoodCase](https://goodcase.ai/cases/doctorwasif-seedance-ai-653b4911153b) | [Media](https://media.goodcase.ai/cases/fcc46a8dcf17.mp4) | [Original](https://x.com/doctorwasif/status/2093191801763233991) | E2 |
 | Korean Idol Backstage Fitting Vlog | @doctorwasif | [GoodCase](https://goodcase.ai/cases/korean-idol-backstage-fitting-vlog) | [Media](https://media.goodcase.ai/media/video/korean-idol-backstage-fitting-vlog.mp4) | [Original](https://x.com/doctorwasif/status/2081353850779550056) | E3 |
 | 健身房自拍因暗恋分心掉了哑铃 | @doctorwasif | [GoodCase](https://goodcase.ai/cases/seedance-2-5-dv-16mm-tape-camcorder-handheld-feel-7af91752e10c) | [Media](https://media.goodcase.ai/cases/b94c5d7241d6.mp4) | [Original](https://x.com/doctorwasif/status/2121113184706920701) | E4 |
-| 训练后健身房 Vlog | @doctorwasif | [GoodCase](https://goodcase.ai/cases/vlog-314227c7545c) | [Media](https://media.goodcase.ai/cases/d10c5d55f742.webm) | [Original](https://x.com/doctorwasif/status/2083048782581858681) | E5 |
+| 女孩卧室自拍试用润肤霜缓解干皮 | @doctorwasif | [GoodCase](https://goodcase.ai/cases/seedance-2-6-create-a-highly-realistic-spontaneous-30-second-smartphone-video-using-the-upl-5f8fb10a65c5) | [Media](https://media.goodcase.ai/cases/15b20770fa70.mp4) | [Original](https://x.com/doctorwasif/status/2135250246431101083) | E5 |
+| 训练后健身房 Vlog | @doctorwasif | [GoodCase](https://goodcase.ai/cases/vlog-314227c7545c) | [Media](https://media.goodcase.ai/cases/d10c5d55f742.webm) | [Original](https://x.com/doctorwasif/status/2083048782581858681) | E6 |
 
 ## Derivation boundary
 
