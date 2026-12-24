@@ -1,6 +1,6 @@
 # Case evidence
 
-This is an unofficial synthesis of a recurring method found in 14 published Cases attributed to MotionSites. It is not an official Skill from that creator.
+This is an unofficial synthesis of a recurring method found in 15 published Cases attributed to MotionSites. It is not an official Skill from that creator.
 
 ## Operating rule
 
@@ -278,6 +278,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | Portfolio About | MotionSites | [GoodCase](https://goodcase.ai/cases/portfolio-about) | [Media](https://media.goodcase.ai/cases/64ad3c467e32.webp) | [Original](https://motionsites.ai/?prompt=portfolio-about) | E— |
 | Portfolio Cosmic | MotionSites | [GoodCase](https://goodcase.ai/cases/portfolio-cosmic) | [Media](https://media.goodcase.ai/cases/cabdb2cf1961.gif) | [Original](https://motionsites.ai/?prompt=portfolio-cosmic-hero) | E— |
 | Prisma Creative Studio | MotionSites | [GoodCase](https://goodcase.ai/cases/prisma-creative-studio) | [Media](https://media.goodcase.ai/cases/ba4c62201b67.webp) | [Original](https://motionsites.ai/?prompt=prisma-landing) | E— |
+| Sonu Studio | MotionSites | [GoodCase](https://goodcase.ai/cases/sonu-studio) | [Media](https://media.goodcase.ai/cases/233eb04a6af4.mp4) | [Original](https://motionsites.ai/?prompt=bento-morph-studio) | E— |
 | Subscription Agency | MotionSites | [GoodCase](https://goodcase.ai/cases/subscription-agency) | [Media](https://media.goodcase.ai/cases/5762e3699e39.mp4) | [Original](https://motionsites.ai/?prompt=subscription-agency) | E— |
 | Video Studio | MotionSites | [GoodCase](https://goodcase.ai/cases/video-studio) | [Media](https://media.goodcase.ai/cases/f0d861adcff8.mp4) | [Original](https://motionsites.ai/?prompt=video-studio) | E— |
 

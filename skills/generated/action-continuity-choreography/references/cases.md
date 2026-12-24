@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 124 published Cases across 77 creators.
+This workflow is derived from 128 published Cases across 79 creators.
 
 ## Operating rule
 
@@ -43,7 +43,24 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > The character must not remain static during construction. As each new body region forms, it should already begin moving naturally. The feet plant and adjust, the legs shift weight, the hips rotate, the torso twists, the shoulders open, the arms f…
 
-### E4 · Seedance 2.5 地下设施超写实动作戏
+### E4 · 红发少年夜巷持翼剑战黑虫
+
+- Creator: @aimikoda
+- Evidence: [GoodCase](https://goodcase.ai/cases/aimikoda-kling-ai-40996a34cdd1) · [finished media](https://media.goodcase.ai/cases/a8f5638789e0.mp4) · [poster](https://media.goodcase.ai/cases/6d1f18df9967.jpg) · [original source](https://x.com/aimikoda/status/2134814173767053678)
+- Summary: A Gift from the Heavens I think I've figured out how to prevent the reference collage from bleeding into the video when using it as the first frame in Kling 4.5…
+- Prompt excerpt:
+
+> A Gift from the Heavens
+>
+> I think I've figured out how to prevent the reference collage from bleeding into the video when using it as the first frame in Kling 4.5 preview. It worked in three out of four draft generations.
+>
+> Here's the method: place your intended first frame as the first panel of the collage, describe each panel individually in your prompt and explicitly instruct the model to show Panel 1 directly without zooming in.
+>
+> The model also follows the prompt quite well. With a few wording changes, this method might even work without including the intended first frame in the collage.
+>
+> I've included the collage I used and example of the panel descriptions  below.
+
+### E5 · Seedance 2.5 地下设施超写实动作戏
 
 - Creator: @AiwithElisia
 - Evidence: [GoodCase](https://goodcase.ai/cases/aiwithelisia-seedance-ai-0084e9601557) · [finished media](https://media.goodcase.ai/media/video/aiwithelisia-seedance-ai-0084e9601557.mp4) · [poster](https://media.goodcase.ai/media/poster/aiwithelisia-seedance-ai-0084e9601557.jpg) · [original source](https://x.com/AiwithElisia/status/2089580979560337437)
@@ -62,7 +79,30 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > Ultra-realistic human skin, detailed facial expressions, physically accurate movement, realis…
 
-### E5 · 测试房里按顺序做完六个动作
+### E6 · 风暴追逐者驾车驶向巨型龙卷风
+
+- Creator: @Aria_Nawi
+- Evidence: [GoodCase](https://goodcase.ai/cases/aria-nawi-kling-ai-f18121700d3d) · [finished media](https://media.goodcase.ai/cases/ea0bbbf5e978.mp4) · [poster](https://media.goodcase.ai/cases/39975548037a.jpg) · [original source](https://x.com/Aria_Nawi/status/2135079969638498770)
+- Summary: I asked GPT-6.3 Astra to direct a film. Then Kling 4.5 Preview shot all 45 seconds in one go. Here's what actually happened: → I gave Astra one brief: a storm c…
+- Prompt excerpt:
+
+> I asked GPT-6.3 Astra to direct a film. Then Kling 4.5 Preview shot all 45 seconds in one go.
+>
+> Here's what actually happened:
+>
+> → I gave Astra one brief: a storm chaser driving into a mile-wide tornado
+> → Astra wrote the shot list, the camera moves, the sound design and the full Kling prompt
+> → Kling MCP sent it straight to Kling from inside GPT. No tab switching, no copy-pasting
+> → One pass, 45 seconds, real sound. Same truck, same driver, same storm in every shot
+>
+> My workflow: test with a cheap 480p draft first, then upgrade the approved draft to 1080p.
+>
+> I walk through every step in the tutorial below.
+>
+> Try Kling MCP: https://t.co/vO9jCMd3Im
+> 480p video generation starts at $0.014/sec until Dec 21, 24:00 (UTC+8).
+
+### E7 · 测试房里按顺序做完六个动作
 
 - Creator: @cocktailpeanut
 - Evidence: [GoodCase](https://goodcase.ai/cases/can-reason-i-wanted-to-see-if-reasoning-could) · [finished media](https://media.goodcase.ai/cases/cda3ecc92797.webm) · [poster](https://media.goodcase.ai/cases/bbf4883d7fe0.jpg) · [original source](https://x.com/cocktailpeanut/status/2085893756688167396)
@@ -71,7 +111,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 
 > A single continuous fixed wide shot in a plain, brightly lit test room, filmed like an unedited behavioral experiment. At the start, a red cube is on a table, a drawer is closed, a lamp is off, a chair sits precisely inside a taped floor outline, a hat hangs on a wall hook beside a bare mannequin, and a door is open. One person quickly performs six clearly separated actions in this exact order: places the red cube on a shelf, opens the drawer, turns on the lamp, moves the chair away from its taped outline, takes the hat from the hook and puts it on the mannequin, then closes the door. An off-screen instructor clearly says, "Undo only the last three actions." The person pauses briefly, understands the instruction, and carries it out exactly. No cuts, no time jumps, no extra actions, no additional dialogue, realistic synchronized room sounds.
 
-### E6 · 魔幻都市奇幻战斗动画
+### E8 · 魔幻都市奇幻战斗动画
 
 - Creator: @haruuraeadss
 - Evidence: [GoodCase](https://goodcase.ai/cases/case-16429da4be7b) · [finished media](https://media.goodcase.ai/media/video/case-16429da4be7b.mp4) · [poster](https://media.goodcase.ai/media/poster/case-16429da4be7b.jpg) · [original source](https://x.com/haruuraeadss/status/2080976327231107259)
@@ -95,65 +135,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 > 【攻撃展開】
 > 開始時、主人公の掌前に主ゲートが形成される。二層から四層の不完全な同心円ゲートで、各リングは前…
 
-### E7 · 赛博朋克赛博之刃战斗
-
-- Creator: @luxaios
-- Evidence: [GoodCase](https://goodcase.ai/cases/case-1a9a2c659866) · [finished media](https://media.goodcase.ai/media/video/case-1a9a2c659866.mp4) · [poster](https://media.goodcase.ai/media/poster/case-1a9a2c659866.jpg) · [original source](https://x.com/luxaios/status/2080628740955218120)
-- Summary: 一个为 Seedance 2.0 设计的电影级战斗提示词，主角是一位身处反乌托邦工业城市的银发青年，展现精准的剑术动作和数字粒子特效。
-- Prompt excerpt:
-
-> Ultra cinematic dystopian cyberpunk combat sequence, 7 seconds.
->
-> A platinum silver-haired young man wearing a long black futuristic coat with a white skeletal spine design fights inside a ruined industrial city at night. He wields a glowing black-and-red cyber blade. Faceless armored enemies surround him in smoke and flickering red emergency light.
->
-> 0.0–1.0s
-> Low-angle close-up. He quickly draws the cyber blade from behind his coat. The blade activates with sharp red energy running along its edge. Wind moves his silver hair and long coat.
->
-> 1.0–2.3s
-> He dashes forward with explosive speed and performs one clean horizontal slash through the first masked enemy. The enemy instantly dissolves into black digital particles, red sparks, and glitch fragments. No blood.
->
-> 2.3–3.7s
-> Without stopping, he spins, ducks under an attack, and cuts diagonally through two approaching enemies. Both bodies break apart into ash-like pixels and luminous fragments before touching the ground.
->
-> 3.7–5.1s
-> Tracking side shot. He runs along a broken concrete wall, pushes off, and performs an aerial rotating slash through another enemy. The enemy vanishes in a circular burst of digital dust.
->
-> 5.1–6.2s
-> He lands in a low crouch. The long coat sweeps across the wet ground. Remaining particles drift behind him while the cyber blade leaves a fading red light trail.
->
-> 6.2–7.0s
-> Hero close-up. He slowly rises and turns his face toward the camera, calm and emotionless. The cyber blade powers down as the final enemy disintegrates in the background. Red light flickers, then cut to black.
->
-> Visual style: ultra realistic,…
-
-### E8 · 韩国社区动作喜剧场景
-
-- Creator: @AIwithSynthia
-- Evidence: [GoodCase](https://goodcase.ai/cases/case-1e4f684b45b0) · [finished media](https://media.goodcase.ai/cases/955088198bf2.mp4) · [poster](https://media.goodcase.ai/cases/7e37d7f736d0.jpg) · [original source](https://x.com/AIwithSynthia/status/2097532372921229702)
-- Summary: 一个关于韩国住宅区喜剧场景的详细提示词，重点在于保持角色一致性并呈现手持摄像机的视觉美感。
-- Prompt excerpt:
-
-> Create a 30-second, 1080p ultra-realistic Korean neighborhood action-comedy scene using the uploaded images as exact visual references. Keep the same characters, faces, hair, outfits and environment consistent throughout.
-> CHARACTERS:
-> Young Korean woman, early 20s, long straight black hair, green cropped long-sleeve top, loose blue jeans and silver jewelry; confident, expressive and fearless.
-> Young Korean man, early 20s, short black hair, gray button-up shirt, dark trousers and white sneakers; cocky at first, then increasingly nervous.
-> SHOT 1
-> The woman walks down a quiet residential street carrying a small grocery bag. She notices the man riding a tiny electric scooter toward her way too fast.
-> SHOT 2
-> He suddenly rings the bell repeatedly and gestures for her to move. She calmly steps aside, watching him pass with an annoyed expression.
-> SHOT 3
-> A few seconds later, the scooter rolls back into frame by itself. The man runs after it, desperately trying to catch it.
-> SHOT 4
-> The woman watches him sprint past her. She casually sticks out one foot and stops the scooter before it rolls into the street.
-> SHOT 5
-> He finally reaches her, out of breath, and says, “Wait… you stopped it?” She simply looks at him and says, “You’re welcome.”
-> SHOT 6
-> He grabs the scooter and tries to ride away again, but the woman notices his grocery bag has fallen open and vegetables are rolling down the sidewalk.
-> SHOT 7
-> She quickly catches several vegetables before they reach the road. The man stands there embarrassed while an elderly neighbor watches and quietly laughs.
-> SHOT 8
-> The woman hands everything back t…
-
 ## Evidence index
 
 | Case | Creator | GoodCase evidence | Finished media | Original source | Card |
@@ -161,11 +142,13 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 单图生成的雨林赛车一镜到底追逐 | Umesh | [GoodCase](https://goodcase.ai/cases/30s-one-take-rainforest-race-chase-from-single-image) | [Media](https://media.goodcase.ai/cases/16a077baa7df.mp4) | [Original](https://x.com/umesh_ai/status/2103382240571138220) | E1 |
 | 御剑修仙者战穷奇：3D CG 仙侠特效战斗场面（Seedance 2.5） | 袋鼠帝 | [GoodCase](https://goodcase.ai/cases/3d-cg-seedance-2-5-2453b4b4307a) | [Media](https://media.goodcase.ai/cases/bcf271199025.mp4) | [Original](https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247519871&idx=1&sn=6c800d0dfcb8afb69c418751cdfd0d3b&gc=scene-3dcg-battle) | E2 |
 | 空境中颜料自足向上塑成符札剑客 | @aimikoda | [GoodCase](https://goodcase.ai/cases/aimikoda-ai-6591769c6107) | [Media](https://media.goodcase.ai/cases/dabe1663a8d4.mp4) | [Original](https://x.com/aimikoda/status/2130954403641197003) | E3 |
-| Seedance 2.5 地下设施超写实动作戏 | @AiwithElisia | [GoodCase](https://goodcase.ai/cases/aiwithelisia-seedance-ai-0084e9601557) | [Media](https://media.goodcase.ai/media/video/aiwithelisia-seedance-ai-0084e9601557.mp4) | [Original](https://x.com/AiwithElisia/status/2089580979560337437) | E4 |
-| 测试房里按顺序做完六个动作 | @cocktailpeanut | [GoodCase](https://goodcase.ai/cases/can-reason-i-wanted-to-see-if-reasoning-could) | [Media](https://media.goodcase.ai/cases/cda3ecc92797.webm) | [Original](https://x.com/cocktailpeanut/status/2085893756688167396) | E5 |
-| 魔幻都市奇幻战斗动画 | @haruuraeadss | [GoodCase](https://goodcase.ai/cases/case-16429da4be7b) | [Media](https://media.goodcase.ai/media/video/case-16429da4be7b.mp4) | [Original](https://x.com/haruuraeadss/status/2080976327231107259) | E6 |
-| 赛博朋克赛博之刃战斗 | @luxaios | [GoodCase](https://goodcase.ai/cases/case-1a9a2c659866) | [Media](https://media.goodcase.ai/media/video/case-1a9a2c659866.mp4) | [Original](https://x.com/luxaios/status/2080628740955218120) | E7 |
-| 韩国社区动作喜剧场景 | @AIwithSynthia | [GoodCase](https://goodcase.ai/cases/case-1e4f684b45b0) | [Media](https://media.goodcase.ai/cases/955088198bf2.mp4) | [Original](https://x.com/AIwithSynthia/status/2097532372921229702) | E8 |
+| 红发少年夜巷持翼剑战黑虫 | @aimikoda | [GoodCase](https://goodcase.ai/cases/aimikoda-kling-ai-40996a34cdd1) | [Media](https://media.goodcase.ai/cases/a8f5638789e0.mp4) | [Original](https://x.com/aimikoda/status/2134814173767053678) | E4 |
+| Seedance 2.5 地下设施超写实动作戏 | @AiwithElisia | [GoodCase](https://goodcase.ai/cases/aiwithelisia-seedance-ai-0084e9601557) | [Media](https://media.goodcase.ai/media/video/aiwithelisia-seedance-ai-0084e9601557.mp4) | [Original](https://x.com/AiwithElisia/status/2089580979560337437) | E5 |
+| 风暴追逐者驾车驶向巨型龙卷风 | @Aria_Nawi | [GoodCase](https://goodcase.ai/cases/aria-nawi-kling-ai-f18121700d3d) | [Media](https://media.goodcase.ai/cases/ea0bbbf5e978.mp4) | [Original](https://x.com/Aria_Nawi/status/2135079969638498770) | E6 |
+| 测试房里按顺序做完六个动作 | @cocktailpeanut | [GoodCase](https://goodcase.ai/cases/can-reason-i-wanted-to-see-if-reasoning-could) | [Media](https://media.goodcase.ai/cases/cda3ecc92797.webm) | [Original](https://x.com/cocktailpeanut/status/2085893756688167396) | E7 |
+| 魔幻都市奇幻战斗动画 | @haruuraeadss | [GoodCase](https://goodcase.ai/cases/case-16429da4be7b) | [Media](https://media.goodcase.ai/media/video/case-16429da4be7b.mp4) | [Original](https://x.com/haruuraeadss/status/2080976327231107259) | E8 |
+| 赛博朋克赛博之刃战斗 | @luxaios | [GoodCase](https://goodcase.ai/cases/case-1a9a2c659866) | [Media](https://media.goodcase.ai/media/video/case-1a9a2c659866.mp4) | [Original](https://x.com/luxaios/status/2080628740955218120) | E— |
+| 韩国社区动作喜剧场景 | @AIwithSynthia | [GoodCase](https://goodcase.ai/cases/case-1e4f684b45b0) | [Media](https://media.goodcase.ai/cases/955088198bf2.mp4) | [Original](https://x.com/AIwithSynthia/status/2097532372921229702) | E— |
 | 黑暗中世纪骑士动画提示词 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/case-1f52d26f0cc2) | [Media](https://media.goodcase.ai/cases/0cc28dc97505.mp4) | [Original](https://x.com/itsSaira_1/status/2125830511646081486) | E— |
 | 动画海盗动作序列 | @itsshara_ai | [GoodCase](https://goodcase.ai/cases/case-30f9477f562c) | [Media](https://media.goodcase.ai/media/video/case-30f9477f562c.mp4) | [Original](https://x.com/itsshara_ai/status/2079565454436426187) | E— |
 | 凤凰骑士变身序列 | @LudovicCreator | [GoodCase](https://goodcase.ai/cases/case-4306bf4e075c) | [Media](https://media.goodcase.ai/media/video/case-4306bf4e075c.mp4) | [Original](https://x.com/LudovicCreator/status/2081092171428401560) | E— |
@@ -176,8 +159,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 多元宇宙维度传送门坠落 | @NababUddin2 | [GoodCase](https://goodcase.ai/cases/case-b8e777843103) | [Media](https://media.goodcase.ai/media/video/case-b8e777843103.mp4) | [Original](https://x.com/NababUddin2/status/2079428121133240602) | E— |
 | 角斗场决斗动作 | @viperstudios4 | [GoodCase](https://goodcase.ai/cases/case-c0cf557563b7) | [Media](https://media.goodcase.ai/media/video/case-c0cf557563b7.mp4) | [Original](https://x.com/viperstudios4/status/2081137523536109682) | E— |
 | 电影级动漫魔法剑战 | @haruuraeadss | [GoodCase](https://goodcase.ai/cases/case-c32e6c3bb2c5) | [Media](https://media.goodcase.ai/media/video/case-c32e6c3bb2c5.mp4) | [Original](https://x.com/haruuraeadss/status/2080539077603172597) | E— |
-| 传奇骑士堡垒之战 | @CharaspowerAI | [GoodCase](https://goodcase.ai/cases/case-c726edc4268d) | [Media](https://media.goodcase.ai/media/video/case-c726edc4268d.mp4) | [Original](https://x.com/CharaspowerAI/status/2080306973220725206) | E— |
-| 珠宝精品店武术动作大片 | @mimu_ai1 | [GoodCase](https://goodcase.ai/cases/case-d0f11d1ff17c) | [Media](https://media.goodcase.ai/cases/829eb48c60a3.mp4) | [Original](https://x.com/mimu_ai1/status/2091215411341930633) | E— |
 
 ## Derivation boundary
 

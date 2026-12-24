@@ -1,6 +1,6 @@
 # Case evidence
 
-This is an unofficial synthesis of a recurring method found in 8 published Cases attributed to doctorwasif. It is not an official Skill from that creator.
+This is an unofficial synthesis of a recurring method found in 9 published Cases attributed to doctorwasif. It is not an official Skill from that creator.
 
 ## Operating rule
 
@@ -119,7 +119,38 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > 24–30s: The pounding suddenly stops. Eerie silence. She slowly films the exhausted survivors. The timestamp keeps ticking, signal drops to zero, and the livestream freezes on her frightened face with a final glitch—raw, unresolved found-footage ending.
 
-### E5 · Seedance 2.5 韩剧家庭晚餐悬疑
+### E5 · Seedance 2.5 韩式丧尸空难 30 秒
+
+- Creator: @doctorwasif
+- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-30-15a89b40c99f) · [finished media](https://media.goodcase.ai/cases/92a5a2970db5.mp4) · [poster](https://media.goodcase.ai/cases/09be110609b4.jpg) · [original source](https://x.com/doctorwasif/status/2123282204507926713)
+- Summary: doctorwasif：Seedance 2.5 on OpenArt，30 秒韩式丧尸空难片，正文含角色/环境/15 个 2 秒镜头/摄影/音频/负向提示完整英文提示词，需上传主角参考脸。
+- Prompt excerpt:
+
+> Create a 30-second ultra-photorealistic Korean zombie-disaster thriller set aboard a packed wide-body jet flying at night.
+>
+> Characters: Character A is the female lead. Preserve her exact reference face, hairstyle, outfit and body proportions throughout. A Korean flight attendant in a navy uniform with a red scarf, a sweating middle-aged man in a gray suit (Patient Zero), ordinary passengers turning into zombies, and a Korean pilot.
+>
+> Environment: Consistent airplane cabin with blue seats, two aisles, dim purple-blue lighting, overhead bins, yellow oxygen masks, front galley, beverage cart and reinforced cockpit door. Night clouds and a distant illuminated city outside.
+>
+> 15 rapid cinematic shots (2 seconds each):
+>
+> 1. Quiet flight, passengers sleeping; heroine listening to headphones.
+> 2. Patient Zero trembles, sweats and develops dark neck veins.
+> 3. Violent turbulence, flickering lights and falling luggage.
+> 4. First passenger transforms and attacks.
+> 5. Oxygen masks drop as zombies emerge.
+> 6. Heroine escapes toward the front, pursued by infected passengers.
+> 7. Flight attendant rams a metal beverage cart into zombies.
+> 8. Heroine and attendant barricade the galley.
+> 9. Infected passenger breaks through the cockpit door.
+> 10. Pilot turns into a zombie and collapses onto controls.
+> 11. Plane suddenly dives toward the city.
+> 12. Zero-gravity chaos: heroine floats among oxygen masks and debris.
+> 13. Terrified heroine sees the approaching city through the window.
+> 14. She grips the flight attendant's hand as the plane descends.
+> 15. Exterior shot: jet crashes behind the night skyline in a ma…
+
+### E6 · Seedance 2.5 韩剧家庭晚餐悬疑
 
 - Creator: @doctorwasif
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-e9b287ea6f3a) · [finished media](https://media.goodcase.ai/cases/9fabc55bef30.mp4) · [poster](https://media.goodcase.ai/cases/2f410b5ea446.jpg) · [original source](https://x.com/doctorwasif/status/2118934466953712026)
@@ -153,7 +184,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 > 11. Terrified, Seo-yeon asks Min-jun: "우리 전에 만난 적 있어?" (Have we met before?) He says nothing.
 > 12. Extreme close-up of the photograph's back, revealing…
 
-### E6 · 韩屋烛影驱邪仪式
+### E7 · 韩屋烛影驱邪仪式
 
 - Creator: @doctorwasif
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-30-sec-cinematic-korean-folk-horror-ritual-78323fedb479) · [finished media](https://media.goodcase.ai/cases/0b45e6994cdf.mp4) · [poster](https://media.goodcase.ai/cases/52e979f23a9f.jpg) · [original source](https://x.com/doctorwasif/status/2097533759944090052)
@@ -173,7 +204,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > Style: cinematic Korean folk horror, dark wooden interior, warm candlelight, deep shadows, tense atmosphere, realistic, unsettling, dramatic camera movement.
 
-### E7 · 列车玻璃门后的感染者突袭
+### E8 · 列车玻璃门后的感染者突袭
 
 - Creator: @doctorwasif
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-shot-1-0-0-1-2s-character-a-face-and-outfit-matching-the-reference-image-s-6d712bba22c5) · [finished media](https://media.goodcase.ai/cases/9027d010bc75.mp4) · [poster](https://media.goodcase.ai/cases/20e977da4dd0.jpg) · [original source](https://x.com/doctorwasif/status/2098081350205194721)
@@ -212,29 +243,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > Sho…
 
-### E8 · 夜行卧铺列车感染爆发
-
-- Creator: @doctorwasif
-- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-shot-1-0-0-1-2s-image-1-face-and-outfit-matching-reference-lying-in-b6d9ef0e370e) · [finished media](https://media.goodcase.ai/media/video/seedance-shot-1-0-0-1-2s-image-1-face-and-outfit-matching-reference-lying-in-b6d9ef0e370e.mp4) · [poster](https://media.goodcase.ai/media/poster/seedance-shot-1-0-0-1-2s-image-1-face-and-outfit-matching-reference-lying-in-b6d9ef0e370e.jpg) · [original source](https://x.com/doctorwasif/status/2095373753983369666)
-- Summary: The Zombie Express. Made with Seedance 2.5 on @openart_ai Prompt: Shot 1 (0.0–1.2s): <<<image_1>>>, face and outfit matching reference, lying in upper bunk of a…
-- Prompt excerpt:
-
-> Shot 1 (0.0–1.2s): <<<image_1>>>, face and outfit matching reference, lying in upper bunk of a dim sleeper cabin, feverish and sweating, eyes fluttering open, curtain half-drawn.
-> Shot 2 (1.2–2.2s): Close-up of her hand gripping the bunk edge, dark veins emerging beneath the skin, shallow breathing, blue nightlight.
-> Shot 3 (2.2–3.3s): Her eyes cloud milky white as her head stiffly tilts toward the bunk edge, eerie stillness.
-> Shot 4 (3.3–4.3s): Dark blood drips from her lips onto the curtain below, extreme close-up, slow motion.
-> Shot 5 (4.3–5.3s): A sleeping passenger stirs as another blood drop lands on his forehead.
-> Shot 6 (5.3–6.3s): Wide view of the stacked bunks, her silhouette slowly leaning over the edge above the sleeping passenger.
-> Shot 7 (6.3–7.5s): She drops silently onto the lower bunk, straddling him; curtain sways as her feral bloodshot eyes fill the frame.
-> Shot 8 (7.5–8.7s): She bites deeply into his neck; his eyes snap open in shock and pain, slow-motion impact.
-> Shot 9 (8.7–9.8s): Close-up of the wound as dark veins rapidly branch across his skin.
-> Shot 10 (9.8–10.8s): His body convulses violently, curtain thrashing as the cabin light flickers.
-> Shot 11 (10.8–11.8s): His eyes turn milky white, jaw twitching as dark veins spread across his face.
-> Shot 12 (11.8–12.8s): He throws his head back with an inhuman scream, ripping the curtain open.
-> Shot 13 (12.8–13.8s): A nearby passenger wakes and cautiously peers from his bunk into the corridor.
-> Shot 14 (13.8–14.8s): The infected passenger suddenly lunges into the corridor and attacks him.
-> Shot 15 (14.8–15.8s): Chaos er…
-
 ## Evidence index
 
 | Case | Creator | GoodCase evidence | Finished media | Original source | Card |
@@ -243,10 +251,11 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 末日韩式天台恐怖片 | @doctorwasif | [GoodCase](https://goodcase.ai/cases/case-b529ffbdfd9a) | [Media](https://media.goodcase.ai/cases/f957750571e1.mp4) | [Original](https://x.com/doctorwasif/status/2090305873373810874) | E2 |
 | 列车车厢丧尸感染爆发 | @doctorwasif | [GoodCase](https://goodcase.ai/cases/doctorwasif-seedance-ai-117496b404a6) | [Media](https://media.goodcase.ai/cases/6af197589643.mp4) | [Original](https://x.com/doctorwasif/status/2093550743945105687) | E3 |
 | 夜班列车感染爆发实录 | @doctorwasif | [GoodCase](https://goodcase.ai/cases/seedance-0-4s-character-a-matching-the-reference-image-livestreams-herself-on-a-dark-672f3482fa3b) | [Media](https://media.goodcase.ai/cases/8ee95ce14625.mp4) | [Original](https://x.com/doctorwasif/status/2098639106712784933) | E4 |
-| Seedance 2.5 韩剧家庭晚餐悬疑 | @doctorwasif | [GoodCase](https://goodcase.ai/cases/seedance-2-5-e9b287ea6f3a) | [Media](https://media.goodcase.ai/cases/9fabc55bef30.mp4) | [Original](https://x.com/doctorwasif/status/2118934466953712026) | E5 |
-| 韩屋烛影驱邪仪式 | @doctorwasif | [GoodCase](https://goodcase.ai/cases/seedance-30-sec-cinematic-korean-folk-horror-ritual-78323fedb479) | [Media](https://media.goodcase.ai/cases/0b45e6994cdf.mp4) | [Original](https://x.com/doctorwasif/status/2097533759944090052) | E6 |
-| 列车玻璃门后的感染者突袭 | @doctorwasif | [GoodCase](https://goodcase.ai/cases/seedance-shot-1-0-0-1-2s-character-a-face-and-outfit-matching-the-reference-image-s-6d712bba22c5) | [Media](https://media.goodcase.ai/cases/9027d010bc75.mp4) | [Original](https://x.com/doctorwasif/status/2098081350205194721) | E7 |
-| 夜行卧铺列车感染爆发 | @doctorwasif | [GoodCase](https://goodcase.ai/cases/seedance-shot-1-0-0-1-2s-image-1-face-and-outfit-matching-reference-lying-in-b6d9ef0e370e) | [Media](https://media.goodcase.ai/media/video/seedance-shot-1-0-0-1-2s-image-1-face-and-outfit-matching-reference-lying-in-b6d9ef0e370e.mp4) | [Original](https://x.com/doctorwasif/status/2095373753983369666) | E8 |
+| Seedance 2.5 韩式丧尸空难 30 秒 | @doctorwasif | [GoodCase](https://goodcase.ai/cases/seedance-2-5-30-15a89b40c99f) | [Media](https://media.goodcase.ai/cases/92a5a2970db5.mp4) | [Original](https://x.com/doctorwasif/status/2123282204507926713) | E5 |
+| Seedance 2.5 韩剧家庭晚餐悬疑 | @doctorwasif | [GoodCase](https://goodcase.ai/cases/seedance-2-5-e9b287ea6f3a) | [Media](https://media.goodcase.ai/cases/9fabc55bef30.mp4) | [Original](https://x.com/doctorwasif/status/2118934466953712026) | E6 |
+| 韩屋烛影驱邪仪式 | @doctorwasif | [GoodCase](https://goodcase.ai/cases/seedance-30-sec-cinematic-korean-folk-horror-ritual-78323fedb479) | [Media](https://media.goodcase.ai/cases/0b45e6994cdf.mp4) | [Original](https://x.com/doctorwasif/status/2097533759944090052) | E7 |
+| 列车玻璃门后的感染者突袭 | @doctorwasif | [GoodCase](https://goodcase.ai/cases/seedance-shot-1-0-0-1-2s-character-a-face-and-outfit-matching-the-reference-image-s-6d712bba22c5) | [Media](https://media.goodcase.ai/cases/9027d010bc75.mp4) | [Original](https://x.com/doctorwasif/status/2098081350205194721) | E8 |
+| 夜行卧铺列车感染爆发 | @doctorwasif | [GoodCase](https://goodcase.ai/cases/seedance-shot-1-0-0-1-2s-image-1-face-and-outfit-matching-reference-lying-in-b6d9ef0e370e) | [Media](https://media.goodcase.ai/media/video/seedance-shot-1-0-0-1-2s-image-1-face-and-outfit-matching-reference-lying-in-b6d9ef0e370e.mp4) | [Original](https://x.com/doctorwasif/status/2095373753983369666) | E— |
 
 ## Derivation boundary
 
