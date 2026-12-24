@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 48 published Cases across 26 creators.
+This workflow is derived from 49 published Cases across 26 creators.
 
 ## Operating rule
 
@@ -222,6 +222,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 圣诞假面舞会午夜露出非人之眼 | @miiarosee7 | [GoodCase](https://goodcase.ai/cases/miiarosee7-seedance-2-5-ai-d5a22380b193) | [Media](https://media.goodcase.ai/cases/3ed53576661b.mp4) | [Original](https://x.com/miiarosee7/status/2133506354749063636) | E— |
 | 午夜电梯里的镜像追猎 | @saniaspeaks_ | [GoodCase](https://goodcase.ai/cases/saniaspeaks-seedance-ai-575658372136) | [Media](https://media.goodcase.ai/media/video/saniaspeaks-seedance-ai-575658372136.mp4) | [Original](https://x.com/saniaspeaks_/status/2091483449815126134) | E— |
 | 夜班列车感染爆发实录 | @doctorwasif | [GoodCase](https://goodcase.ai/cases/seedance-0-4s-character-a-matching-the-reference-image-livestreams-herself-on-a-dark-672f3482fa3b) | [Media](https://media.goodcase.ai/cases/8ee95ce14625.mp4) | [Original](https://x.com/doctorwasif/status/2098639106712784933) | E— |
+| Seedance 2.5 韩式丧尸空难 30 秒 | @doctorwasif | [GoodCase](https://goodcase.ai/cases/seedance-2-5-30-15a89b40c99f) | [Media](https://media.goodcase.ai/cases/92a5a2970db5.mp4) | [Original](https://x.com/doctorwasif/status/2123282204507926713) | E— |
 | 雨夜门廊上的诡异南瓜灯与惊恐男子 | @nawalsehar | [GoodCase](https://goodcase.ai/cases/seedance-2-5-a-terrifying-halloween-night-unfolds-on-a-rain-soaked-wooden-porch-where-a-rea-1d5d12feaa79) | [Media](https://media.goodcase.ai/cases/73c176774b2b.mp4) | [Original](https://x.com/nawalsehar/status/2115022630004851185) | E— |
 | 黄昏郊区街头的感染突袭与邻里反击 | @auqibhabib | [GoodCase](https://goodcase.ai/cases/seedance-2-5-cinematic-horror-action-short-film-opens-with-an-instant-attack-no-slow-build-f8ebf859523e) | [Media](https://media.goodcase.ai/cases/8f39846baced.mp4) | [Original](https://x.com/auqibhabib/status/2107346452494381298) | E— |
 | 夜间演唱会丧尸暴发，吉他手护队友脱险 | @auqibhabib | [GoodCase](https://goodcase.ai/cases/seedance-2-5-cinematic-horror-action-short-film-set-at-an-outdoor-music-concert-at-night-op-5b999d32c341) | [Media](https://media.goodcase.ai/cases/2d203b4f7090.mp4) | [Original](https://x.com/auqibhabib/status/2108459477649543194) | E— |
@@ -229,7 +230,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 暮色中的英式豪宅区遭丧尸围困 | @JuliaClarky | [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-ultra-realistic-aaa-quality-cinematic-zombie-apocalypse-gam-0a75029b0a3d) | [Media](https://media.goodcase.ai/cases/fb6ddf54d317.mp4) | [Original](https://x.com/JuliaClarky/status/2116066465379922312) | E— |
 | 商场女子变身雷电战士迎战丧尸 | @aiwithaayat | [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-ultra-realistic-cinematic-zombie-apocalypse-action-video-in-de6fcb9d50bc) | [Media](https://media.goodcase.ai/cases/d38e9520bc1f.mp4) | [Original](https://x.com/aiwithaayat/status/2117468811712700511) | E— |
 | 大学实验室感染失控，学生变成丧尸 | @AIwithSynthia | [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-photorealistic-live-action-zombie-horror-sequence-inside-a-modern-univ-8c8bb77e9ccd) | [Media](https://media.goodcase.ai/cases/dbdca4f6279f.mp4) | [Original](https://x.com/AIwithSynthia/status/2106955772395659431) | E— |
-| 女囚午夜监狱突然尸变爬行 | @AIwithSynthia | [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-ultra-photorealistic-korean-zombie-horror-sequence-set-inside-a-high-s-cfff73f4b731) | [Media](https://media.goodcase.ai/cases/374565a2e2d9.mp4) | [Original](https://x.com/AIwithSynthia/status/2119275943357546798) | E— |
 
 ## Derivation boundary
 

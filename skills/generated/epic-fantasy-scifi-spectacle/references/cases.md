@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 126 published Cases across 86 creators.
+This workflow is derived from 128 published Cases across 87 creators.
 
 ## Operating rule
 
@@ -54,7 +54,30 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > Use cinematic slow motion for the strongest attacks, followed by fast-paced cuts. Show students reacting and moving away in fear as the fight continues down the hallway. The glowing pink-red energy should illuminate the…
 
-### E5 · 悉尼歌剧院、拆解机械表与巨龙攻城
+### E5 · 风暴追逐者驾车驶向巨型龙卷风
+
+- Creator: @Aria_Nawi
+- Evidence: [GoodCase](https://goodcase.ai/cases/aria-nawi-kling-ai-f18121700d3d) · [finished media](https://media.goodcase.ai/cases/ea0bbbf5e978.mp4) · [poster](https://media.goodcase.ai/cases/39975548037a.jpg) · [original source](https://x.com/Aria_Nawi/status/2135079969638498770)
+- Summary: I asked GPT-6.3 Astra to direct a film. Then Kling 4.5 Preview shot all 45 seconds in one go. Here's what actually happened: → I gave Astra one brief: a storm c…
+- Prompt excerpt:
+
+> I asked GPT-6.3 Astra to direct a film. Then Kling 4.5 Preview shot all 45 seconds in one go.
+>
+> Here's what actually happened:
+>
+> → I gave Astra one brief: a storm chaser driving into a mile-wide tornado
+> → Astra wrote the shot list, the camera moves, the sound design and the full Kling prompt
+> → Kling MCP sent it straight to Kling from inside GPT. No tab switching, no copy-pasting
+> → One pass, 45 seconds, real sound. Same truck, same driver, same storm in every shot
+>
+> My workflow: test with a cheap 480p draft first, then upgrade the approved draft to 1080p.
+>
+> I walk through every step in the tutorial below.
+>
+> Try Kling MCP: https://t.co/vO9jCMd3Im
+> 480p video generation starts at $0.014/sec until Dec 21, 24:00 (UTC+8).
+
+### E6 · 悉尼歌剧院、拆解机械表与巨龙攻城
 
 - Creator: @ArtificialAnlys
 - Evidence: [GoodCase](https://goodcase.ai/cases/artificialanlys-seedance-2-5-ai-751009cb25af) · [finished media](https://media.goodcase.ai/cases/2b6c9773903c.mp4) · [poster](https://media.goodcase.ai/cases/0029af0a0416.jpg) · [original source](https://x.com/ArtificialAnlys/status/2123581865965855205)
@@ -73,7 +96,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > ➤ Bottom: Dreamina Seedance 2.5 (video model, AA-Video-T2V)
 
-### E6 · 魔幻都市奇幻战斗动画
+### E7 · 魔幻都市奇幻战斗动画
 
 - Creator: @haruuraeadss
 - Evidence: [GoodCase](https://goodcase.ai/cases/case-16429da4be7b) · [finished media](https://media.goodcase.ai/media/video/case-16429da4be7b.mp4) · [poster](https://media.goodcase.ai/media/poster/case-16429da4be7b.jpg) · [original source](https://x.com/haruuraeadss/status/2080976327231107259)
@@ -97,7 +120,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 > 【攻撃展開】
 > 開始時、主人公の掌前に主ゲートが形成される。二層から四層の不完全な同心円ゲートで、各リングは前…
 
-### E7 · 冰封星球要塞之战
+### E8 · 冰封星球要塞之战
 
 - Creator: @CharaspowerAI
 - Evidence: [GoodCase](https://goodcase.ai/cases/case-1b3b8865bca8) · [finished media](https://media.goodcase.ai/media/video/case-1b3b8865bca8.mp4) · [poster](https://media.goodcase.ai/media/poster/case-1b3b8865bca8.jpg) · [original source](https://x.com/CharaspowerAI/status/2080669361237303417)
@@ -105,41 +128,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 - Prompt excerpt:
 
 > A massive human fortress built into the cliffs of a frozen planet faces a final assault from an endless ocean of armored insectoid aliens advancing across the ice beneath a violent magnetic storm, defensive cannons rotating into position as thousands of infantry soldiers line the walls and prepare to fire; the battle begins with synchronized railgun blasts ripping through the front ranks, missiles streaking overhead and enormous creatures using smaller bodies as bridges across defensive trenches, while flying aliens dive through lightning and crash into watchtowers; a gigantic siege beast covered in crystalline armor charges through the main gate, scattering tanks and soldiers, then climbs the fortress wall as defenders fire point-blank into its glowing joints; the fortress commander runs along a collapsing battlement, jumps onto a rotating cannon platform and manually redirects the weapon toward a deep fracture beneath the enemy swarm, but the siege beast tears the cannon loose just as it fires; start with a majestic ultra-wide panorama showing the impossible scale of the invasion, push rapidly through the storm toward the fortress, combine sweeping crane movements with visceral ground-level combat and dramatic low-angle shots of the siege beast, use a brief slow-motion moment as lightning strikes the cannon, icy blue ambient lighting contrasted with red emergency lights and orange explosions, dense snowfall, vapor clouds, electrical arcs and shattered ice, desperate mythic last-stand atmosphere, ending with the cannon blast splitting the frozen battlefield from horizon to…
-
-### E8 · 硬核科幻动漫剪辑
-
-- Creator: @itsPixieVerse
-- Evidence: [GoodCase](https://goodcase.ai/cases/case-251215797a14) · [finished media](https://media.goodcase.ai/media/video/case-251215797a14.mp4) · [poster](https://media.goodcase.ai/media/poster/case-251215797a14.jpg) · [original source](https://x.com/itsPixieVerse/status/2081161446671651074)
-- Summary: 一段为角色 Kael Drayn 制作的超快节奏动漫动作剪辑，呈现硬核科幻美学与可变帧率效果。
-- Prompt excerpt:
-
-> KAEL DRAYN @[Image] — "Frontier Justice" | Action Sequence. 15-second montage, hyper-kinetic rhythmic editing, variable frame
-> rates.
->
-> Art Direction & Vibe: Premium key art. Unified style: high-end gritty sci-fi
-> anime render, sharp graphic linework, cinematic spatial lighting. Setting:
-> lawless outer-rim outpost, dusty streets, rusted corrugated metal, harsh desert
-> sun.
->
-> Color Discipline: Suppressed palette: sun-bleached beige, dry ochre, rusted
-> iron, muted olive. Accents: his terra-cotta skin/markings, searing crimson enemy
-> blaster bolts, and the blinding neon-green of his plasma sword. High contrast;
-> the plasma blade casts stark green rim-light on kicking dust. Atmosphere:
-> blowing sand, heat distortion, flying sparks, kinetic motion blur.
->
-> The Character: Locked design (match reference): KAEL DRAYN, Outer Rim Sentinel.
-> Patterned alien head-tails, dark facial markings, calm focused eyes. Earth-toned
-> tactical gear, draped olive cowl, utility belts, combat boots. Wields a
-> mechanical hilt emitting a neon-green plasma blade. Demeanor: disciplined,
-> precise, unshakeable — zero wasted movement amidst chaos.
->
-> Shot Design: Rotate combat grammar. Macros (thumb igniting hilt, green blade
-> melting a crimson blaster bolt, tactical boot pivoting in sand) to wide
-> acrobatic leaping strikes. Hard diagonals, dirty over-the-shoulder perspectives,
-> dynamic low-angle hero framing. Lighting: blistering harsh daylight, intense
-> neon-green ambient glow during strikes. 3 environmental combat frames: a
-> scorching blast-mark on an adobe wall, sliced metal debris falling, wind
-> sweeping dust over footprints.…
 
 ## Evidence index
 
@@ -149,10 +137,11 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 炭灰背景下的马卡龙色胶囊眼机器人玩偶 | 北岛Travis | [GoodCase](https://goodcase.ai/cases/2d-q-aeb8b5aa8b10) | [Media](https://media.goodcase.ai/cases/94caba70e671.mp4) | [Original](https://www.xiaohongshu.com/explore/6aba2aac000000001500c569?xsec_token=YBswMYPM-c_qsXIGHXQI8UTgbS3oezv6me-5oYxVb6CCU=) | E2 |
 | 单图生成的雨林赛车一镜到底追逐 | Umesh | [GoodCase](https://goodcase.ai/cases/30s-one-take-rainforest-race-chase-from-single-image) | [Media](https://media.goodcase.ai/cases/16a077baa7df.mp4) | [Original](https://x.com/umesh_ai/status/2103382240571138220) | E3 |
 | 金发少女在高中走廊释放超能力 | @AiwithElisia | [GoodCase](https://goodcase.ai/cases/aiwithelisia-seedance-ai-b204cdfb3dac) | [Media](https://media.goodcase.ai/media/video/aiwithelisia-seedance-ai-b204cdfb3dac.mp4) | [Original](https://x.com/AiwithElisia/status/2092119695201837059) | E4 |
-| 悉尼歌剧院、拆解机械表与巨龙攻城 | @ArtificialAnlys | [GoodCase](https://goodcase.ai/cases/artificialanlys-seedance-2-5-ai-751009cb25af) | [Media](https://media.goodcase.ai/cases/2b6c9773903c.mp4) | [Original](https://x.com/ArtificialAnlys/status/2123581865965855205) | E5 |
-| 魔幻都市奇幻战斗动画 | @haruuraeadss | [GoodCase](https://goodcase.ai/cases/case-16429da4be7b) | [Media](https://media.goodcase.ai/media/video/case-16429da4be7b.mp4) | [Original](https://x.com/haruuraeadss/status/2080976327231107259) | E6 |
-| 冰封星球要塞之战 | @CharaspowerAI | [GoodCase](https://goodcase.ai/cases/case-1b3b8865bca8) | [Media](https://media.goodcase.ai/media/video/case-1b3b8865bca8.mp4) | [Original](https://x.com/CharaspowerAI/status/2080669361237303417) | E7 |
-| 硬核科幻动漫剪辑 | @itsPixieVerse | [GoodCase](https://goodcase.ai/cases/case-251215797a14) | [Media](https://media.goodcase.ai/media/video/case-251215797a14.mp4) | [Original](https://x.com/itsPixieVerse/status/2081161446671651074) | E8 |
+| 风暴追逐者驾车驶向巨型龙卷风 | @Aria_Nawi | [GoodCase](https://goodcase.ai/cases/aria-nawi-kling-ai-f18121700d3d) | [Media](https://media.goodcase.ai/cases/ea0bbbf5e978.mp4) | [Original](https://x.com/Aria_Nawi/status/2135079969638498770) | E5 |
+| 悉尼歌剧院、拆解机械表与巨龙攻城 | @ArtificialAnlys | [GoodCase](https://goodcase.ai/cases/artificialanlys-seedance-2-5-ai-751009cb25af) | [Media](https://media.goodcase.ai/cases/2b6c9773903c.mp4) | [Original](https://x.com/ArtificialAnlys/status/2123581865965855205) | E6 |
+| 魔幻都市奇幻战斗动画 | @haruuraeadss | [GoodCase](https://goodcase.ai/cases/case-16429da4be7b) | [Media](https://media.goodcase.ai/media/video/case-16429da4be7b.mp4) | [Original](https://x.com/haruuraeadss/status/2080976327231107259) | E7 |
+| 冰封星球要塞之战 | @CharaspowerAI | [GoodCase](https://goodcase.ai/cases/case-1b3b8865bca8) | [Media](https://media.goodcase.ai/media/video/case-1b3b8865bca8.mp4) | [Original](https://x.com/CharaspowerAI/status/2080669361237303417) | E8 |
+| 硬核科幻动漫剪辑 | @itsPixieVerse | [GoodCase](https://goodcase.ai/cases/case-251215797a14) | [Media](https://media.goodcase.ai/media/video/case-251215797a14.mp4) | [Original](https://x.com/itsPixieVerse/status/2081161446671651074) | E— |
 | 火凤凰与水龙之战 | @noorlewisx | [GoodCase](https://goodcase.ai/cases/case-2c7bcef707d4) | [Media](https://media.goodcase.ai/cases/3619d027e9e1.mp4) | [Original](https://x.com/noorlewisx/status/2095039305555263672) | E— |
 | 跳舞的金刚与霸王龙 | @MrDasOnX | [GoodCase](https://goodcase.ai/cases/case-41ba2a3d23dc) | [Media](https://media.goodcase.ai/media/video/case-41ba2a3d23dc.mp4) | [Original](https://x.com/MrDasOnX/status/2091132590908686390) | E— |
 | 凤凰骑士变身序列 | @LudovicCreator | [GoodCase](https://goodcase.ai/cases/case-4306bf4e075c) | [Media](https://media.goodcase.ai/media/video/case-4306bf4e075c.mp4) | [Original](https://x.com/LudovicCreator/status/2081092171428401560) | E— |
@@ -164,7 +153,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 奥德修斯与独眼巨人的定格动画 | @miilesus | [GoodCase](https://goodcase.ai/cases/case-95a5c01a9b87) | [Media](https://media.goodcase.ai/media/video/case-95a5c01a9b87.mp4) | [Original](https://x.com/miilesus/status/2080744222571848176) | E— |
 | 废墟之桥上的史诗骑士之战 | @CharaspowerAI | [GoodCase](https://goodcase.ai/cases/case-b1405ee458d3) | [Media](https://media.goodcase.ai/media/video/case-b1405ee458d3.mp4) | [Original](https://x.com/CharaspowerAI/status/2081031751598535092) | E— |
 | 末日韩式天台恐怖片 | @doctorwasif | [GoodCase](https://goodcase.ai/cases/case-b529ffbdfd9a) | [Media](https://media.goodcase.ai/cases/f957750571e1.mp4) | [Original](https://x.com/doctorwasif/status/2090305873373810874) | E— |
-| 电影级动漫魔法剑战 | @haruuraeadss | [GoodCase](https://goodcase.ai/cases/case-c32e6c3bb2c5) | [Media](https://media.goodcase.ai/media/video/case-c32e6c3bb2c5.mp4) | [Original](https://x.com/haruuraeadss/status/2080539077603172597) | E— |
 
 ## Derivation boundary
 
