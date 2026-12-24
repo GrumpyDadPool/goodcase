@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 42 published Cases across 30 creators.
+This workflow is derived from 43 published Cases across 31 creators.
 
 ## Operating rule
 
@@ -154,6 +154,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 黑板火柴人空手道对决 | @mrdejie | [GoodCase](https://goodcase.ai/cases/case-de248f679b06) | [Media](https://media.goodcase.ai/media/video/case-de248f679b06.mp4) | [Original](https://x.com/mrdejie/status/2079463899305476233) | E8 |
 | 首尔秋日咖啡馆翻车Vlog | @Ciri_ai | [GoodCase](https://goodcase.ai/cases/ciri-ai-seedance-ai-516d7626ef5d) | [Media](https://media.goodcase.ai/cases/f3c8ca287810.mp4) | [Original](https://x.com/Ciri_ai/status/2094706780114952303) | E— |
 | 河畔梦幻野餐的翻车现场 | @Ciri_ai | [GoodCase](https://goodcase.ai/cases/ciri-ai-seedance-ai-6f0712601492) | [Media](https://media.goodcase.ai/cases/c690be84a5aa.mp4) | [Original](https://x.com/Ciri_ai/status/2093569691830899091) | E— |
+| 奶奶进门时情侣假装祈祷祝福 | @Mavern_0x | [GoodCase](https://goodcase.ai/cases/happy-wan-a-13-second-vertical-9-16-3d-animated-romantic-comedy-short-in-a-polished-pix-878efa615a8d) | [Media](https://media.goodcase.ai/cases/dc92dffba61e.mp4) | [Original](https://x.com/Mavern_0x/status/2134380912447992163) | E— |
 | 丈夫误把洗衣求助当浪漫邀约 | @im_shahid7 | [GoodCase](https://goodcase.ai/cases/im-shahid7-seedance-ai-b4d2ba40a750) | [Media](https://media.goodcase.ai/cases/50120bb6176a.mp4) | [Original](https://x.com/im_shahid7/status/2091754978348339299) | E— |
 | 夜街橡胶脸搞怪变形 | @johnAGI168 | [GoodCase](https://goodcase.ai/cases/johnagi168-seedance-ai-8424f361fbe0) | [Media](https://media.goodcase.ai/cases/8476e6827a3f.mp4) | [Original](https://x.com/johnAGI168/status/2091182791467684197) | E— |
 | Seedance 三十秒 3D 动画喜剧：妈妈断了 WiFi 之后 | @JuliaClarky | [GoodCase](https://goodcase.ai/cases/juliaclarky-seedance-ai-f648a434d526) | [Media](https://media.goodcase.ai/cases/8a80979ee021.mp4) | [Original](https://x.com/JuliaClarky/status/2089592644725043368) | E— |
@@ -163,7 +164,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 纽约街头怪事连发的单镜头随拍 | @oggii_0 | [GoodCase](https://goodcase.ai/cases/oggii-0-seedance-ai-137e0e907dfd) | [Media](https://media.goodcase.ai/cases/c35679d1d0c6.mp4) | [Original](https://x.com/oggii_0/status/2093568957727064554) | E— |
 | 捡到钱立刻花掉的街头反转喜剧 | @john87445528 | [GoodCase](https://goodcase.ai/cases/seedance-14-77-9-16-576-1024-30fps-de6ac984ad6a) | [Media](https://media.goodcase.ai/cases/e919fe07e326.mp4) | [Original](https://x.com/john87445528/status/2097656268856905862) | E— |
 | 混乱教室中走向镜头的少女 | @Aiwithmaha | [GoodCase](https://goodcase.ai/cases/seedance-15-second-cinematic-video-prompt-a-realistic-young-korean-schoolgirl-stands-in-b889578e95db) | [Media](https://media.goodcase.ai/cases/299e494253cd.mp4) | [Original](https://x.com/Aiwithmaha/status/2100787710424416603) | E— |
-| 首尔商场女子反击挑衅男的滑稽闹剧 | @AIwithkhan | [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-live-action-cinematic-revenge-comedy-video-set-inside-a-busy-seoul-sho-f288abf91c48) | [Media](https://media.goodcase.ai/cases/75760acf3a1d.mp4) | [Original](https://x.com/AIwithkhan/status/2111296614904336739) | E— |
 
 ## Derivation boundary
 
