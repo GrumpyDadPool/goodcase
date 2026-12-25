@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 85 published Cases across 72 creators.
+This workflow is derived from 87 published Cases across 73 creators.
 
 ## Operating rule
 
@@ -177,12 +177,12 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 颅骨分离后特写并讲解小脑功能 | @DamianoNotes | [GoodCase](https://goodcase.ai/cases/gpt-6-3-astra-create-a-cinematic-17-second-3d-medical-animation-using-blender-and-python-ebde3814464e) | [Media](https://media.goodcase.ai/cases/9a4de5312e15.mp4) | [Original](https://x.com/DamianoNotes/status/2133140771033305378) | E— |
 | 雨夜新东京女剑士斩机群与巨械 | @minchoi | [GoodCase](https://goodcase.ai/cases/grok-imagine-grok-imagine-ec7875e0b691) | [Media](https://media.goodcase.ai/cases/75c0a920b2aa.mp4) | [Original](https://x.com/minchoi/status/2129440088258118035) | E— |
 | 白发精灵灵火觉醒化九尾狐神 | @aimikoda | [GoodCase](https://goodcase.ai/cases/grok-imagine-prestige-theatrical-2d-anime-fused-with-extreme-high-sakuga-spiritual-awakening-54805c1a539b) | [Media](https://media.goodcase.ai/cases/e90671249bee.mp4) | [Original](https://x.com/aimikoda/status/2128465932389330977) | E— |
+| 奶奶进门时情侣假装祈祷祝福 | @Mavern_0x | [GoodCase](https://goodcase.ai/cases/happy-wan-a-13-second-vertical-9-16-3d-animated-romantic-comedy-short-in-a-polished-pix-878efa615a8d) | [Media](https://media.goodcase.ai/cases/dc92dffba61e.mp4) | [Original](https://x.com/Mavern_0x/status/2134380912447992163) | E— |
 | HappyWan：2/ The prompt: | @0xGoldTooth | [GoodCase](https://goodcase.ai/cases/happywan-2-the-prompt-f9cd11ac7141) | [Media](https://media.goodcase.ai/cases/585b802a292c.mp4) | [Original](https://x.com/0xGoldTooth/status/2133216324801200137) | E— |
 | 街头球场变向突破暴扣 | @im_shahid7 | [GoodCase](https://goodcase.ai/cases/im-shahid7-seedance-ai-398c9aa37acf) | [Media](https://media.goodcase.ai/cases/8d884fea7647.mp4) | [Original](https://x.com/im_shahid7/status/2092933907218092451) | E— |
 | 废墟摩天楼中绿甲与黑甲对决 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/itssaira-1-seedance-2-5-ai-8facd8296d5f) | [Media](https://media.goodcase.ai/cases/7ada8e144d49.mp4) | [Original](https://x.com/itsSaira_1/status/2126543654114267208) | E— |
 | 黑白剑士在赤红日食下激战 | @Skyebrows | [GoodCase](https://goodcase.ai/cases/kling-45-seconds-of-ferocious-theatrical-japanese-fight-sakuga-96b3cb5717b9) | [Media](https://media.goodcase.ai/cases/eb48361d609f.mp4) | [Original](https://x.com/Skyebrows/status/2133264283098362262) | E— |
 | 孤身宇航员直面地底巨型外星生物 | @Alin_Reaper05 | [GoodCase](https://goodcase.ai/cases/kling-and-here-is-the-prompt-as-promised-a-lone-astronaut-standing-before-an-incompr-ce598dba12a1) | [Media](https://media.goodcase.ai/cases/dbf6c36d1da0.mp4) | [Original](https://x.com/Alin_Reaper05/status/2131407100454768841) | E— |
-| 古院四季：雪梅听雨与莲影 | @GlitterPixely | [GoodCase](https://goodcase.ai/cases/kling-settings-kling-image-4-0-series-mode-9-16-output-6-2k-hd-or-4k-8k-e0950d6c9a8d) | [Media](https://media.goodcase.ai/cases/a96234fc8cc4.mp4) | [Original](https://x.com/GlitterPixely/status/2126112981725356305) | E— |
 
 ## Derivation boundary
 

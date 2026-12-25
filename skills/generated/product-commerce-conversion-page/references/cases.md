@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 31 published Cases across 19 creators.
+This workflow is derived from 32 published Cases across 20 creators.
 
 ## Operating rule
 
@@ -220,10 +220,10 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | GTA VI 风格电影感游戏官网 | @MercyDeGreat | [GoodCase](https://goodcase.ai/cases/gta-vi-8d2cc14562a2) | [Media](https://media.goodcase.ai/media/video/gta-vi-8d2cc14562a2.mp4) | [Original](https://x.com/MercyDeGreat/status/2072583919036232079) | E— |
 | Hunyuan 加密产品 3D 落地页 | @tussiwe | [GoodCase](https://goodcase.ai/cases/hunyuan-3d-6ca94cd5b80d) | [Media](https://media.goodcase.ai/media/video/hunyuan-3d-6ca94cd5b80d.mp4) | [Original](https://x.com/tussiwe/status/2075608862875623931) | E— |
 | Hunyuan AI SaaS 完整落地页 | @AIwithArsalan | [GoodCase](https://goodcase.ai/cases/hunyuan-ai-saas-eabaa548cecb) | [Media](https://media.goodcase.ai/media/video/hunyuan-ai-saas-eabaa548cecb.mp4) | [Original](https://x.com/AIwithArsalan/status/2079158303385628907) | E— |
+| 六组品牌滚动落地页，巨字衬于产品之后 | @jonson_coder | [GoodCase](https://goodcase.ai/cases/jonson-coder-nano-banana-ai-fd5597b6c71b) | [Media](https://media.goodcase.ai/cases/71503984d704.mp4) | [Original](https://x.com/jonson_coder/status/2135022413502980600) | E— |
 | Kimi 足球装备电商网站 | @CodeByPoonam | [GoodCase](https://goodcase.ai/cases/kimi-1e0356a74d90) | [Media](https://media.goodcase.ai/media/video/kimi-1e0356a74d90.mp4) | [Original](https://x.com/CodeByPoonam/status/2048713881544233239) | E— |
 | Lovable 邮件签名生成器 | @felixhhaas | [GoodCase](https://goodcase.ai/cases/lovable-1ab5b549beb5) | [Media](https://media.goodcase.ai/media/video/lovable-1ab5b549beb5.mp4) | [Original](https://x.com/felixhhaas/status/2012151254408175841) | E— |
 | MiniMax Gateflow CLI 产品站 | @Av1dlive | [GoodCase](https://goodcase.ai/cases/minimax-gateflow-cli-686018a56185) | [Media](https://media.goodcase.ai/media/video/minimax-gateflow-cli-686018a56185.mp4) | [Original](https://x.com/Av1dlive/status/2018363609806696512) | E— |
-| MiniMax ZARA Cafe 电商网站 | @HeyZaraKhan | [GoodCase](https://goodcase.ai/cases/minimax-zara-cafe-7dbae384ee09) | [Media](https://media.goodcase.ai/media/video/minimax-zara-cafe-7dbae384ee09.mp4) | [Original](https://x.com/HeyZaraKhan/status/2062588457780965724) | E— |
 
 ## Derivation boundary
 
