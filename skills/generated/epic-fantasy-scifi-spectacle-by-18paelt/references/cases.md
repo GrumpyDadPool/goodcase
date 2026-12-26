@@ -1,6 +1,6 @@
 # Case evidence
 
-This is an unofficial synthesis of a recurring method found in 4 published Cases attributed to itsSaira_1. It is not an official Skill from that creator.
+This is an unofficial synthesis of a recurring method found in 5 published Cases attributed to itsSaira_1. It is not an official Skill from that creator.
 
 ## Operating rule
 
@@ -47,7 +47,45 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > #Ai #AIart️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️ #visualart
 
-### E3 · 高中走廊少女超能力觉醒
+### E3 · 白衣少女化身古风女武神挥剑
+
+- Creator: @itsSaira_1
+- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-6-create-an-ultra-realistic-cinematic-transformation-sequence-featuring-a-beautif-784eb00be183) · [finished media](https://media.goodcase.ai/cases/14abdb4051f6.mp4) · [poster](https://media.goodcase.ai/cases/087d087f2e10.jpg) · [original source](https://x.com/itsSaira_1/status/2135596000865828993)
+- Summary: From ordinary to extraordinary A stunning transformation into a fearless warrior.⚡ Made with Seedance 2.6 Prompt : Create an ultra-realistic cinematic transform…
+- Prompt excerpt:
+
+> Create an ultra-realistic cinematic transformation sequence featuring a beautiful young woman standing in a clean minimal light-grey studio environment.
+>
+> SCENE 1 — ORIGINAL APPEARANCE
+>
+> Start with a full-body shot of a young woman wearing a simple white outfit. She stands naturally with realistic facial details, natural body proportions and confident posture.
+>
+> SCENE 2 — MAGICAL TRANSFORMATION
+>
+> She slowly spreads her arms as powerful magical energy surrounds her body. Glowing particles, sparks and cinematic light effects appear. Ancient warrior armor begins forming naturally around her body, starting from her boots and legs, then waist, chest, shoulders and arms.
+>
+> SCENE 3 — WARRIOR ARMOR
+>
+> Her complete outfit transforms into an incredibly detailed ancient fantasy warrior costume featuring:
+>
+> - Dark metallic chest armor
+> - Deep red and black layered fabric
+> - Heavy detailed leather belts
+> - Armored boots and shoulder protection
+> - Flowing red and dark blue fabric
+> - Beautifully detailed medieval warrior accessories
+>
+> Make the transformation smooth, realistic and visually spectacular. Preserve the same woman's face, identity and hairstyle throughout.
+>
+> SCENE 4 — WARRIOR ACTION
+>
+> The fully transformed female warrior confidently grabs her sword. Show cinematic close-up shots of her armor, boots, waist and sword. She performs powerful martial arts movements, sword swings, spins and dynamic combat poses.
+>
+> SCENE 5 — FINAL HERO SHOT
+>
+> End with an epic cinematic shot of the warrior performing a powerful sword strike followed by a dramatic landing pose. Magical sparks, floating dust, smoke and gl…
+
+### E4 · 高中走廊少女超能力觉醒
 
 - Creator: @itsSaira_1
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-cinematic-16-9-live-action-24-sec-realistic-high-school-hallway-bright-fluor-a3f73476b5af) · [finished media](https://media.goodcase.ai/cases/1d052148ed5d.mp4) · [poster](https://media.goodcase.ai/cases/9c17fdb881c1.jpg) · [original source](https://x.com/itsSaira_1/status/2102994561144434785)
@@ -74,7 +112,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > Style: realistic teen superhero drama, natural skin texture, motion blur on energy effects, smooth camera moves, co…
 
-### E4 · 末日公路女骑士逃离外星战舰
+### E5 · 末日公路女骑士逃离外星战舰
 
 - Creator: @itsSaira_1
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-cinematic-short-film-46-sec-16-9-photorealistic-hollywood-sci-fi-action-dys-dae506414152) · [finished media](https://media.goodcase.ai/cases/d7ba735094ad.mp4) · [poster](https://media.goodcase.ai/cases/b48c78c785ba.jpg) · [original source](https://x.com/itsSaira_1/status/2104789066562547945)
@@ -102,8 +140,9 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | --- | --- | --- | --- | --- | --- |
 | 暮色海岸上奔跑者化身黑豹、火凤凰、巨鲸与灰熊 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/seedance-2-5-a-cinematic-seamless-transformation-sequence-starting-with-a-person-running-on-5e7a1981ed5c) | [Media](https://media.goodcase.ai/cases/39bb1d39056f.mp4) | [Original](https://x.com/itsSaira_1/status/2109857577920344375) | E1 |
 | 负伤女子与哥特教堂中的魔法异象 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/seedance-2-5-sequence-of-shots-for-a-dark-fantasy-cinematic-video-9b5d4cc42091) | [Media](https://media.goodcase.ai/cases/9c6af70f2b57.mp4) | [Original](https://x.com/itsSaira_1/status/2110223060066521421) | E2 |
-| 高中走廊少女超能力觉醒 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/seedance-cinematic-16-9-live-action-24-sec-realistic-high-school-hallway-bright-fluor-a3f73476b5af) | [Media](https://media.goodcase.ai/cases/1d052148ed5d.mp4) | [Original](https://x.com/itsSaira_1/status/2102994561144434785) | E3 |
-| 末日公路女骑士逃离外星战舰 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/seedance-cinematic-short-film-46-sec-16-9-photorealistic-hollywood-sci-fi-action-dys-dae506414152) | [Media](https://media.goodcase.ai/cases/d7ba735094ad.mp4) | [Original](https://x.com/itsSaira_1/status/2104789066562547945) | E4 |
+| 白衣少女化身古风女武神挥剑 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/seedance-2-6-create-an-ultra-realistic-cinematic-transformation-sequence-featuring-a-beautif-784eb00be183) | [Media](https://media.goodcase.ai/cases/14abdb4051f6.mp4) | [Original](https://x.com/itsSaira_1/status/2135596000865828993) | E3 |
+| 高中走廊少女超能力觉醒 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/seedance-cinematic-16-9-live-action-24-sec-realistic-high-school-hallway-bright-fluor-a3f73476b5af) | [Media](https://media.goodcase.ai/cases/1d052148ed5d.mp4) | [Original](https://x.com/itsSaira_1/status/2102994561144434785) | E4 |
+| 末日公路女骑士逃离外星战舰 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/seedance-cinematic-short-film-46-sec-16-9-photorealistic-hollywood-sci-fi-action-dys-dae506414152) | [Media](https://media.goodcase.ai/cases/d7ba735094ad.mp4) | [Original](https://x.com/itsSaira_1/status/2104789066562547945) | E5 |
 
 ## Derivation boundary
 
