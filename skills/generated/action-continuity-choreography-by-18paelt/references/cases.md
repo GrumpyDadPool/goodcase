@@ -1,6 +1,6 @@
 # Case evidence
 
-This is an unofficial synthesis of a recurring method found in 7 published Cases attributed to itsSaira_1. It is not an official Skill from that creator.
+This is an unofficial synthesis of a recurring method found in 8 published Cases attributed to itsSaira_1. It is not an official Skill from that creator.
 
 ## Operating rule
 
@@ -99,7 +99,45 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > 18–20s | Energy impact: The white magical blast expands into a brilliant screen-filling flash. Strong bl…
 
-### E4 · 黑衣剑客烈焰横扫暗影兽群
+### E4 · 白衣少女化身古风女武神挥剑
+
+- Creator: @itsSaira_1
+- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-6-create-an-ultra-realistic-cinematic-transformation-sequence-featuring-a-beautif-784eb00be183) · [finished media](https://media.goodcase.ai/cases/14abdb4051f6.mp4) · [poster](https://media.goodcase.ai/cases/087d087f2e10.jpg) · [original source](https://x.com/itsSaira_1/status/2135596000865828993)
+- Summary: From ordinary to extraordinary A stunning transformation into a fearless warrior.⚡ Made with Seedance 2.6 Prompt : Create an ultra-realistic cinematic transform…
+- Prompt excerpt:
+
+> Create an ultra-realistic cinematic transformation sequence featuring a beautiful young woman standing in a clean minimal light-grey studio environment.
+>
+> SCENE 1 — ORIGINAL APPEARANCE
+>
+> Start with a full-body shot of a young woman wearing a simple white outfit. She stands naturally with realistic facial details, natural body proportions and confident posture.
+>
+> SCENE 2 — MAGICAL TRANSFORMATION
+>
+> She slowly spreads her arms as powerful magical energy surrounds her body. Glowing particles, sparks and cinematic light effects appear. Ancient warrior armor begins forming naturally around her body, starting from her boots and legs, then waist, chest, shoulders and arms.
+>
+> SCENE 3 — WARRIOR ARMOR
+>
+> Her complete outfit transforms into an incredibly detailed ancient fantasy warrior costume featuring:
+>
+> - Dark metallic chest armor
+> - Deep red and black layered fabric
+> - Heavy detailed leather belts
+> - Armored boots and shoulder protection
+> - Flowing red and dark blue fabric
+> - Beautifully detailed medieval warrior accessories
+>
+> Make the transformation smooth, realistic and visually spectacular. Preserve the same woman's face, identity and hairstyle throughout.
+>
+> SCENE 4 — WARRIOR ACTION
+>
+> The fully transformed female warrior confidently grabs her sword. Show cinematic close-up shots of her armor, boots, waist and sword. She performs powerful martial arts movements, sword swings, spins and dynamic combat poses.
+>
+> SCENE 5 — FINAL HERO SHOT
+>
+> End with an epic cinematic shot of the warrior performing a powerful sword strike followed by a dramatic landing pose. Magical sparks, floating dust, smoke and gl…
+
+### E5 · 黑衣剑客烈焰横扫暗影兽群
 
 - Creator: @itsSaira_1
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-cinematic-dark-fantasy-wuxia-action-scene-low-angle-dynamic-tracking-shot-756b1234acd9) · [finished media](https://media.goodcase.ai/cases/c49cb4626203.mp4) · [poster](https://media.goodcase.ai/cases/6304957c914f.jpg) · [original source](https://x.com/itsSaira_1/status/2099006619988459985)
@@ -113,7 +151,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 > #aicreater
 > #seedance25
 
-### E5 · 未来公路上的机车与超跑追逐
+### E6 · 未来公路上的机车与超跑追逐
 
 - Creator: @itsSaira_1
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-cinematic-photorealistic-sci-fi-action-sequence-moody-desaturated-color-grade-edfd133b78ea) · [finished media](https://media.goodcase.ai/cases/750a092b1670.mp4) · [poster](https://media.goodcase.ai/cases/1917351d85cd.jpg) · [original source](https://x.com/itsSaira_1/status/2104064261005709551)
@@ -142,7 +180,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > Negative prompt: blurry, low quality, distorted proportions, extra limbs, deformed hands, warped motorcycle frame, flickering lights, inconsistent lighting, cartoonish, low-…
 
-### E6 · 末日公路女骑士逃离外星战舰
+### E7 · 末日公路女骑士逃离外星战舰
 
 - Creator: @itsSaira_1
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-cinematic-short-film-46-sec-16-9-photorealistic-hollywood-sci-fi-action-dys-dae506414152) · [finished media](https://media.goodcase.ai/cases/d7ba735094ad.mp4) · [poster](https://media.goodcase.ai/cases/b48c78c785ba.jpg) · [original source](https://x.com/itsSaira_1/status/2104789066562547945)
@@ -164,7 +202,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 > 11 (24-26s): Driver POV down the highway, collapsed overpass and debris ahead, lone black car in the lane.
 > 12 (27-28s): Wide side shot, bike launch…
 
-### E7 · 少女以异能摧毁坦克军团
+### E8 · 少女以异能摧毁坦克军团
 
 - Creator: @itsSaira_1
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-global-continuity-photorealistic-cinematic-16-9-834ae3f7de05) · [finished media](https://media.goodcase.ai/cases/e90172ccddd5.mp4) · [poster](https://media.goodcase.ai/cases/e28bdc9038b1.jpg) · [original source](https://x.com/itsSaira_1/status/2101205826895827053)
@@ -204,10 +242,11 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 黑暗中世纪骑士动画提示词 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/case-1f52d26f0cc2) | [Media](https://media.goodcase.ai/cases/0cc28dc97505.mp4) | [Original](https://x.com/itsSaira_1/status/2125830511646081486) | E1 |
 | 废墟摩天楼中绿甲与黑甲对决 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/itssaira-1-seedance-2-5-ai-8facd8296d5f) | [Media](https://media.goodcase.ai/cases/7ada8e144d49.mp4) | [Original](https://x.com/itsSaira_1/status/2126543654114267208) | E2 |
 | 金甲骑士在废墟教堂中抵御恶魔 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/seedance-2-5-0-3s-opening-shot-low-angle-wide-close-up-of-a-wounded-woman-lying-on-a-crac-da74981b52ae) | [Media](https://media.goodcase.ai/cases/845e7ff323a0.mp4) | [Original](https://x.com/itsSaira_1/status/2111672000200724504) | E3 |
-| 黑衣剑客烈焰横扫暗影兽群 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/seedance-cinematic-dark-fantasy-wuxia-action-scene-low-angle-dynamic-tracking-shot-756b1234acd9) | [Media](https://media.goodcase.ai/cases/c49cb4626203.mp4) | [Original](https://x.com/itsSaira_1/status/2099006619988459985) | E4 |
-| 未来公路上的机车与超跑追逐 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/seedance-cinematic-photorealistic-sci-fi-action-sequence-moody-desaturated-color-grade-edfd133b78ea) | [Media](https://media.goodcase.ai/cases/750a092b1670.mp4) | [Original](https://x.com/itsSaira_1/status/2104064261005709551) | E5 |
-| 末日公路女骑士逃离外星战舰 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/seedance-cinematic-short-film-46-sec-16-9-photorealistic-hollywood-sci-fi-action-dys-dae506414152) | [Media](https://media.goodcase.ai/cases/d7ba735094ad.mp4) | [Original](https://x.com/itsSaira_1/status/2104789066562547945) | E6 |
-| 少女以异能摧毁坦克军团 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/seedance-global-continuity-photorealistic-cinematic-16-9-834ae3f7de05) | [Media](https://media.goodcase.ai/cases/e90172ccddd5.mp4) | [Original](https://x.com/itsSaira_1/status/2101205826895827053) | E7 |
+| 白衣少女化身古风女武神挥剑 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/seedance-2-6-create-an-ultra-realistic-cinematic-transformation-sequence-featuring-a-beautif-784eb00be183) | [Media](https://media.goodcase.ai/cases/14abdb4051f6.mp4) | [Original](https://x.com/itsSaira_1/status/2135596000865828993) | E4 |
+| 黑衣剑客烈焰横扫暗影兽群 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/seedance-cinematic-dark-fantasy-wuxia-action-scene-low-angle-dynamic-tracking-shot-756b1234acd9) | [Media](https://media.goodcase.ai/cases/c49cb4626203.mp4) | [Original](https://x.com/itsSaira_1/status/2099006619988459985) | E5 |
+| 未来公路上的机车与超跑追逐 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/seedance-cinematic-photorealistic-sci-fi-action-sequence-moody-desaturated-color-grade-edfd133b78ea) | [Media](https://media.goodcase.ai/cases/750a092b1670.mp4) | [Original](https://x.com/itsSaira_1/status/2104064261005709551) | E6 |
+| 末日公路女骑士逃离外星战舰 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/seedance-cinematic-short-film-46-sec-16-9-photorealistic-hollywood-sci-fi-action-dys-dae506414152) | [Media](https://media.goodcase.ai/cases/d7ba735094ad.mp4) | [Original](https://x.com/itsSaira_1/status/2104789066562547945) | E7 |
+| 少女以异能摧毁坦克军团 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/seedance-global-continuity-photorealistic-cinematic-16-9-834ae3f7de05) | [Media](https://media.goodcase.ai/cases/e90172ccddd5.mp4) | [Original](https://x.com/itsSaira_1/status/2101205826895827053) | E8 |
 
 ## Derivation boundary
 
