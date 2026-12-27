@@ -1,6 +1,6 @@
 # Case evidence
 
-This is an unofficial synthesis of a recurring method found in 4 published Cases attributed to Naiknelofar788. It is not an official Skill from that creator.
+This is an unofficial synthesis of a recurring method found in 5 published Cases attributed to Naiknelofar788. It is not an official Skill from that creator.
 
 ## Operating rule
 
@@ -24,7 +24,44 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 > Foreground
 > Include [FOREGROUND OBJECT] that represents the feeling of traveling through the destination. Add [PERSON / VEHICLE / BICYCLE / CAFÉ TABLE / SUITCASE / BOAT / OTHER ELEMENT] naturally into…
 
-### E2 · 包豪斯风格雅典卫城极简海报
+### E2 · 自由女神像纽约精品旅行海报
+
+- Creator: @Naiknelofar788
+- Evidence: [GoodCase](https://goodcase.ai/cases/gpt-image-2-6-create-a-stunning-premium-editorial-travel-poster-using-the-uploaded-photograp-3e930177b1d7) · [finished media](https://media.goodcase.ai/cases/41cdcde64d9c.jpg) · [original source](https://x.com/Naiknelofar788/status/2135992252640239775)
+- Summary: GPT image 2.6 on ChatGPT Prompt: Create a stunning, premium editorial travel poster using the uploaded photograph as the exact visual reference. Main Subject: […
+- Prompt excerpt:
+
+> Create a stunning, premium editorial travel poster using the uploaded photograph as the exact visual reference.
+>
+> Main Subject: [LANDMARK NAME], [CITY], [COUNTRY].
+>
+> Preserve the original composition, surroundings, architectural details, proportions, colours and recognizable features of the uploaded photograph. Keep the landmark authentic, historically accurate and instantly recognizable. Do not replace or distort its original architecture.
+>
+> Transform it into a sophisticated luxury travel magazine cover with elegant typography and beautifully organized travel information.
+>
+> Include the following information in the design:
+>
+> [LANDMARK NAME]
+> [City, State/Region, Country]
+>
+> Country: [Country name + national flag]
+> Built / Established: [Original construction date or historical period]
+> Commissioned / Founded by: [Historical ruler, architect, founder or organization, if known]
+> Structure: [Architectural style, materials and distinctive features]
+> Best time to visit: [Recommended months or season]
+> Best experience: [Most memorable activity or experience at this destination]
+> Famous for: [Historical significance, unique architecture, cultural importance or interesting facts]
+> Must-try food: [Authentic local dishes or famous regional specialties]
+>
+> Design direction:
+>
+> Use a colour palette inspired by the landmark’s architecture, history and surrounding landscape.
+>
+> Add elegant information sections, delicate architectural line illustrations, a subtle map silhouette highlighting the destination’s location and a small national flag.
+>
+> Make the landmark name prominent and the travel facts clearly read…
+
+### E3 · 包豪斯风格雅典卫城极简海报
 
 - Creator: @Naiknelofar788
 - Evidence: [GoodCase](https://goodcase.ai/cases/gpt-image-2-6-create-an-exceptionally-beautiful-ultra-minimalist-bauhaus-inspired-architectu-f6ef48cc497a) · [finished media](https://media.goodcase.ai/cases/ae36bf89c941.jpg) · [original source](https://x.com/Naiknelofar788/status/2121823699041157587)
@@ -68,7 +105,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > Never repeat the sa…
 
-### E3 · 复古极简旅行生活插画海报
+### E4 · 复古极简旅行生活插画海报
 
 - Creator: @Naiknelofar788
 - Evidence: [GoodCase](https://goodcase.ai/cases/gpt-image-a-sophisticated-minimalist-lifestyle-art-poster-featuring-person-subject-m-6f9f4b65ad5a) · [finished media](https://media.goodcase.ai/cases/1a7327c8ca6d.jpg) · [original source](https://x.com/Naiknelofar788/status/2101161664892829838)
@@ -85,7 +122,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > Generous negative space, elegant editorial composition, vintage screen-print aesthetic, hand-crafted illustration, sophisticated travel-magazine design, muted heritage colors, subtle paper grain, artistic but recognizable, no photorealistic background, no excessive details, 4:5 vertical composition.
 
-### E4 · 半影调建筑旅行拼贴海报
+### E5 · 半影调建筑旅行拼贴海报
 
 - Creator: @Naiknelofar788
 - Evidence: [GoodCase](https://goodcase.ai/cases/gpt-image-gpt-image-2-5-4fceb12b1655) · [finished media](https://media.goodcase.ai/cases/8c0399f19880.jpg) · [original source](https://x.com/Naiknelofar788/status/2100067049288634730)
@@ -136,9 +173,10 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | Case | Creator | GoodCase evidence | Finished media | Original source | Card |
 | --- | --- | --- | --- | --- | --- |
 | 电影感旅行杂志海报 | @Naiknelofar788 | [GoodCase](https://goodcase.ai/cases/case-e435a002bb7d) | [Media](https://media.goodcase.ai/cases/d0308655dad9.jpg) | [Original](https://x.com/Naiknelofar788/status/2088475690639261784) | E1 |
-| 包豪斯风格雅典卫城极简海报 | @Naiknelofar788 | [GoodCase](https://goodcase.ai/cases/gpt-image-2-6-create-an-exceptionally-beautiful-ultra-minimalist-bauhaus-inspired-architectu-f6ef48cc497a) | [Media](https://media.goodcase.ai/cases/ae36bf89c941.jpg) | [Original](https://x.com/Naiknelofar788/status/2121823699041157587) | E2 |
-| 复古极简旅行生活插画海报 | @Naiknelofar788 | [GoodCase](https://goodcase.ai/cases/gpt-image-a-sophisticated-minimalist-lifestyle-art-poster-featuring-person-subject-m-6f9f4b65ad5a) | [Media](https://media.goodcase.ai/cases/1a7327c8ca6d.jpg) | [Original](https://x.com/Naiknelofar788/status/2101161664892829838) | E3 |
-| 半影调建筑旅行拼贴海报 | @Naiknelofar788 | [GoodCase](https://goodcase.ai/cases/gpt-image-gpt-image-2-5-4fceb12b1655) | [Media](https://media.goodcase.ai/cases/8c0399f19880.jpg) | [Original](https://x.com/Naiknelofar788/status/2100067049288634730) | E4 |
+| 自由女神像纽约精品旅行海报 | @Naiknelofar788 | [GoodCase](https://goodcase.ai/cases/gpt-image-2-6-create-a-stunning-premium-editorial-travel-poster-using-the-uploaded-photograp-3e930177b1d7) | [Media](https://media.goodcase.ai/cases/41cdcde64d9c.jpg) | [Original](https://x.com/Naiknelofar788/status/2135992252640239775) | E2 |
+| 包豪斯风格雅典卫城极简海报 | @Naiknelofar788 | [GoodCase](https://goodcase.ai/cases/gpt-image-2-6-create-an-exceptionally-beautiful-ultra-minimalist-bauhaus-inspired-architectu-f6ef48cc497a) | [Media](https://media.goodcase.ai/cases/ae36bf89c941.jpg) | [Original](https://x.com/Naiknelofar788/status/2121823699041157587) | E3 |
+| 复古极简旅行生活插画海报 | @Naiknelofar788 | [GoodCase](https://goodcase.ai/cases/gpt-image-a-sophisticated-minimalist-lifestyle-art-poster-featuring-person-subject-m-6f9f4b65ad5a) | [Media](https://media.goodcase.ai/cases/1a7327c8ca6d.jpg) | [Original](https://x.com/Naiknelofar788/status/2101161664892829838) | E4 |
+| 半影调建筑旅行拼贴海报 | @Naiknelofar788 | [GoodCase](https://goodcase.ai/cases/gpt-image-gpt-image-2-5-4fceb12b1655) | [Media](https://media.goodcase.ai/cases/8c0399f19880.jpg) | [Original](https://x.com/Naiknelofar788/status/2100067049288634730) | E5 |
 
 ## Derivation boundary
 
