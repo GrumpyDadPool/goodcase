@@ -1,6 +1,6 @@
 # Case evidence
 
-This is an unofficial synthesis of a recurring method found in 15 published Cases attributed to MotionSites. It is not an official Skill from that creator.
+This is an unofficial synthesis of a recurring method found in 16 published Cases attributed to MotionSites. It is not an official Skill from that creator.
 
 ## Operating rule
 
@@ -85,7 +85,27 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 > - Center (hidden below `md`): four nav links -- "Projects", "Studio", "Offerings", "Inquire" -- in `font-inter`, `text-sm`, `text-white/80`, `tracking-widest`, uppercase, with `hover:text-white` transition.
 > - Right (hidden…
 
-### E4 · Container Portfolio
+### E4 · Book Archive
+
+- Creator: MotionSites
+- Evidence: [GoodCase](https://goodcase.ai/cases/book-archive) · [finished media](https://media.goodcase.ai/cases/dfc3d74a9028.mp4) · [poster](https://media.goodcase.ai/cases/7a65ef0d68db.webp) · [original source](https://motionsites.ai/?prompt=book-archive)
+- Summary: 复制完整建站 Prompt 到 AI 编程工具（Cursor、v0、Claude 等）生成「Book Archive」对应的页面区块，替换文案、品牌与素材链接即可复用。 MotionSites 免费 Prompt 案例；站点不公开创作者，归属挂 MotionSites。
+- Prompt excerpt:
+
+> # Folio™ Archive: twelve 3D books you can scroll, shelve, pull out, turn over and open
+>
+> Build a single-page, full-screen, interactive archive of twelve invented books for an invented imprint, **Folio™**. The page is pure black. In the middle of it floats a row of real 3D hardback books (WebGL, three.js), arranged as a diagonal fan that runs from large and close at the top left to small and far at the bottom right. The visitor scrolls, drags or uses the arrow keys to travel along the row; a giant title at the bottom left scrambles into the next book's name, and a hand-written white label, a line of mono details, a short description and a year ruler all follow the active book. A toggle turns the whole row into a shelf of spines. Clicking the active book pulls it out: the other eleven fall away, the book flies to the centre, and it can be dragged round a full 360° and its cover opened on a hinge. Scrolling from there reveals a "reading sample" player, a details table with the book turning by itself, a giant fitted title and three big figures.
+>
+> One HTML file, inline CSS and one inline ES module. The only library is three.js r160. No framework, no build step. Recreate it exactly as specified below.
+>
+> ## 1. Assets and libraries (use these exact URLs)
+>
+> | # | Asset | URL |
+> |---|---|---|
+> | 1 | Cover, *Salt Year* | https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261227_021922_132fed97-c23a-418f-8245-03caeaa36e1f.png |
+> | 2 | Cover, *The Quiet Engine* | https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261227_021927_9b53ae71-271f-4293-…
+
+### E5 · Container Portfolio
 
 - Creator: MotionSites
 - Evidence: [GoodCase](https://goodcase.ai/cases/container-portfolio) · [finished media](https://media.goodcase.ai/cases/e2500b340028.mp4) · [poster](https://media.goodcase.ai/cases/2dd6e4ae892e.webp) · [original source](https://motionsites.ai/?prompt=container-portfolio)
@@ -108,7 +128,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >   - **Archivo**, width 125%, weight 800–900, registered as family `"Archivo X"` with `font-stretch:125%` — `https://fonts.gstatic.com/s/archivo/v25/k3kPo8UDI-1M0wlSV9XAw6lQkqWY8Q8EsLydOxI.woff2`. Used for the giant word and the stencil labels.
 >   - **Manrope** variable 200–800 — `https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRgg…
 
-### E5 · Creative Studio
+### E6 · Creative Studio
 
 - Creator: MotionSites
 - Evidence: [GoodCase](https://goodcase.ai/cases/creative-studio) · [finished media](https://media.goodcase.ai/cases/165720a4ee9a.webp) · [original source](https://motionsites.ai/?prompt=creative-studio)
@@ -153,7 +173,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 > - **Center (hidden on mobile, visible md+):** Four nav links: "Story", "Expertise", "Studios", "Feedback". Text: 14px, font-semibold, tracking-widest, uppercase, black.
 > - **Right…
 
-### E6 · Digital Director
+### E7 · Digital Director
 
 - Creator: MotionSites
 - Evidence: [GoodCase](https://goodcase.ai/cases/digital-director) · [finished media](https://media.goodcase.ai/cases/2b0c6f1dcdb5.mp4) · [poster](https://media.goodcase.ai/cases/6e6e1cff7ae6.jpg) · [original source](https://motionsites.ai/?prompt=digital-director)
@@ -202,7 +222,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 > ═══════════════════════════════════════
 > BACKGROUND VIDEO (exact URL…
 
-### E7 · Laptop Portfolio
+### E8 · Laptop Portfolio
 
 - Creator: MotionSites
 - Evidence: [GoodCase](https://goodcase.ai/cases/laptop-portfolio) · [finished media](https://media.goodcase.ai/cases/93acf4ff372a.mp4) · [poster](https://media.goodcase.ai/cases/d1c4aa41b2e1.webp) · [original source](https://motionsites.ai/?prompt=laptop-portfolio)
@@ -238,30 +258,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 > |---|---|---|
 > | `plate` | `CF + 'hf_20261111_001031_a09dc558-2c69-4e05-83a4-5f01e…
 
-### E8 · Max Reed Portfolio
-
-- Creator: MotionSites
-- Evidence: [GoodCase](https://goodcase.ai/cases/max-reed-portfolio) · [finished media](https://media.goodcase.ai/cases/345c1b608f88.webp) · [original source](https://motionsites.ai/?prompt=max-reed-portfolio)
-- Summary: 个人作品集的暗色 Features 区块，React + TypeScript + Tailwind + lucide-react。
-- Prompt excerpt:
-
-> Build a full-viewport dark personal portfolio Features section using React + TypeScript + Tailwind CSS + lucide-react.
->
-> **Layout & Structure:**
-> - Full screen dark background `#0a0a0a`, white text, Inter font with antialiased smoothing
-> - Top header row: left side has a heading "Hi, I'm Max Reed!" (size `text-[28px] sm:text-3xl md:text-4xl lg:text-[44px]`, leading `1.15`, font-normal, tracking-tight) followed by a paragraph "A London-based independent creator shaping sharp visual systems, web-ready products, and story-first campaigns. With a decade of craft behind me, I help ideas move with focus and intention." (text-sm md:text-[15px], leading-[1.6], text-white/60, max-w-3xl). Header container has `max-w-3xl`.
-> - Right side of header: a liquid-glass rounded-full button "Let's Team Up Today" (px-5 sm:px-6, py-2.5 sm:py-3)
-> - Overall section padding: `px-4 sm:px-6 md:px-10 lg:px-14 py-6 sm:py-8 md:py-10`, full screen `lg:h-screen`
->
-> **Grid (3 columns on lg, 2 on md, 1 on mobile, gap-4 md:gap-5):**
->
-> **Column 1 - Background card (rounded-2xl, bg-black):**
-> - Background video: `https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260507_150203_44a5bd32-516a-47ce-a077-8acbf9aa8991.mp4` (autoPlay loop muted playsInline, absolute inset-0 object-cover)
-> - Top: centered "BACKGROUND" section label (uppercase, tracking-[0.22em], text-[11px], text-white/70) with Sparkle icons on each side (h-3 w-3, strokeWidth 1.5)
-> - Bottom: career timeline as a 4-col grid `[auto_auto_1fr_auto]`:
->   - 2023-Now · Freelance Creative · Solo Studio
->   - 2020-2023 · Head of Brand Design · Rove…
-
 ## Evidence index
 
 | Case | Creator | GoodCase evidence | Finished media | Original source | Card |
@@ -269,11 +265,12 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 3D Jack Portfolio | MotionSites | [GoodCase](https://goodcase.ai/cases/3d-jack-portfolio) | [Media](https://media.goodcase.ai/cases/49f8aeaa5fab.mp4) | [Original](https://motionsites.ai/?prompt=3d-jack-portfolio-hero) | E1 |
 | AI Designer Portfolio | MotionSites | [GoodCase](https://goodcase.ai/cases/ai-designer-portfolio) | [Media](https://media.goodcase.ai/cases/1095b425fdb4.gif) | [Original](https://motionsites.ai/?prompt=vortex-studio-hero) | E2 |
 | Bold Studio | MotionSites | [GoodCase](https://goodcase.ai/cases/bold-studio) | [Media](https://media.goodcase.ai/cases/7f31efa5103a.webp) | [Original](https://motionsites.ai/?prompt=bold-studio) | E3 |
-| Container Portfolio | MotionSites | [GoodCase](https://goodcase.ai/cases/container-portfolio) | [Media](https://media.goodcase.ai/cases/e2500b340028.mp4) | [Original](https://motionsites.ai/?prompt=container-portfolio) | E4 |
-| Creative Studio | MotionSites | [GoodCase](https://goodcase.ai/cases/creative-studio) | [Media](https://media.goodcase.ai/cases/165720a4ee9a.webp) | [Original](https://motionsites.ai/?prompt=creative-studio) | E5 |
-| Digital Director | MotionSites | [GoodCase](https://goodcase.ai/cases/digital-director) | [Media](https://media.goodcase.ai/cases/2b0c6f1dcdb5.mp4) | [Original](https://motionsites.ai/?prompt=digital-director) | E6 |
-| Laptop Portfolio | MotionSites | [GoodCase](https://goodcase.ai/cases/laptop-portfolio) | [Media](https://media.goodcase.ai/cases/93acf4ff372a.mp4) | [Original](https://motionsites.ai/?prompt=laptop-portfolio) | E7 |
-| Max Reed Portfolio | MotionSites | [GoodCase](https://goodcase.ai/cases/max-reed-portfolio) | [Media](https://media.goodcase.ai/cases/345c1b608f88.webp) | [Original](https://motionsites.ai/?prompt=max-reed-portfolio) | E8 |
+| Book Archive | MotionSites | [GoodCase](https://goodcase.ai/cases/book-archive) | [Media](https://media.goodcase.ai/cases/dfc3d74a9028.mp4) | [Original](https://motionsites.ai/?prompt=book-archive) | E4 |
+| Container Portfolio | MotionSites | [GoodCase](https://goodcase.ai/cases/container-portfolio) | [Media](https://media.goodcase.ai/cases/e2500b340028.mp4) | [Original](https://motionsites.ai/?prompt=container-portfolio) | E5 |
+| Creative Studio | MotionSites | [GoodCase](https://goodcase.ai/cases/creative-studio) | [Media](https://media.goodcase.ai/cases/165720a4ee9a.webp) | [Original](https://motionsites.ai/?prompt=creative-studio) | E6 |
+| Digital Director | MotionSites | [GoodCase](https://goodcase.ai/cases/digital-director) | [Media](https://media.goodcase.ai/cases/2b0c6f1dcdb5.mp4) | [Original](https://motionsites.ai/?prompt=digital-director) | E7 |
+| Laptop Portfolio | MotionSites | [GoodCase](https://goodcase.ai/cases/laptop-portfolio) | [Media](https://media.goodcase.ai/cases/93acf4ff372a.mp4) | [Original](https://motionsites.ai/?prompt=laptop-portfolio) | E8 |
+| Max Reed Portfolio | MotionSites | [GoodCase](https://goodcase.ai/cases/max-reed-portfolio) | [Media](https://media.goodcase.ai/cases/345c1b608f88.webp) | [Original](https://motionsites.ai/?prompt=max-reed-portfolio) | E— |
 | Modern Agency | MotionSites | [GoodCase](https://goodcase.ai/cases/modern-agency) | [Media](https://media.goodcase.ai/cases/4782ee3ed985.webp) | [Original](https://motionsites.ai/?prompt=modern-agency) | E— |
 | Portfolio About | MotionSites | [GoodCase](https://goodcase.ai/cases/portfolio-about) | [Media](https://media.goodcase.ai/cases/64ad3c467e32.webp) | [Original](https://motionsites.ai/?prompt=portfolio-about) | E— |
 | Portfolio Cosmic | MotionSites | [GoodCase](https://goodcase.ai/cases/portfolio-cosmic) | [Media](https://media.goodcase.ai/cases/cabdb2cf1961.gif) | [Original](https://motionsites.ai/?prompt=portfolio-cosmic-hero) | E— |

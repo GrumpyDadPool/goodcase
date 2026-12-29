@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 131 published Cases across 81 creators.
+This workflow is derived from 132 published Cases across 82 creators.
 
 ## Operating rule
 
@@ -79,7 +79,31 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > Ultra-realistic human skin, detailed facial expressions, physically accurate movement, realis…
 
-### E6 · 风暴追逐者驾车驶向巨型龙卷风
+### E6 · 引导视频动作迁移到新主体
+
+- Creator: @Alissonerdx
+- Evidence: [GoodCase](https://goodcase.ai/cases/alissonerdx-minimax-h3-ai-7526d251340f) · [finished media](https://media.goodcase.ai/cases/eb681f100ca0.mp4) · [poster](https://media.goodcase.ai/cases/1aae17c004dd.jpg) · [original source](https://x.com/Alissonerdx/status/2136696213718090081)
+- Summary: Motion Transfer v2.0 for MiniMax H3 I actually trained this LoRA more than a week ago, but I didn't have time to test it and post it until now. So here it is! Y…
+- Prompt excerpt:
+
+> Motion Transfer v2.0 for MiniMax H3
+>
+> I actually trained this LoRA more than a week ago, but I didn't have time to test it and post it until now. So here it is!
+>
+> Your picture performs the motion of any video: people, creatures, objects, cars. You can also use more than one picture and choose who each one replaces.
+>
+> Best with TARA redistribute, which keeps the result aligned with the guide video. And the prompt matters a lot! The workflow writes it for you, but always read it before judging a result.
+>
+> It's not perfect, but it's a lot of fun!
+>
+> Model: https://t.co/w9vV19wmyK
+> Workflow: https://t.co/GWvtFclS1D
+> Guide: https://t.co/Z2pcg1rxya
+>
+> If my work helps you, you can support it here ☕
+> https://t.co/5Wv2ZzzWVE
+
+### E7 · 风暴追逐者驾车驶向巨型龙卷风
 
 - Creator: @Aria_Nawi
 - Evidence: [GoodCase](https://goodcase.ai/cases/aria-nawi-kling-ai-f18121700d3d) · [finished media](https://media.goodcase.ai/cases/ea0bbbf5e978.mp4) · [poster](https://media.goodcase.ai/cases/39975548037a.jpg) · [original source](https://x.com/Aria_Nawi/status/2135079969638498770)
@@ -102,7 +126,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 > Try Kling MCP: https://t.co/vO9jCMd3Im
 > 480p video generation starts at $0.014/sec until Dec 21, 24:00 (UTC+8).
 
-### E7 · 测试房里按顺序做完六个动作
+### E8 · 测试房里按顺序做完六个动作
 
 - Creator: @cocktailpeanut
 - Evidence: [GoodCase](https://goodcase.ai/cases/can-reason-i-wanted-to-see-if-reasoning-could) · [finished media](https://media.goodcase.ai/cases/cda3ecc92797.webm) · [poster](https://media.goodcase.ai/cases/bbf4883d7fe0.jpg) · [original source](https://x.com/cocktailpeanut/status/2085893756688167396)
@@ -110,30 +134,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 - Prompt excerpt:
 
 > A single continuous fixed wide shot in a plain, brightly lit test room, filmed like an unedited behavioral experiment. At the start, a red cube is on a table, a drawer is closed, a lamp is off, a chair sits precisely inside a taped floor outline, a hat hangs on a wall hook beside a bare mannequin, and a door is open. One person quickly performs six clearly separated actions in this exact order: places the red cube on a shelf, opens the drawer, turns on the lamp, moves the chair away from its taped outline, takes the hat from the hook and puts it on the mannequin, then closes the door. An off-screen instructor clearly says, "Undo only the last three actions." The person pauses briefly, understands the instruction, and carries it out exactly. No cuts, no time jumps, no extra actions, no additional dialogue, realistic synchronized room sounds.
-
-### E8 · 魔幻都市奇幻战斗动画
-
-- Creator: @haruuraeadss
-- Evidence: [GoodCase](https://goodcase.ai/cases/case-16429da4be7b) · [finished media](https://media.goodcase.ai/media/video/case-16429da4be7b.mp4) · [poster](https://media.goodcase.ai/media/poster/case-16429da4be7b.jpg) · [original source](https://x.com/haruuraeadss/status/2080976327231107259)
-- Summary: 一个设定在雨中魔幻都市的史诗级高奇幻动漫战斗提示词。包含涉及多个魔法门和针对巨龙的射线攻击等复杂视觉特效，侧重于影院级质量和 3D 卡通渲染美学。
-- Prompt excerpt:
-
-> 高品質アニメ映像。高密度3Dトゥーン／セルルック。劇場版クラスのキーアニメーション、上質なコンポジット、透明感のある照明、密度の高い背景美術。舞台は雨に濡れた壮麗な魔法都市。映画的なハイファンタジー・アクションRPGとして描く。参照画像のキャラクターが、自身の前方に展開した主ゲートと、周囲に展開した複数の収束ゲートから連続ビームを放ち、巨大な黒竜を最後は全ゲート同時斉射でオーバーキル気味に撃破する。
->
-> 【参照キャラクター固定】
-> ソース参照画像のキャラクターを参照し、同じ人物として維持する。参照画像はキャラクターの顔、目の形、虹彩色、髪型、髪色、衣装、装飾、体格、シルエット、雰囲気、キャラクターカラーだけに使用する。参照画像そのものの背景、部屋、家具、ポーズ、画角、フレーミングは再現しない。表情、視線、口元、ポーズ、呼吸、自然な髪と衣装の揺れだけ変化してよい。特徴の混合、顔の平均化、衣装交換、別人化、クローン化、余計な人物の追加は禁止。装備品やアクセサリーは参照画像にあるものを保持し、勝手な増殖や別装備の追加をしない。攻撃は必ずキャラクター本人の掌前ゲート群から行い、腰の装備や小物から発射しない。
-> 【キャラ適応ルール】
-> 固定シーンの内容と戦闘展開は維持するが、背景の装飾、小物、魔法意匠、色味、発光色、空気感は参照キャラクターに合わせて調整する。都市の基礎構造は石造りの壮麗な魔法都市で固定しつつ、欄干意匠、魔法灯、水路、水晶柱、紋様、霧、反射色は参照キャラクターの世界観とカラーに寄せる。ビーム、ゲート、爆発、粒子、床反射も参照キャラクターの固有色を主軸に組み直す。色はキャラクターの魅力を最優先し、背景は一段暗く抑えて主役を埋もれさせない。
->
-> 【3Dスタイル固定】
-> 全編で繊細なセルルックを維持する。線は細く、顔・髪・衣装には明快な二段から三段のセルシェーディングと透明感のある中間影を入れる。瞳と髪には多層ハイライト。布、革、金属、宝石、濡れた石床、ガラス、水たまりを異なる反射と粗さで描き分ける。魔法だけは高輝度のグラフィックアニメVFX、体積光、加算発光、屈折波、方向性モーションブラーを用いる。太い黒輪郭、平坦な単層セル影、汎用的な3D顔、低密度背景、半写実、画風混合にしない。
-> 【主人公と敵の固定】
-> 主人公は画面左、敵は画面右。主人公は両脚を広げて膝を曲げ、後脚へ重心を残し、片方の掌を竜の胸へ向けて開く。もう片方の手はその腕や手首を支えてよい。掌、手首、肘、肩の接続を読ませ、ゲートで腕全体を隠しすぎない。反動は手首、肩、腰、支持脚へ連続して返り、髪、衣装、装飾が時間差で後方へなびく。敵は右側の巨大な黒い四足翼竜一体のみ。主人公の約四倍の高さ。頭は一つ、角は二本、目は二つ、脚は四本、翼は左右一対、尻尾は一本。着弾点は胸中央で固定。余分な頭、脚、翼、尻尾を作らない。
->
-> 【舞台とカメラ】
-> 舞台は雨上がりの巨大な魔法都市にある、空中へ張り出した広い石造りの魔法大通り。濡れた石板、浅い水たまり、古い亀裂、魔導金属の欄干、周囲の魔法塔、尖塔、アーチ橋、空中回廊、浮遊小塔、巨大結晶柱、魔力灯、発光水路、低い霧を配置する。これらの意匠と発光色は参照キャラクターに合わせて調整する。主人公は左、黒竜は右を維持し、主ゲート中心、各副ゲート、ビーム軸、黒竜の胸が同じ攻撃線へ収束する。カメラは顔が読める緩い近距離弧移動から始まり、ゲートの円弧がレンズを覆う遮蔽ワイプで低い後方三分の四ワイドへ移る。ビームに沿った横移動では欄干、雨粒、床紋様、水たまり反射、浮遊灯を異なる速度で流し、着弾圧で短く押し戻され、煙が開く時だけ静かに寄る。無目的な周回やランダム手ぶれにしない。
-> 【攻撃展開】
-> 開始時、主人公の掌前に主ゲートが形成される。二層から四層の不完全な同心円ゲートで、各リングは前…
 
 ## Evidence index
 
@@ -144,9 +144,10 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 空境中颜料自足向上塑成符札剑客 | @aimikoda | [GoodCase](https://goodcase.ai/cases/aimikoda-ai-6591769c6107) | [Media](https://media.goodcase.ai/cases/dabe1663a8d4.mp4) | [Original](https://x.com/aimikoda/status/2130954403641197003) | E3 |
 | 红发少年夜巷持翼剑战黑虫 | @aimikoda | [GoodCase](https://goodcase.ai/cases/aimikoda-kling-ai-40996a34cdd1) | [Media](https://media.goodcase.ai/cases/a8f5638789e0.mp4) | [Original](https://x.com/aimikoda/status/2134814173767053678) | E4 |
 | Seedance 2.5 地下设施超写实动作戏 | @AiwithElisia | [GoodCase](https://goodcase.ai/cases/aiwithelisia-seedance-ai-0084e9601557) | [Media](https://media.goodcase.ai/media/video/aiwithelisia-seedance-ai-0084e9601557.mp4) | [Original](https://x.com/AiwithElisia/status/2089580979560337437) | E5 |
-| 风暴追逐者驾车驶向巨型龙卷风 | @Aria_Nawi | [GoodCase](https://goodcase.ai/cases/aria-nawi-kling-ai-f18121700d3d) | [Media](https://media.goodcase.ai/cases/ea0bbbf5e978.mp4) | [Original](https://x.com/Aria_Nawi/status/2135079969638498770) | E6 |
-| 测试房里按顺序做完六个动作 | @cocktailpeanut | [GoodCase](https://goodcase.ai/cases/can-reason-i-wanted-to-see-if-reasoning-could) | [Media](https://media.goodcase.ai/cases/cda3ecc92797.webm) | [Original](https://x.com/cocktailpeanut/status/2085893756688167396) | E7 |
-| 魔幻都市奇幻战斗动画 | @haruuraeadss | [GoodCase](https://goodcase.ai/cases/case-16429da4be7b) | [Media](https://media.goodcase.ai/media/video/case-16429da4be7b.mp4) | [Original](https://x.com/haruuraeadss/status/2080976327231107259) | E8 |
+| 引导视频动作迁移到新主体 | @Alissonerdx | [GoodCase](https://goodcase.ai/cases/alissonerdx-minimax-h3-ai-7526d251340f) | [Media](https://media.goodcase.ai/cases/eb681f100ca0.mp4) | [Original](https://x.com/Alissonerdx/status/2136696213718090081) | E6 |
+| 风暴追逐者驾车驶向巨型龙卷风 | @Aria_Nawi | [GoodCase](https://goodcase.ai/cases/aria-nawi-kling-ai-f18121700d3d) | [Media](https://media.goodcase.ai/cases/ea0bbbf5e978.mp4) | [Original](https://x.com/Aria_Nawi/status/2135079969638498770) | E7 |
+| 测试房里按顺序做完六个动作 | @cocktailpeanut | [GoodCase](https://goodcase.ai/cases/can-reason-i-wanted-to-see-if-reasoning-could) | [Media](https://media.goodcase.ai/cases/cda3ecc92797.webm) | [Original](https://x.com/cocktailpeanut/status/2085893756688167396) | E8 |
+| 魔幻都市奇幻战斗动画 | @haruuraeadss | [GoodCase](https://goodcase.ai/cases/case-16429da4be7b) | [Media](https://media.goodcase.ai/media/video/case-16429da4be7b.mp4) | [Original](https://x.com/haruuraeadss/status/2080976327231107259) | E— |
 | 赛博朋克赛博之刃战斗 | @luxaios | [GoodCase](https://goodcase.ai/cases/case-1a9a2c659866) | [Media](https://media.goodcase.ai/media/video/case-1a9a2c659866.mp4) | [Original](https://x.com/luxaios/status/2080628740955218120) | E— |
 | 韩国社区动作喜剧场景 | @AIwithSynthia | [GoodCase](https://goodcase.ai/cases/case-1e4f684b45b0) | [Media](https://media.goodcase.ai/cases/955088198bf2.mp4) | [Original](https://x.com/AIwithSynthia/status/2097532372921229702) | E— |
 | 黑暗中世纪骑士动画提示词 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/case-1f52d26f0cc2) | [Media](https://media.goodcase.ai/cases/0cc28dc97505.mp4) | [Original](https://x.com/itsSaira_1/status/2125830511646081486) | E— |
@@ -158,7 +159,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 废墟之桥上的史诗骑士之战 | @CharaspowerAI | [GoodCase](https://goodcase.ai/cases/case-b1405ee458d3) | [Media](https://media.goodcase.ai/media/video/case-b1405ee458d3.mp4) | [Original](https://x.com/CharaspowerAI/status/2081031751598535092) | E— |
 | 多元宇宙维度传送门坠落 | @NababUddin2 | [GoodCase](https://goodcase.ai/cases/case-b8e777843103) | [Media](https://media.goodcase.ai/media/video/case-b8e777843103.mp4) | [Original](https://x.com/NababUddin2/status/2079428121133240602) | E— |
 | 角斗场决斗动作 | @viperstudios4 | [GoodCase](https://goodcase.ai/cases/case-c0cf557563b7) | [Media](https://media.goodcase.ai/media/video/case-c0cf557563b7.mp4) | [Original](https://x.com/viperstudios4/status/2081137523536109682) | E— |
-| 电影级动漫魔法剑战 | @haruuraeadss | [GoodCase](https://goodcase.ai/cases/case-c32e6c3bb2c5) | [Media](https://media.goodcase.ai/media/video/case-c32e6c3bb2c5.mp4) | [Original](https://x.com/haruuraeadss/status/2080539077603172597) | E— |
 
 ## Derivation boundary
 
