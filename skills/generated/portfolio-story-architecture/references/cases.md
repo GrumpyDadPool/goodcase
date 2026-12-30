@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 34 published Cases across 16 creators.
+This workflow is derived from 35 published Cases across 16 creators.
 
 ## Operating rule
 
@@ -130,7 +130,27 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 > - Center (hidden below `md`): four nav links -- "Projects", "Studio", "Offerings", "Inquire" -- in `font-inter`, `text-sm`, `text-white/80`, `tracking-widest`, uppercase, with `hover:text-white` transition.
 > - Right (hidden…
 
-### E7 · 早期互联网风个人档案页
+### E7 · Book Archive
+
+- Creator: MotionSites
+- Evidence: [GoodCase](https://goodcase.ai/cases/book-archive) · [finished media](https://media.goodcase.ai/cases/dfc3d74a9028.mp4) · [poster](https://media.goodcase.ai/cases/7a65ef0d68db.webp) · [original source](https://motionsites.ai/?prompt=book-archive)
+- Summary: 复制完整建站 Prompt 到 AI 编程工具（Cursor、v0、Claude 等）生成「Book Archive」对应的页面区块，替换文案、品牌与素材链接即可复用。 MotionSites 免费 Prompt 案例；站点不公开创作者，归属挂 MotionSites。
+- Prompt excerpt:
+
+> # Folio™ Archive: twelve 3D books you can scroll, shelve, pull out, turn over and open
+>
+> Build a single-page, full-screen, interactive archive of twelve invented books for an invented imprint, **Folio™**. The page is pure black. In the middle of it floats a row of real 3D hardback books (WebGL, three.js), arranged as a diagonal fan that runs from large and close at the top left to small and far at the bottom right. The visitor scrolls, drags or uses the arrow keys to travel along the row; a giant title at the bottom left scrambles into the next book's name, and a hand-written white label, a line of mono details, a short description and a year ruler all follow the active book. A toggle turns the whole row into a shelf of spines. Clicking the active book pulls it out: the other eleven fall away, the book flies to the centre, and it can be dragged round a full 360° and its cover opened on a hinge. Scrolling from there reveals a "reading sample" player, a details table with the book turning by itself, a giant fitted title and three big figures.
+>
+> One HTML file, inline CSS and one inline ES module. The only library is three.js r160. No framework, no build step. Recreate it exactly as specified below.
+>
+> ## 1. Assets and libraries (use these exact URLs)
+>
+> | # | Asset | URL |
+> |---|---|---|
+> | 1 | Cover, *Salt Year* | https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261227_021922_132fed97-c23a-418f-8245-03caeaa36e1f.png |
+> | 2 | Cover, *The Quiet Engine* | https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261227_021927_9b53ae71-271f-4293-…
+
+### E8 · 早期互联网风个人档案页
 
 - Creator: @Kashberg_0
 - Evidence: [GoodCase](https://goodcase.ai/cases/case-7444fd18a8a8) · [finished media](https://media.goodcase.ai/media/image/case-7444fd18a8a8.jpg) · [original source](https://x.com/Kashberg_0/status/2065992579502747850)
@@ -173,21 +193,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > Maintain an anti-grid editorial layout with intentionally imperfect spacing and playful placement. Mix tiny system fonts, handwritten script, and casual notebook-style annotations. Keep the portrait entirely monochrome while reserving color only for the logo, navigation stickers, and a few small graphic accents.
 
-### E8 · 极简个人作品集与数字商店
-
-- Creator: @shushant_l
-- Evidence: [GoodCase](https://goodcase.ai/cases/case-9d30de23150b) · [finished media](https://media.goodcase.ai/media/video/case-9d30de23150b.mp4) · [poster](https://media.goodcase.ai/media/poster/case-9d30de23150b.jpg) · [original source](https://x.com/shushant_l/status/2066868516104601790)
-- Summary: @shushant_l 使用 AI Website Builder完成的网页案例，包含公开结果、完整 Prompt 与原始来源。
-- Prompt excerpt:
-
-> Here's how to create your personal portfolio and digital store website with AI.
->
-> Use this prompt: Build a premium mobile app that combines a personal portfolio and digital product store in an ultra minimalist style using only a monochrome black, white, and gray color palette with absolutely no gradients, glassmorphism, shadows, or decorative elements. Focus on clean typography, generous whitespace, simple geometric layouts, intuitive navigation, and a refined editorial aesthetic. Include a home screen, portfolio showcase, project details, digital products marketplace, product pages, shopping cart, checkout flow, about section, testimonials, and contact page. Use subtle micro-interactions, minimalist icons, smooth transitions, and clear visual hierarchy to create a luxurious, modern, distraction-free experience that feels elegant, highly usable, fully responsive, and optimized for mobile-first interactions.
->
-> Note: Customise the prompt to your use case when you use it.
->
-> I've built this with Lovable, and you can also build with it, or else you can build with any other AI model, LLM, or AI mobile app generation tool.
-
 ## Evidence index
 
 | Case | Creator | GoodCase evidence | Finished media | Original source | Card |
@@ -198,8 +203,9 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | AI Designer Portfolio | MotionSites | [GoodCase](https://goodcase.ai/cases/ai-designer-portfolio) | [Media](https://media.goodcase.ai/cases/1095b425fdb4.gif) | [Original](https://motionsites.ai/?prompt=vortex-studio-hero) | E4 |
 | 为客户 AP 打造的代理机构风格网站 | @ardadoteth | [GoodCase](https://goodcase.ai/cases/ap-c081c7d3bae1) | [Media](https://media.goodcase.ai/media/image/ap-c081c7d3bae1.jpg) | [Original](https://x.com/ardadoteth/status/1991203658269090295) | E5 |
 | Bold Studio | MotionSites | [GoodCase](https://goodcase.ai/cases/bold-studio) | [Media](https://media.goodcase.ai/cases/7f31efa5103a.webp) | [Original](https://motionsites.ai/?prompt=bold-studio) | E6 |
-| 早期互联网风个人档案页 | @Kashberg_0 | [GoodCase](https://goodcase.ai/cases/case-7444fd18a8a8) | [Media](https://media.goodcase.ai/media/image/case-7444fd18a8a8.jpg) | [Original](https://x.com/Kashberg_0/status/2065992579502747850) | E7 |
-| 极简个人作品集与数字商店 | @shushant_l | [GoodCase](https://goodcase.ai/cases/case-9d30de23150b) | [Media](https://media.goodcase.ai/media/video/case-9d30de23150b.mp4) | [Original](https://x.com/shushant_l/status/2066868516104601790) | E8 |
+| Book Archive | MotionSites | [GoodCase](https://goodcase.ai/cases/book-archive) | [Media](https://media.goodcase.ai/cases/dfc3d74a9028.mp4) | [Original](https://motionsites.ai/?prompt=book-archive) | E7 |
+| 早期互联网风个人档案页 | @Kashberg_0 | [GoodCase](https://goodcase.ai/cases/case-7444fd18a8a8) | [Media](https://media.goodcase.ai/media/image/case-7444fd18a8a8.jpg) | [Original](https://x.com/Kashberg_0/status/2065992579502747850) | E8 |
+| 极简个人作品集与数字商店 | @shushant_l | [GoodCase](https://goodcase.ai/cases/case-9d30de23150b) | [Media](https://media.goodcase.ai/media/video/case-9d30de23150b.mp4) | [Original](https://x.com/shushant_l/status/2066868516104601790) | E— |
 | 东京软件机构落地页 | @DevBySami | [GoodCase](https://goodcase.ai/cases/case-de484a8b7721) | [Media](https://media.goodcase.ai/media/video/case-de484a8b7721.mp4) | [Original](https://x.com/DevBySami/status/2075940477946249515) | E— |
 | ChatGPT Image 个人品牌网站视觉稿 | @Preda2005 | [GoodCase](https://goodcase.ai/cases/chatgpt-image-6b1a9b28c881) | [Media](https://media.goodcase.ai/media/image/chatgpt-image-6b1a9b28c881.jpg) | [Original](https://x.com/Preda2005/status/2047034246758637618) | E— |
 | Claude Mythos：Lithos 地质品牌 Hero | @viktoroddy | [GoodCase](https://goodcase.ai/cases/claude-mythos-lithos-hero-df0603661e88) | [Media](https://media.goodcase.ai/media/video/claude-mythos-lithos-hero-df0603661e88.mp4) | [Original](https://x.com/viktoroddy/status/2065418614627602509) | E— |
@@ -211,7 +217,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | GLM 4.7 时尚品牌网站迭代 | @nummanali | [GoodCase](https://goodcase.ai/cases/glm-4-7-1245ae40d9bd) | [Media](https://media.goodcase.ai/media/video/glm-4-7-1245ae40d9bd.mp4) | [Original](https://x.com/nummanali/status/2006664848432673046) | E— |
 | HeroUI 电影导演作品集 | @EHuanglu | [GoodCase](https://goodcase.ai/cases/heroui-4d865532ebbb) | [Media](https://media.goodcase.ai/media/video/heroui-4d865532ebbb.mp4) | [Original](https://x.com/EHuanglu/status/1927257751480045778) | E— |
 | 六组品牌滚动落地页，巨字衬于产品之后 | @jonson_coder | [GoodCase](https://goodcase.ai/cases/jonson-coder-nano-banana-ai-fd5597b6c71b) | [Media](https://media.goodcase.ai/cases/71503984d704.mp4) | [Original](https://x.com/jonson_coder/status/2135022413502980600) | E— |
-| Laptop Portfolio | MotionSites | [GoodCase](https://goodcase.ai/cases/laptop-portfolio) | [Media](https://media.goodcase.ai/cases/93acf4ff372a.mp4) | [Original](https://motionsites.ai/?prompt=laptop-portfolio) | E— |
 
 ## Derivation boundary
 
