@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 90 published Cases across 75 creators.
+This workflow is derived from 95 published Cases across 80 creators.
 
 ## Operating rule
 
@@ -177,12 +177,12 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 颅骨分离后特写并讲解小脑功能 | @DamianoNotes | [GoodCase](https://goodcase.ai/cases/gpt-6-3-astra-create-a-cinematic-17-second-3d-medical-animation-using-blender-and-python-ebde3814464e) | [Media](https://media.goodcase.ai/cases/9a4de5312e15.mp4) | [Original](https://x.com/DamianoNotes/status/2133140771033305378) | E— |
 | GPT Ada：Perfume commercial, 12 seconds. | @chetaslua | [GoodCase](https://goodcase.ai/cases/gpt-ada-perfume-commercial-12-seconds-6c2aba281df0) | [Media](https://media.goodcase.ai/cases/61fc572a6908.mp4) | [Original](https://x.com/chetaslua/status/2135132693759508661) | E— |
 | 雨夜新东京女剑士斩机群与巨械 | @minchoi | [GoodCase](https://goodcase.ai/cases/grok-imagine-grok-imagine-ec7875e0b691) | [Media](https://media.goodcase.ai/cases/75c0a920b2aa.mp4) | [Original](https://x.com/minchoi/status/2129440088258118035) | E— |
+| 夜间书桌前女子胸口红心狂跳 | @KingAsani | [GoodCase](https://goodcase.ai/cases/grok-imagine-her-red-heart-pounds-nonstop-beating-in-and-out-of-and-against-her-chest-stre-f964a7319d4e) | [Media](https://media.goodcase.ai/cases/b517c0019e4d.mp4) | [Original](https://x.com/KingAsani/status/2136022022203306040) | E— |
+| Grok Imagine：《薄荷跳频》｜MINT SYNC | @maplejohn01 | [GoodCase](https://goodcase.ai/cases/grok-imagine-mint-sync-69785fce0ebc) | [Media](https://media.goodcase.ai/cases/daee0b1f90dc.mp4) | [Original](https://x.com/maplejohn01/status/2137375299373510855) | E— |
 | 白发精灵灵火觉醒化九尾狐神 | @aimikoda | [GoodCase](https://goodcase.ai/cases/grok-imagine-prestige-theatrical-2d-anime-fused-with-extreme-high-sakuga-spiritual-awakening-54805c1a539b) | [Media](https://media.goodcase.ai/cases/e90671249bee.mp4) | [Original](https://x.com/aimikoda/status/2128465932389330977) | E— |
+| 卧室中黑头巾女子与男子拥吻 | @Samisam1960 | [GoodCase](https://goodcase.ai/cases/grok-imagine-the-couple-continues-their-passionate-embrace-the-woman-gently-pulls-the-young-0d5246742458) | [Media](https://media.goodcase.ai/cases/c48889e1c571.mp4) | [Original](https://x.com/Samisam1960/status/2136234822569710000) | E— |
 | 奶奶进门时情侣假装祈祷祝福 | @Mavern_0x | [GoodCase](https://goodcase.ai/cases/happy-wan-a-13-second-vertical-9-16-3d-animated-romantic-comedy-short-in-a-polished-pix-878efa615a8d) | [Media](https://media.goodcase.ai/cases/dc92dffba61e.mp4) | [Original](https://x.com/Mavern_0x/status/2134380912447992163) | E— |
 | HappyWan：2/ The prompt: | @0xGoldTooth | [GoodCase](https://goodcase.ai/cases/happywan-2-the-prompt-f9cd11ac7141) | [Media](https://media.goodcase.ai/cases/585b802a292c.mp4) | [Original](https://x.com/0xGoldTooth/status/2133216324801200137) | E— |
-| 街头球场变向突破暴扣 | @im_shahid7 | [GoodCase](https://goodcase.ai/cases/im-shahid7-seedance-ai-398c9aa37acf) | [Media](https://media.goodcase.ai/cases/8d884fea7647.mp4) | [Original](https://x.com/im_shahid7/status/2092933907218092451) | E— |
-| 废墟摩天楼中绿甲与黑甲对决 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/itssaira-1-seedance-2-5-ai-8facd8296d5f) | [Media](https://media.goodcase.ai/cases/7ada8e144d49.mp4) | [Original](https://x.com/itsSaira_1/status/2126543654114267208) | E— |
-| 双刀少年对峙赤翼巨龙 | @DeRonin_ | [GoodCase](https://goodcase.ai/cases/kling-4-87aed9d6d7b1) | [Media](https://media.goodcase.ai/cases/3436246e88cf.mp4) | [Original](https://x.com/DeRonin_/status/2136177848843182384) | E— |
 
 ## Derivation boundary
 
