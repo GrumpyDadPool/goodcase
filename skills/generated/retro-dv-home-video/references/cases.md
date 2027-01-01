@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 48 published Cases across 34 creators.
+This workflow is derived from 50 published Cases across 36 creators.
 
 ## Operating rule
 
@@ -177,9 +177,9 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | Celestial Palace MiniDV Tour | @john87445528 | [GoodCase](https://goodcase.ai/cases/celestial-palace-minidv-tour) | [Media](https://media.goodcase.ai/cases/76be02019df8.mp4) | [Original](https://x.com/john87445528/status/2085045466719232351) | E— |
 | 京都夏日晚归的DV记忆 | @Ciri_ai | [GoodCase](https://goodcase.ai/cases/ciri-ai-seedance-ai-e714d09df6ce) | [Media](https://media.goodcase.ai/cases/181603902c2a.mp4) | [Original](https://x.com/Ciri_ai/status/2093200782887657696) | E— |
 | 复古汽水广告 Crimson Cola | @DjajaYerry75 | [GoodCase](https://goodcase.ai/cases/crimson-cola-99e9ec88e937) | [Media](https://media.goodcase.ai/media/video/crimson-cola-99e9ec88e937.mp4) | [Original](https://x.com/DjajaYerry75/status/2080666062690140315) | E— |
+| 逼真网球观众 DV 风格视频 | @AYi_AInotes | [GoodCase](https://goodcase.ai/cases/dv-7c608435aaa3) | [Media](https://media.goodcase.ai/cases/99438d43f07c.mp4) | [Original](https://x.com/AYi_AInotes/status/2073076344582234357) | E— |
+| 韩国女性生活切片风格 DV 摄像机质感 | @john_my07 | [GoodCase](https://goodcase.ai/cases/dv-ee566bc3e15a) | [Media](https://media.goodcase.ai/cases/64aa7ed260b7.mp4) | [Original](https://x.com/john_my07/status/2071977017474789557) | E— |
 | Seedance 2.5 仿早期遗失录像质感三十秒短片 | @itxabdullaa | [GoodCase](https://goodcase.ai/cases/itxabdullaa-seedance-ai-e415bfb9d10b) | [Media](https://media.goodcase.ai/cases/ece2dfd2fd64.mp4) | [Original](https://x.com/itxabdullaa/status/2088923820744917355) | E— |
-| MiniDV 风格韩国女生跳舞 Vlog | @iamahmedfaraz66 | [GoodCase](https://goodcase.ai/cases/minidv-vlog-3077d05f23d5) | [Media](https://media.goodcase.ai/cases/7fc2fad0bbd0.mp4) | [Original](https://x.com/iamahmedfaraz66/status/2090647580942418235) | E— |
-| 韩国夏日骑车购物日常 | @nawalsehar | [GoodCase](https://goodcase.ai/cases/nawalsehar-seedance-ai-669ce18aacb5) | [Media](https://media.goodcase.ai/media/video/nawalsehar-seedance-ai-669ce18aacb5.mp4) | [Original](https://x.com/nawalsehar/status/2093215704946467157) | E— |
 
 ## Derivation boundary
 
