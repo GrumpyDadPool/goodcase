@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 75 published Cases across 41 creators.
+This workflow is derived from 76 published Cases across 42 creators.
 
 ## Operating rule
 
@@ -192,12 +192,12 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | Cats Chasing via Red Mini Motorcycle | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/cats-chasing-via-red-mini-motorcycle) | [Media](https://media.goodcase.ai/cases/4131aa7f425e.mp4) | [Original](https://x.com/Just_sharon7/status/2084901309988425731) | E— |
 | 饥饿女孩把仅剩的面包分给流浪小狗 | @ZaraIrahh | [GoodCase](https://goodcase.ai/cases/create-a-30-second-cinematic-3d-animated-short-film-titled-the-last-piece-of-b-51bf68bf458c) | [Media](https://media.goodcase.ai/cases/770d53d0b259.mp4) | [Original](https://x.com/ZaraIrahh/status/2112905579916382583) | E— |
 | 街拍女摄影师抓拍咖啡馆老人与小狗 | @aiwithaly | [GoodCase](https://goodcase.ai/cases/created-with-minimax-h3-11c349) | [Media](https://media.goodcase.ai/cases/c091a3bdd9be.webm) | [Original](https://x.com/aiwithaly/status/2087102541146522089) | E— |
+| 游乐园套圈的粉发少女抱起狐狸玩偶 | @GlitterPixely | [GoodCase](https://goodcase.ai/cases/glitterpixely-kling-ai-0896f016dd99) | [Media](https://media.goodcase.ai/cases/983ce7874092.mp4) | [Original](https://x.com/GlitterPixely/status/2137915970224025950) | E— |
 | 几何小鸟动画与好奇心笔记本实拍混剪 | @fuckscales | [GoodCase](https://goodcase.ai/cases/gpt-image-2-i-just-killed-kurzgesagt-style-with-1-claude-opus-prompt-73dcac7b7966) | [Media](https://media.goodcase.ai/cases/34e42719bf00.mp4) | [Original](https://x.com/fuckscales/status/2118801134924288456) | E— |
 | 猫咪外卖员偷吃披萨后骑车逃跑 | @Strength04_X | [GoodCase](https://goodcase.ai/cases/kling-pov-your-pizza-delivery-guy-ate-your-slice-and-ran-d44b0e2c60a7) | [Media](https://media.goodcase.ai/cases/df5bf5bceb90.mp4) | [Original](https://x.com/Strength04_X/status/2105889942958440671) | E— |
 | 男孩哭诉橘猫抢玩具，爸妈笑成一片 | @Lianaalane | [GoodCase](https://goodcase.ai/cases/minimax-h3-create-a-15-second-funny-high-quality-3d-animated-cartoon-video-in-a-colorful-006bc27f6bd6) | [Media](https://media.goodcase.ai/cases/4680aeba17c9.mp4) | [Original](https://x.com/Lianaalane/status/2122189785351819340) | E— |
 | 橘猫的柔彩动态个性秀 | @Chaemate_ | [GoodCase](https://goodcase.ai/cases/minimax-h3-create-an-elegant-motion-graphics-driven-personality-reveal-short-in-16-9-exac-899747600e79) | [Media](https://media.goodcase.ai/cases/8474b7c70be7.mp4) | [Original](https://x.com/Chaemate_/status/2099698470500401562) | E— |
 | 红调漫画风猫耳偶像动漫开场 | @aimikoda | [GoodCase](https://goodcase.ai/cases/minimax-h3-using-these-clips-and-the-song-create-a-highly-polished-professional-anime-op-01f3f8676223) | [Media](https://media.goodcase.ai/cases/4b9b49c21deb.mp4) | [Original](https://x.com/aimikoda/status/2121362621274177726) | E— |
-| 狐狸在森林溪流边自拍漫游 | @MrDasOnX | [GoodCase](https://goodcase.ai/cases/mrdasonx-seedance-ai-ccaa50150259) | [Media](https://media.goodcase.ai/media/video/mrdasonx-seedance-ai-ccaa50150259.mp4) | [Original](https://x.com/MrDasOnX/status/2089969922617266257) | E— |
 
 ## Derivation boundary
 
