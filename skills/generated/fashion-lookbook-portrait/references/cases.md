@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 59 published Cases across 44 creators.
+This workflow is derived from 60 published Cases across 45 creators.
 
 ## Operating rule
 
@@ -195,6 +195,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 护发精华美妆广告 | @noorlewisx | [GoodCase](https://goodcase.ai/cases/case-3484642788b0) | [Media](https://media.goodcase.ai/cases/195c4f5f9843.mp4) | [Original](https://x.com/noorlewisx/status/2092478694078251087) | E6 |
 | 沙漠秀场金属礼服时尚广告 | @noorwithwifi | [GoodCase](https://goodcase.ai/cases/case-65e546a006dc) | [Media](https://media.goodcase.ai/cases/79e8be8efcca.webm) | [Original](https://x.com/noorwithwifi/status/2082897758084907132) | E7 |
 | 可口可乐时尚转场广告 | @johnAGI168 | [GoodCase](https://goodcase.ai/cases/case-887d0484c2ce) | [Media](https://media.goodcase.ai/media/video/case-887d0484c2ce.mp4) | [Original](https://x.com/johnAGI168/status/2079810430252331482) | E8 |
+| 火星上的电影科幻时尚场景 | @EHuanglu | [GoodCase](https://goodcase.ai/cases/case-a005a6514799) | [Media](https://media.goodcase.ai/cases/dcd599688079.mp4) | [Original](https://x.com/EHuanglu/status/2032323153813279066) | E— |
 | 韩式护肤美妆广告 | @Zyrellix | [GoodCase](https://goodcase.ai/cases/case-afb550ec50e4) | [Media](https://media.goodcase.ai/cases/550b67a5b50f.mp4) | [Original](https://x.com/Zyrellix/status/2093551801899598017) | E— |
 | 高端口红美妆广告 | @AIwithSynthia | [GoodCase](https://goodcase.ai/cases/case-b723c4e1858e) | [Media](https://media.goodcase.ai/media/video/case-b723c4e1858e.mp4) | [Original](https://x.com/AIwithSynthia/status/2077621815598592445) | E— |
 | 云端漂浮的时尚女性 | @laviniavelle | [GoodCase](https://goodcase.ai/cases/case-c108c64a3bc7) | [Media](https://media.goodcase.ai/cases/bdf4403787f8.mp4) | [Original](https://x.com/laviniavelle/status/2091812173391790374) | E— |
@@ -206,7 +207,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | Seedance 2.5 十二秒连续换装的穿搭博主短片 | @johnAGI168 | [GoodCase](https://goodcase.ai/cases/johnagi168-seedance-ai-140908f952bd) | [Media](https://media.goodcase.ai/cases/97a90dcce20a.mp4) | [Original](https://x.com/johnAGI168/status/2089251003514102060) | E— |
 | 蚊子生存游戏：黄裙模特身上的任务关卡 | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/just-sharon7-seedance-2-5-ai-5507b1430fcf) | [Media](https://media.goodcase.ai/cases/4622d8b1f59a.mp4) | [Original](https://x.com/Just_sharon7/status/2128309430689382602) | E— |
 | 爸爸在服装店举起粉色背心逗宝宝 | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/just-sharon7-seedance-2-6-ai-bd573d624ac0) | [Media](https://media.goodcase.ai/cases/1c27e49b6f42.mp4) | [Original](https://x.com/Just_sharon7/status/2135423874628243635) | E— |
-| 像素穿梭中的连续换装 | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/just-sharon7-seedance-ai-0109d7f993a1) | [Media](https://media.goodcase.ai/cases/53e3364dede4.mp4) | [Original](https://x.com/Just_sharon7/status/2093171913698988151) | E— |
 
 ## Derivation boundary
 

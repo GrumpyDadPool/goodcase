@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 42 published Cases across 38 creators.
+This workflow is derived from 43 published Cases across 38 creators.
 
 ## Operating rule
 
@@ -229,6 +229,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 可爱兔兔厨师动漫烹饪 | @Jiade05 | [GoodCase](https://goodcase.ai/cases/case-3d49f00e65c0) | [Media](https://media.goodcase.ai/media/video/case-3d49f00e65c0.mp4) | [Original](https://x.com/Jiade05/status/2080643134011412961) | E6 |
 | 建筑空间改造延时摄影 | @Naiknelofar788 | [GoodCase](https://goodcase.ai/cases/case-429309e40d97) | [Media](https://media.goodcase.ai/media/video/case-429309e40d97.mp4) | [Original](https://x.com/Naiknelofar788/status/2081371164728041980) | E7 |
 | 日式动漫风格猪肉卷芦笋烹饪视频 | @tanabe_fragm | [GoodCase](https://goodcase.ai/cases/case-5c4dcdbf9e99) | [Media](https://media.goodcase.ai/media/video/case-5c4dcdbf9e99.mp4) | [Original](https://x.com/tanabe_fragm/status/2076508810190225846) | E8 |
+| 动漫风格烹饪蒙太奇片段 | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/case-657d5f9a9128) | [Media](https://media.goodcase.ai/cases/760e194b8161.mp4) | [Original](https://x.com/Just_sharon7/status/2074360713766981924) | E— |
 | 韩式烤肉烹饪流程 | @Strength04_X | [GoodCase](https://goodcase.ai/cases/case-72e571e9353d) | [Media](https://media.goodcase.ai/media/video/case-72e571e9353d.mp4) | [Original](https://x.com/Strength04_X/status/2070471862522695793) | E— |
 | 从蓝图到房屋的延时摄影变换 | @craftian_keskin | [GoodCase](https://goodcase.ai/cases/case-778d0c927488) | [Media](https://media.goodcase.ai/media/video/case-778d0c927488.mp4) | [Original](https://x.com/craftian_keskin/status/2075669026508853393) | E— |
 | 吉卜力风格森林烹饪动画 | @AIReelofficial | [GoodCase](https://goodcase.ai/cases/case-a45446378e2a) | [Media](https://media.goodcase.ai/media/video/case-a45446378e2a.mp4) | [Original](https://x.com/AIReelofficial/status/2079531584869548309) | E— |
@@ -240,7 +241,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | iPhone-shot Street Dance Music Video | @applete77191758 | [GoodCase](https://goodcase.ai/cases/iphone-shot-street-dance-music-video) | [Media](https://media.goodcase.ai/cases/f55826cdc6bb.mp4) | [Original](https://x.com/applete77191758/status/2087212818047340844) | E— |
 | 儿子烘焙失手后带纸杯蛋糕为母亲庆生 | @aiwithaly | [GoodCase](https://goodcase.ai/cases/kling-a-young-east-asian-man-named-ming-tries-to-bake-a-birthday-cake-for-his-beloved-35149163a076) | [Media](https://media.goodcase.ai/cases/f98287db0240.mp4) | [Original](https://x.com/aiwithaly/status/2115085490475217187) | E— |
 | 双手从零制作主体的延时过程 | @aimikoda | [GoodCase](https://goodcase.ai/cases/minimax-h3-a-cinematic-creation-film-follows-one-maker-reconstructing-the-main-subject-sho-779c59e726b4) | [Media](https://media.goodcase.ai/cases/2968eb50fc18.mp4) | [Original](https://x.com/aimikoda/status/2095141166962311555) | E— |
-| 从空白画布到完整角色的创作速绘 | @Chaemate_ | [GoodCase](https://goodcase.ai/cases/minimax-h3-create-a-15-second-fast-paced-character-creation-timelapse-inside-a-professiona-241237731fca) | [Media](https://media.goodcase.ai/cases/757c7248432e.mp4) | [Original](https://x.com/Chaemate_/status/2095770134313128023) | E— |
 
 ## Derivation boundary
 

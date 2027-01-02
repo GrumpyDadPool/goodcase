@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 77 published Cases across 51 creators.
+This workflow is derived from 79 published Cases across 52 creators.
 
 ## Operating rule
 
@@ -148,7 +148,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 写实风格中国辣条商业广告 | @kentdhani | [GoodCase](https://goodcase.ai/cases/case-571927740e2f) | [Media](https://media.goodcase.ai/media/video/case-571927740e2f.mp4) | [Original](https://x.com/kentdhani/status/2080945278392406294) | E— |
 | 高预算敞篷跑车商业广告 | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/case-6aa3c63f7d5d) | [Media](https://media.goodcase.ai/cases/604c4a99e8a8.mp4) | [Original](https://x.com/Just_sharon7/status/2111825290150527310) | E— |
 | 触感剪纸风格产品展示 | @thesocialalpha_ | [GoodCase](https://goodcase.ai/cases/case-7aea1313f63b) | [Media](https://media.goodcase.ai/media/video/case-7aea1313f63b.mp4) | [Original](https://x.com/thesocialalpha_/status/2073075642996777159) | E— |
-| 可口可乐时尚转场广告 | @johnAGI168 | [GoodCase](https://goodcase.ai/cases/case-887d0484c2ce) | [Media](https://media.goodcase.ai/media/video/case-887d0484c2ce.mp4) | [Original](https://x.com/johnAGI168/status/2079810430252331482) | E— |
+| 电影级男性商业广告 - 地铁场景 | @itsPolloAI | [GoodCase](https://goodcase.ai/cases/case-81476c72d31d) | [Media](https://media.goodcase.ai/cases/0b48fa8f49f9.mp4) | [Original](https://x.com/itsPolloAI/status/2043632422437474562) | E— |
 
 ## Derivation boundary
 
