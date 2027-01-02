@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 39 published Cases across 30 creators.
+This workflow is derived from 40 published Cases across 30 creators.
 
 ## Operating rule
 
@@ -216,6 +216,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 电影感酸种面包烘焙延时摄影 | @Caden_Flux | [GoodCase](https://goodcase.ai/cases/case-179a06586ce5) | [Media](https://media.goodcase.ai/media/video/case-179a06586ce5.mp4) | [Original](https://x.com/Caden_Flux/status/2070862852735594771) | E7 |
 | 可爱兔兔厨师动漫烹饪 | @Jiade05 | [GoodCase](https://goodcase.ai/cases/case-3d49f00e65c0) | [Media](https://media.goodcase.ai/media/video/case-3d49f00e65c0.mp4) | [Original](https://x.com/Jiade05/status/2080643134011412961) | E8 |
 | 日式动漫风格猪肉卷芦笋烹饪视频 | @tanabe_fragm | [GoodCase](https://goodcase.ai/cases/case-5c4dcdbf9e99) | [Media](https://media.goodcase.ai/media/video/case-5c4dcdbf9e99.mp4) | [Original](https://x.com/tanabe_fragm/status/2076508810190225846) | E— |
+| 动漫风格烹饪蒙太奇片段 | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/case-657d5f9a9128) | [Media](https://media.goodcase.ai/cases/760e194b8161.mp4) | [Original](https://x.com/Just_sharon7/status/2074360713766981924) | E— |
 | 韩式烤肉烹饪流程 | @Strength04_X | [GoodCase](https://goodcase.ai/cases/case-72e571e9353d) | [Media](https://media.goodcase.ai/media/video/case-72e571e9353d.mp4) | [Original](https://x.com/Strength04_X/status/2070471862522695793) | E— |
 | 吉卜力风格森林烹饪动画 | @AIReelofficial | [GoodCase](https://goodcase.ai/cases/case-a45446378e2a) | [Media](https://media.goodcase.ai/media/video/case-a45446378e2a.mp4) | [Original](https://x.com/AIReelofficial/status/2079531584869548309) | E— |
 | 日式动画风格麻婆豆腐烹饪过程 | @ozuozuai99 | [GoodCase](https://goodcase.ai/cases/case-ce63bf146d4e) | [Media](https://media.goodcase.ai/media/video/case-ce63bf146d4e.mp4) | [Original](https://x.com/ozuozuai99/status/2078854293818622124) | E— |
@@ -226,7 +227,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | Food Craving Product Launch Film | @ultimaxbt | [GoodCase](https://goodcase.ai/cases/food-craving-product-launch-film) | [Media](https://media.goodcase.ai/cases/0eaabc265730.mp4) | [Original](https://x.com/ultimaxbt/status/2108210884799549714) | E— |
 | 动漫风格：制作印度蒸米糕（Idli）的烹饪流程 | @snskritinaruka | [GoodCase](https://goodcase.ai/cases/idli-4a8ed49d4ad9) | [Media](https://media.goodcase.ai/media/video/idli-4a8ed49d4ad9.mp4) | [Original](https://x.com/snskritinaruka/status/2074761846444503180) | E— |
 | GPT Image 2 + Seedance 看饿人的吃播短片 | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/just-sharon7-seedance-ai-5f2b0c838698) | [Media](https://media.goodcase.ai/cases/f0a5f53703c2.mp4) | [Original](https://x.com/Just_sharon7/status/2089737554061148465) | E— |
-| 儿子烘焙失手后带纸杯蛋糕为母亲庆生 | @aiwithaly | [GoodCase](https://goodcase.ai/cases/kling-a-young-east-asian-man-named-ming-tries-to-bake-a-birthday-cake-for-his-beloved-35149163a076) | [Media](https://media.goodcase.ai/cases/f98287db0240.mp4) | [Original](https://x.com/aiwithaly/status/2115085490475217187) | E— |
 
 ## Derivation boundary
 

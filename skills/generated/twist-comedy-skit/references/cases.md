@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 44 published Cases across 32 creators.
+This workflow is derived from 45 published Cases across 33 creators.
 
 ## Operating rule
 
@@ -162,8 +162,8 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 魔法搅茶失控，烫嘴后吐回杯中 | @MahiraEhan | [GoodCase](https://goodcase.ai/cases/mahiraehan-seedance-2-5-ai-adecfc8190d9) | [Media](https://media.goodcase.ai/cases/bf94fc4af7b4.mp4) | [Original](https://x.com/MahiraEhan/status/2112552026651668836) | E— |
 | Modern Action Comedy Video Prompt | @pyona_ai | [GoodCase](https://goodcase.ai/cases/modern-action-comedy-video-prompt) | [Media](https://media.goodcase.ai/media/video/modern-action-comedy-video-prompt.mp4) | [Original](https://x.com/pyona_ai/status/2088605198973583799) | E— |
 | 纽约街头怪事连发的单镜头随拍 | @oggii_0 | [GoodCase](https://goodcase.ai/cases/oggii-0-seedance-ai-137e0e907dfd) | [Media](https://media.goodcase.ai/cases/c35679d1d0c6.mp4) | [Original](https://x.com/oggii_0/status/2093568957727064554) | E— |
+| 奶奶把破洞牛仔裤缝上碎花补丁 | @Primee32 | [GoodCase](https://goodcase.ai/cases/primee32-kling-ai-9c180f0acc65) | [Media](https://media.goodcase.ai/cases/3c321218684f.mp4) | [Original](https://x.com/Primee32/status/2138354685530534133) | E— |
 | 捡到钱立刻花掉的街头反转喜剧 | @john87445528 | [GoodCase](https://goodcase.ai/cases/seedance-14-77-9-16-576-1024-30fps-de6ac984ad6a) | [Media](https://media.goodcase.ai/cases/e919fe07e326.mp4) | [Original](https://x.com/john87445528/status/2097656268856905862) | E— |
-| 混乱教室中走向镜头的少女 | @Aiwithmaha | [GoodCase](https://goodcase.ai/cases/seedance-15-second-cinematic-video-prompt-a-realistic-young-korean-schoolgirl-stands-in-b889578e95db) | [Media](https://media.goodcase.ai/cases/299e494253cd.mp4) | [Original](https://x.com/Aiwithmaha/status/2100787710424416603) | E— |
 
 ## Derivation boundary
 

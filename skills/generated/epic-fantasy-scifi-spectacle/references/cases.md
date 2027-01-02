@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 133 published Cases across 90 creators.
+This workflow is derived from 134 published Cases across 91 creators.
 
 ## Operating rule
 
@@ -151,8 +151,8 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 魔法厨房的茶艺奇遇 | @Strength04_X | [GoodCase](https://goodcase.ai/cases/case-808a32ae79b3) | [Media](https://media.goodcase.ai/cases/8681eb5399e2.mp4) | [Original](https://x.com/Strength04_X/status/2093962802637504916) | E— |
 | 北极极光电影级景观 | @churvikv | [GoodCase](https://goodcase.ai/cases/case-8c0ae7a2b563) | [Media](https://media.goodcase.ai/cases/3c8c91b12b0a.mp4) | [Original](https://x.com/churvikv/status/2091908225008288187) | E— |
 | 奥德修斯与独眼巨人的定格动画 | @miilesus | [GoodCase](https://goodcase.ai/cases/case-95a5c01a9b87) | [Media](https://media.goodcase.ai/media/video/case-95a5c01a9b87.mp4) | [Original](https://x.com/miilesus/status/2080744222571848176) | E— |
+| 火星上的电影科幻时尚场景 | @EHuanglu | [GoodCase](https://goodcase.ai/cases/case-a005a6514799) | [Media](https://media.goodcase.ai/cases/dcd599688079.mp4) | [Original](https://x.com/EHuanglu/status/2032323153813279066) | E— |
 | 废墟之桥上的史诗骑士之战 | @CharaspowerAI | [GoodCase](https://goodcase.ai/cases/case-b1405ee458d3) | [Media](https://media.goodcase.ai/media/video/case-b1405ee458d3.mp4) | [Original](https://x.com/CharaspowerAI/status/2081031751598535092) | E— |
-| 末日韩式天台恐怖片 | @doctorwasif | [GoodCase](https://goodcase.ai/cases/case-b529ffbdfd9a) | [Media](https://media.goodcase.ai/cases/f957750571e1.mp4) | [Original](https://x.com/doctorwasif/status/2090305873373810874) | E— |
 
 ## Derivation boundary
 

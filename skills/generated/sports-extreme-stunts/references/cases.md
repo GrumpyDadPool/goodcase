@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 95 published Cases across 80 creators.
+This workflow is derived from 96 published Cases across 81 creators.
 
 ## Operating rule
 
@@ -172,6 +172,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 女单板滑雪者高山飞跃 | @CaliraVal | [GoodCase](https://goodcase.ai/cases/caliraval-minimax-h3-ai-235e5ee0b958) | [Media](https://media.goodcase.ai/cases/662ea00b9012.mp4) | [Original](https://x.com/CaliraVal/status/2094640598733234488) | E7 |
 | 雨夜霓虹中的白脸角色与悬疑抉择 | @fuckscales | [GoodCase](https://goodcase.ai/cases/claude-code-these-what-would-you-do-animated-stories-might-be-the-next-big-thing-on-ig-rn-710f43bb6af7) | [Media](https://media.goodcase.ai/cases/6b6262d48d08.mp4) | [Original](https://x.com/fuckscales/status/2119499299163922738) | E8 |
 | 热气球少年穿越八个奇幻世界 | @0xMovez | [GoodCase](https://goodcase.ai/cases/claude-fable-5-2-create-a-3d-animated-short-film-for-the-web-3a5e16c5ac79) | [Media](https://media.goodcase.ai/cases/84e6473eee5b.mp4) | [Original](https://x.com/0xMovez/status/2121001440470577157) | E— |
+| 逼真网球观众 DV 风格视频 | @AYi_AInotes | [GoodCase](https://goodcase.ai/cases/dv-7c608435aaa3) | [Media](https://media.goodcase.ai/cases/99438d43f07c.mp4) | [Original](https://x.com/AYi_AInotes/status/2073076344582234357) | E— |
 | 波拉波拉泻湖水上飞机降落对比 | @eliadele | [GoodCase](https://goodcase.ai/cases/eliadele-claude-opus-5-5-claude-fable-5-2-gpt-6-2-astra-gemini-4-neon-ai-781cd76b35b5) | [Media](https://media.goodcase.ai/cases/67b50b3ed20b.mp4) | [Original](https://x.com/eliadele/status/2123878763624857693) | E— |
 | 展厅里为人形机器人套上马斯克面具 | @EugBass | [GoodCase](https://goodcase.ai/cases/eugbass-seedance-2-5-ai-5e6601a745eb) | [Media](https://media.goodcase.ai/cases/54c79c45008a.mp4) | [Original](https://x.com/EugBass/status/2132083176344330592) | E— |
 | 颅骨分离后特写并讲解小脑功能 | @DamianoNotes | [GoodCase](https://goodcase.ai/cases/gpt-6-3-astra-create-a-cinematic-17-second-3d-medical-animation-using-blender-and-python-ebde3814464e) | [Media](https://media.goodcase.ai/cases/9a4de5312e15.mp4) | [Original](https://x.com/DamianoNotes/status/2133140771033305378) | E— |
@@ -182,7 +183,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 白发精灵灵火觉醒化九尾狐神 | @aimikoda | [GoodCase](https://goodcase.ai/cases/grok-imagine-prestige-theatrical-2d-anime-fused-with-extreme-high-sakuga-spiritual-awakening-54805c1a539b) | [Media](https://media.goodcase.ai/cases/e90671249bee.mp4) | [Original](https://x.com/aimikoda/status/2128465932389330977) | E— |
 | 卧室中黑头巾女子与男子拥吻 | @Samisam1960 | [GoodCase](https://goodcase.ai/cases/grok-imagine-the-couple-continues-their-passionate-embrace-the-woman-gently-pulls-the-young-0d5246742458) | [Media](https://media.goodcase.ai/cases/c48889e1c571.mp4) | [Original](https://x.com/Samisam1960/status/2136234822569710000) | E— |
 | 奶奶进门时情侣假装祈祷祝福 | @Mavern_0x | [GoodCase](https://goodcase.ai/cases/happy-wan-a-13-second-vertical-9-16-3d-animated-romantic-comedy-short-in-a-polished-pix-878efa615a8d) | [Media](https://media.goodcase.ai/cases/dc92dffba61e.mp4) | [Original](https://x.com/Mavern_0x/status/2134380912447992163) | E— |
-| HappyWan：2/ The prompt: | @0xGoldTooth | [GoodCase](https://goodcase.ai/cases/happywan-2-the-prompt-f9cd11ac7141) | [Media](https://media.goodcase.ai/cases/585b802a292c.mp4) | [Original](https://x.com/0xGoldTooth/status/2133216324801200137) | E— |
 
 ## Derivation boundary
 

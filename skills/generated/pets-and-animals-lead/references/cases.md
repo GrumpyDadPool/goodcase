@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 76 published Cases across 42 creators.
+This workflow is derived from 77 published Cases across 43 creators.
 
 ## Operating rule
 
@@ -188,6 +188,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 可爱兔兔厨师动漫烹饪 | @Jiade05 | [GoodCase](https://goodcase.ai/cases/case-3d49f00e65c0) | [Media](https://media.goodcase.ai/media/video/case-3d49f00e65c0.mp4) | [Original](https://x.com/Jiade05/status/2080643134011412961) | E8 |
 | 逼真的小狗睡衣自拍视频 | @winneravgwin | [GoodCase](https://goodcase.ai/cases/case-448c27e5bf12) | [Media](https://media.goodcase.ai/media/video/case-448c27e5bf12.mp4) | [Original](https://x.com/winneravgwin/status/2090631627844280421) | E— |
 | 黏土动画猫咪世界大变身 | @noorwithwifi | [GoodCase](https://goodcase.ai/cases/case-6152b0808b14) | [Media](https://media.goodcase.ai/media/video/case-6152b0808b14.mp4) | [Original](https://x.com/noorwithwifi/status/2078535850745626926) | E— |
+| 猫咪竖大拇指致幻旅程提示词 | @elonmusk | [GoodCase](https://goodcase.ai/cases/case-787bacefb51d) | [Media](https://media.goodcase.ai/cases/1decc291e9b7.mp4) | [Original](https://x.com/elonmusk/status/1989870755408998730) | E— |
 | 小狗招手打车动画 | @l03n27 | [GoodCase](https://goodcase.ai/cases/case-e3bb2c4cc7df) | [Media](https://media.goodcase.ai/cases/caa188b0e006.mp4) | [Original](https://x.com/l03n27/status/2095697750130123031) | E— |
 | Cats Chasing via Red Mini Motorcycle | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/cats-chasing-via-red-mini-motorcycle) | [Media](https://media.goodcase.ai/cases/4131aa7f425e.mp4) | [Original](https://x.com/Just_sharon7/status/2084901309988425731) | E— |
 | 饥饿女孩把仅剩的面包分给流浪小狗 | @ZaraIrahh | [GoodCase](https://goodcase.ai/cases/create-a-30-second-cinematic-3d-animated-short-film-titled-the-last-piece-of-b-51bf68bf458c) | [Media](https://media.goodcase.ai/cases/770d53d0b259.mp4) | [Original](https://x.com/ZaraIrahh/status/2112905579916382583) | E— |
@@ -197,7 +198,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 猫咪外卖员偷吃披萨后骑车逃跑 | @Strength04_X | [GoodCase](https://goodcase.ai/cases/kling-pov-your-pizza-delivery-guy-ate-your-slice-and-ran-d44b0e2c60a7) | [Media](https://media.goodcase.ai/cases/df5bf5bceb90.mp4) | [Original](https://x.com/Strength04_X/status/2105889942958440671) | E— |
 | 男孩哭诉橘猫抢玩具，爸妈笑成一片 | @Lianaalane | [GoodCase](https://goodcase.ai/cases/minimax-h3-create-a-15-second-funny-high-quality-3d-animated-cartoon-video-in-a-colorful-006bc27f6bd6) | [Media](https://media.goodcase.ai/cases/4680aeba17c9.mp4) | [Original](https://x.com/Lianaalane/status/2122189785351819340) | E— |
 | 橘猫的柔彩动态个性秀 | @Chaemate_ | [GoodCase](https://goodcase.ai/cases/minimax-h3-create-an-elegant-motion-graphics-driven-personality-reveal-short-in-16-9-exac-899747600e79) | [Media](https://media.goodcase.ai/cases/8474b7c70be7.mp4) | [Original](https://x.com/Chaemate_/status/2099698470500401562) | E— |
-| 红调漫画风猫耳偶像动漫开场 | @aimikoda | [GoodCase](https://goodcase.ai/cases/minimax-h3-using-these-clips-and-the-song-create-a-highly-polished-professional-anime-op-01f3f8676223) | [Media](https://media.goodcase.ai/cases/4b9b49c21deb.mp4) | [Original](https://x.com/aimikoda/status/2121362621274177726) | E— |
 
 ## Derivation boundary
 

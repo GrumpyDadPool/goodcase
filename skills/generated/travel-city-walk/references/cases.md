@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 79 published Cases across 50 creators.
+This workflow is derived from 80 published Cases across 51 creators.
 
 ## Operating rule
 
@@ -84,7 +84,16 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > Negative prompt: bikini, lingerie, revealing clothes, cleavage, transparent clothing, nudity, sexualized poses, seductive behavior, exaggerated…
 
-### E6 · 阿马尔菲海岸奢华珠宝广告
+### E6 · 猫咪竖大拇指致幻旅程提示词
+
+- Creator: @elonmusk
+- Evidence: [GoodCase](https://goodcase.ai/cases/case-787bacefb51d) · [finished media](https://media.goodcase.ai/cases/1decc291e9b7.mp4) · [poster](https://media.goodcase.ai/cases/2cced8419777.jpg) · [original source](https://x.com/elonmusk/status/1989870755408998730)
+- Summary: 用于生成猫咪与镜头互动并过渡到迷幻场景视频的特定提示词。
+- Prompt excerpt:
+
+> the cat interacts with the camera, gives a thumbs up, says "what up bro" and the scene dissolves into a wildly colorful hallucinogenic mushroom trip
+
+### E7 · 阿马尔菲海岸奢华珠宝广告
 
 - Creator: @Just_sharon7
 - Evidence: [GoodCase](https://goodcase.ai/cases/case-e53b614b0f42) · [finished media](https://media.goodcase.ai/media/video/case-e53b614b0f42.mp4) · [poster](https://media.goodcase.ai/media/poster/case-e53b614b0f42.jpg) · [original source](https://x.com/Just_sharon7/status/2080973878705434901)
@@ -106,7 +115,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 > 6–9s
 > She gracefully sits inside the convertible. Cl…
 
-### E7 · 欧洲古城清晨咖啡漫游
+### E8 · 欧洲古城清晨咖啡漫游
 
 - Creator: @ChillaiKalan__
 - Evidence: [GoodCase](https://goodcase.ai/cases/chillaikalan-seedance-ai-c67e26cea7cb) · [finished media](https://media.goodcase.ai/cases/3eaaebad9ec5.mp4) · [poster](https://media.goodcase.ai/cases/693702114cbc.jpg) · [original source](https://x.com/ChillaiKalan__/status/2094280707422191705)
@@ -127,29 +136,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > She carries a small compact vlog camera, held naturally at arm's length during selfie…
 
-### E8 · 韩国夜市街头美食旅行随拍
-
-- Creator: @Ciri_ai
-- Evidence: [GoodCase](https://goodcase.ai/cases/ciri-ai-seedance-ai-b695c8946a86) · [finished media](https://media.goodcase.ai/cases/717010b96b02.mp4) · [poster](https://media.goodcase.ai/cases/d0e3772d205d.jpg) · [original source](https://x.com/Ciri_ai/status/2091842148970996054)
-- Summary: Made with Seedance 2.5 Prompt: FORMAT: 30 seconds | 16:9 | Ultra-photorealistic live-action | Continuous handheld vacati
-- Prompt excerpt:
-
-> FORMAT: 30 seconds | 16:9 | Ultra-photorealistic live-action | Continuous handheld vacation vlog
->
-> Preserve the exact face, hairstyle, identity, skin tone, facial features, and body proportions from <<<image_1>>> throughout the entire video. The same woman must appear consistently in every shot.
->
-> VISUAL STYLE: Authentic late-2000s personal vacation vlog recorded on a cheap handheld flip camera. Extremely raw and imperfect footage. Heavy natural camera shake, awkward handheld framing, occasional partial face crops, sudden reframing, autofocus hunting, exposure fluctuations, blown highlights, slightly soft image quality, warm faded colors, mild digital noise, compression artifacts, and subtle motion blur. No cinematic camera movements, no gimbal stabilization, no polished composition, no modern color grading, no beauty filter, no artificial sharpness.
->
-> Outfit: oversized cream knit cardigan over a plain black turtleneck, straight-leg dark denim jeans, white low-top sneakers, small silver hoop earrings, hair down straight with a loose scarf tied around the neck. The entire video must feel like one genuine recording captured by a friend while traveling through a real neighborhood in Busan, South Korea, not a staged commercial or cinematic recreation.
->
-> 00:00–00:04 — EVENING ARRIVAL
-> The woman walks down a narrow alley near Gwangjang Market, string lights and steam rising from nearby carts, camera bouncing slightly behind her.
-> She glances back at the camera and says:
-> "Okay, I heard this market has the best street food in Busan!"
->
-> 00:04–00:08 — THE FOOD STALLS
-> She arrives at a bustli…
-
 ## Evidence index
 
 | Case | Creator | GoodCase evidence | Finished media | Original source | Card |
@@ -159,9 +145,10 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | Anime scooter ride down a daisy-covered mountain trail into a ramp jump over an alpine lake | AI_with_qamar | [GoodCase](https://goodcase.ai/cases/anime-scooter-daisy-mountain-trail-jump) | [Media](https://media.goodcase.ai/cases/413a5fcba20b.mp4) | [Original](https://x.com/q_a_i_m_01/status/2106092164250059051) | E3 |
 | 少女在日本山巅记录春日风光 | @ayzalnooor24521 | [GoodCase](https://goodcase.ai/cases/ayzalnooor24521-seedance-ai-890aad58385a) | [Media](https://media.goodcase.ai/media/video/ayzalnooor24521-seedance-ai-890aad58385a.mp4) | [Original](https://x.com/ayzalnooor24521/status/2093192618599755890) | E4 |
 | 夏日热带度假村漫游 | @CaliraVal | [GoodCase](https://goodcase.ai/cases/caliraval-minimax-h3-ai-c1907f5f9753) | [Media](https://media.goodcase.ai/media/video/caliraval-minimax-h3-ai-c1907f5f9753.mp4) | [Original](https://x.com/CaliraVal/status/2092464771874664617) | E5 |
-| 阿马尔菲海岸奢华珠宝广告 | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/case-e53b614b0f42) | [Media](https://media.goodcase.ai/media/video/case-e53b614b0f42.mp4) | [Original](https://x.com/Just_sharon7/status/2080973878705434901) | E6 |
-| 欧洲古城清晨咖啡漫游 | @ChillaiKalan__ | [GoodCase](https://goodcase.ai/cases/chillaikalan-seedance-ai-c67e26cea7cb) | [Media](https://media.goodcase.ai/cases/3eaaebad9ec5.mp4) | [Original](https://x.com/ChillaiKalan__/status/2094280707422191705) | E7 |
-| 韩国夜市街头美食旅行随拍 | @Ciri_ai | [GoodCase](https://goodcase.ai/cases/ciri-ai-seedance-ai-b695c8946a86) | [Media](https://media.goodcase.ai/cases/717010b96b02.mp4) | [Original](https://x.com/Ciri_ai/status/2091842148970996054) | E8 |
+| 猫咪竖大拇指致幻旅程提示词 | @elonmusk | [GoodCase](https://goodcase.ai/cases/case-787bacefb51d) | [Media](https://media.goodcase.ai/cases/1decc291e9b7.mp4) | [Original](https://x.com/elonmusk/status/1989870755408998730) | E6 |
+| 阿马尔菲海岸奢华珠宝广告 | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/case-e53b614b0f42) | [Media](https://media.goodcase.ai/media/video/case-e53b614b0f42.mp4) | [Original](https://x.com/Just_sharon7/status/2080973878705434901) | E7 |
+| 欧洲古城清晨咖啡漫游 | @ChillaiKalan__ | [GoodCase](https://goodcase.ai/cases/chillaikalan-seedance-ai-c67e26cea7cb) | [Media](https://media.goodcase.ai/cases/3eaaebad9ec5.mp4) | [Original](https://x.com/ChillaiKalan__/status/2094280707422191705) | E8 |
+| 韩国夜市街头美食旅行随拍 | @Ciri_ai | [GoodCase](https://goodcase.ai/cases/ciri-ai-seedance-ai-b695c8946a86) | [Media](https://media.goodcase.ai/cases/717010b96b02.mp4) | [Original](https://x.com/Ciri_ai/status/2091842148970996054) | E— |
 | Elon Musk Starship Journey | @Amrutraj4 | [GoodCase](https://goodcase.ai/cases/elon-musk-starship-journey) | [Media](https://media.goodcase.ai/media/video/elon-musk-starship-journey.mp4) | [Original](https://x.com/Amrutraj4/status/2081432217482641861) | E— |
 | 韩国女子雨雪漫游伦敦巴黎莫斯科 | @HustleXR | [GoodCase](https://goodcase.ai/cases/hustlexr-seedance-ai-23a0d0b1e1ff) | [Media](https://media.goodcase.ai/cases/d1d0e766e8bc.mp4) | [Original](https://x.com/HustleXR/status/2092492677384437909) | E— |
 | 三位女孩漫游日本传统市场 | @Lianaalane | [GoodCase](https://goodcase.ai/cases/lianaalane-seedance-ai-57edf326d97f) | [Media](https://media.goodcase.ai/cases/e4a1743e7974.mp4) | [Original](https://x.com/Lianaalane/status/2093213626664706410) | E— |
@@ -173,7 +160,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 伊斯坦布尔旅拍漫游 | @Zyrellix | [GoodCase](https://goodcase.ai/cases/minimax-h3-a-continuous-4k-travel-vlog-video-featuring-a-young-east-asian-woman-with-long-763d933f6152) | [Media](https://media.goodcase.ai/cases/173f6dd36b17.mp4) | [Original](https://x.com/Zyrellix/status/2096817125864484954) | E— |
 | MiniMax H3 镜落 冰晶碎裂无缝循环特效视频 | @Cia0_exe | [GoodCase](https://goodcase.ai/cases/minimax-h3-be14aed5a842) | [Media](https://media.goodcase.ai/media/video/minimax-h3-be14aed5a842.mp4) | [Original](https://x.com/Cia0_exe/status/2082774526098874724) | E— |
 | 白衣女子的热带海岸漫步 | @CaliraVal | [GoodCase](https://goodcase.ai/cases/minimax-h3-created-with-minimax-h3-10c606612cf6) | [Media](https://media.goodcase.ai/cases/d621aec9e022.mp4) | [Original](https://x.com/CaliraVal/status/2104438855785136257) | E— |
-| MiniMax H3 GLACIA 冰晶网页交互演示视频 | @Cia0_exe | [GoodCase](https://goodcase.ai/cases/minimax-h3-glacia-2fde7e8c6f96) | [Media](https://media.goodcase.ai/media/video/minimax-h3-glacia-2fde7e8c6f96.mp4) | [Original](https://x.com/Cia0_exe/status/2083180088775045626) | E— |
 
 ## Derivation boundary
 
